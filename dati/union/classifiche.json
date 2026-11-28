@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-11-27T22:50:02+00:00",
+  "generated_at": "2026-11-28T20:34:05+00:00",
   "source": "https://albixximo-union2026-r2.vercel.app/Classifiche/portal.html",
   "gare_pubblicate": [
    1,
@@ -2695,7 +2695,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 6,
      "storico_pos": [
       null,
       null,
@@ -2737,7 +2736,7 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 7,
+     "finale": 6,
      "storico_pos": [
       null,
       null,
@@ -2781,7 +2780,7 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 8,
+     "finale": 7,
      "storico_pos": [
       2,
       1,
@@ -2820,7 +2819,7 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 9,
+     "finale": 8,
      "storico_pos": [
       35,
       22,
@@ -2861,7 +2860,7 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 10,
+     "finale": 9,
      "storico_pos": [
       13,
       22,
@@ -2899,7 +2898,7 @@
        "pos": 2
       }
      ],
-     "finale": 11,
+     "finale": 10,
      "storico_pos": [
       19,
       19,
@@ -2939,7 +2938,7 @@
        "pos": 5
       }
      ],
-     "finale": 12,
+     "finale": 11,
      "storico_pos": [
       25,
       12,
@@ -2980,7 +2979,7 @@
        "pos": 4
       }
      ],
-     "finale": 13,
+     "finale": 12,
      "storico_pos": [
       1,
       4,
@@ -3019,7 +3018,7 @@
        "pos": 6
       }
      ],
-     "finale": 14,
+     "finale": 13,
      "storico_pos": [
       56,
       29,
@@ -3058,6 +3057,7 @@
        "pos": 4
       }
      ],
+     "finale": 14,
      "storico_pos": [
       9,
       5,
@@ -5431,7 +5431,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 7,
      "storico_pos": [
       2,
       28,
@@ -5475,7 +5474,7 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 8,
+     "finale": 7,
      "storico_pos": [
       1,
       25,
@@ -5486,46 +5485,6 @@
     },
     {
      "pos": 9,
-     "team": "PBC",
-     "nome": "Parigi02",
-     "punti": 103,
-     "gare": [
-      14,
-      14,
-      26,
-      23,
-      26
-     ],
-     "esiti": [
-      {
-       "pos": 6
-      },
-      {
-       "pos": 6
-      },
-      {
-       "pos": 2
-      },
-      {
-       "pos": 3,
-       "pole": true
-      },
-      {
-       "pos": 2
-      }
-     ],
-     "movimento": "promosso",
-     "finale": 9,
-     "storico_pos": [
-      30,
-      32,
-      16,
-      10,
-      9
-     ]
-    },
-    {
-     "pos": 10,
      "team": "PRT",
      "nome": "Focuss",
      "punti": 102,
@@ -5554,12 +5513,52 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 10,
+     "finale": 8,
      "storico_pos": [
       23,
       16,
       25,
       7,
+      9
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "PBC",
+     "nome": "Parigi02",
+     "punti": 100,
+     "gare": [
+      14,
+      14,
+      26,
+      23,
+      23
+     ],
+     "esiti": [
+      {
+       "pos": 6
+      },
+      {
+       "pos": 6
+      },
+      {
+       "pos": 2
+      },
+      {
+       "pos": 3,
+       "pole": true
+      },
+      {
+       "pos": 2
+      }
+     ],
+     "movimento": "promosso",
+     "finale": 9,
+     "storico_pos": [
+      30,
+      32,
+      16,
+      10,
       10
      ]
     },
@@ -5592,7 +5591,7 @@
        "pos": 6
       }
      ],
-     "finale": 11,
+     "finale": 10,
      "storico_pos": [
       36,
       9,
@@ -5630,7 +5629,7 @@
        "pole": true
       }
      ],
-     "finale": 12,
+     "finale": 11,
      "storico_pos": [
       null,
       null,
@@ -5668,7 +5667,7 @@
        "pos": 4
       }
      ],
-     "finale": 13,
+     "finale": 12,
      "storico_pos": [
       18,
       5,
@@ -5707,7 +5706,7 @@
        "pos": 6
       }
      ],
-     "finale": 14,
+     "finale": 13,
      "storico_pos": [
       11,
       2,
@@ -5745,6 +5744,7 @@
        "pos": 8
       }
      ],
+     "finale": 14,
      "storico_pos": [
       36,
       23,
@@ -10401,6 +10401,47 @@
     },
     {
      "pos": 2,
+     "team": "SMI",
+     "nome": "zarsantez",
+     "punti": 136,
+     "gare": [
+      30,
+      28,
+      22,
+      26,
+      30
+     ],
+     "esiti": [
+      {
+       "pos": 1
+      },
+      {
+       "pos": 2,
+       "pole": true,
+       "fl": true
+      },
+      {
+       "pos": 3
+      },
+      {
+       "pos": 2
+      },
+      {
+       "pos": 1
+      }
+     ],
+     "movimento": "promosso",
+     "finale": 2,
+     "storico_pos": [
+      2,
+      1,
+      2,
+      2,
+      2
+     ]
+    },
+    {
+     "pos": 3,
      "team": "FMC",
      "nome": "Fmc_Fulminato199",
      "punti": 134,
@@ -10433,53 +10474,12 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 2,
+     "finale": 3,
      "storico_pos": [
       2,
       4,
       3,
       3,
-      2
-     ]
-    },
-    {
-     "pos": 3,
-     "team": "SMI",
-     "nome": "zarsantez",
-     "punti": 132,
-     "gare": [
-      30,
-      28,
-      22,
-      26,
-      26
-     ],
-     "esiti": [
-      {
-       "pos": 1
-      },
-      {
-       "pos": 2,
-       "pole": true,
-       "fl": true
-      },
-      {
-       "pos": 3
-      },
-      {
-       "pos": 2
-      },
-      {
-       "pos": 2
-      }
-     ],
-     "movimento": "promosso",
-     "finale": 3,
-     "storico_pos": [
-      2,
-      1,
-      2,
-      2,
       3
      ]
     },
@@ -10566,50 +10566,6 @@
     },
     {
      "pos": 6,
-     "team": "RMT",
-     "nome": "Fabrifox99",
-     "punti": 117,
-     "gare": [
-      0,
-      22,
-      32,
-      32,
-      31
-     ],
-     "esiti": [
-      {
-       "stato": "AI"
-      },
-      {
-       "pos": 3
-      },
-      {
-       "pos": 1,
-       "pole": true,
-       "fl": true
-      },
-      {
-       "pos": 1,
-       "pole": true,
-       "fl": true
-      },
-      {
-       "pos": 1,
-       "pole": true
-      }
-     ],
-     "movimento": "promosso",
-     "finale": 6,
-     "storico_pos": [
-      52,
-      37,
-      20,
-      9,
-      6
-     ]
-    },
-    {
-     "pos": 7,
      "team": "ARC",
      "nome": "ARC-TheHammer44",
      "punti": 115,
@@ -10641,12 +10597,56 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 7,
+     "finale": 6,
      "storico_pos": [
       17,
       19,
       11,
       8,
+      6
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "RMT",
+     "nome": "Fabrifox99",
+     "punti": 113,
+     "gare": [
+      0,
+      22,
+      32,
+      32,
+      27
+     ],
+     "esiti": [
+      {
+       "stato": "AI"
+      },
+      {
+       "pos": 3
+      },
+      {
+       "pos": 1,
+       "pole": true,
+       "fl": true
+      },
+      {
+       "pos": 1,
+       "pole": true,
+       "fl": true
+      },
+      {
+       "pos": 2,
+       "pole": true
+      }
+     ],
+     "movimento": "promosso",
+     "finale": 7,
+     "storico_pos": [
+      52,
+      37,
+      20,
+      9,
       7
      ]
     },
@@ -10922,7 +10922,6 @@
        "pos": 5
       }
      ],
-     "finale": 14,
      "storico_pos": [
       52,
       24,
@@ -10960,6 +10959,7 @@
        "pos": 4
       }
      ],
+     "finale": 14,
      "storico_pos": [
       52,
       42,
@@ -35866,7 +35866,7 @@
        "auto": "RC F GT500 '16",
        "distacco": "+1:36.949",
        "giro": "1:45.939",
-       "punti": 6,
+       "punti": null,
        "team": "PRT",
        "q": 11
       },
@@ -37271,113 +37271,113 @@
      "classifica": [
       {
        "pos": 1,
-       "nome": "Fabrifox99",
-       "auto": "NSX CONCEPT-GT '16",
-       "distacco": "48:42.082",
-       "giro": "1:46.434",
-       "punti": 31,
-       "team": "RMT",
-       "q": null
+       "nome": "zarsantez",
+       "auto": "RS 5 Turbo DTM '19",
+       "distacco": "48:41.397",
+       "giro": "1:44.271",
+       "punti": 30,
+       "team": "SMI",
+       "q": 3
       },
       {
        "pos": 2,
-       "nome": "zarsantez",
-       "auto": "RS 5 Turbo DTM '19",
-       "distacco": "+04.315",
-       "giro": "1:44.271",
-       "punti": 26,
-       "team": "SMI",
-       "q": 2
+       "nome": "Fabrifox99",
+       "auto": "NSX CONCEPT-GT '16",
+       "distacco": "+00.685",
+       "giro": "1:46.434",
+       "punti": 27,
+       "team": "RMT",
+       "q": 1
       },
       {
        "pos": 3,
        "nome": "The-Knipex",
        "auto": "RS 5 Turbo DTM '19",
-       "distacco": "+07.286",
+       "distacco": "+07.971",
        "giro": "1:44.756",
        "punti": 22,
        "team": "PRT",
-       "q": 1
+       "q": 2
       },
       {
        "pos": 4,
        "nome": "R.Napoletano",
        "auto": "RS 5 Turbo DTM '19",
-       "distacco": "+18.820",
+       "distacco": "+19.505",
        "giro": "1:44.249",
        "punti": 18,
        "team": "FFM",
-       "q": 9
+       "q": 10
       },
       {
        "pos": 5,
        "nome": "PRT-Timmycicc",
        "auto": "RS 5 Turbo DTM '19",
-       "distacco": "+29.121",
+       "distacco": "+29.806",
        "giro": "1:45.803",
        "punti": 16,
        "team": "PRT",
-       "q": 8
+       "q": 9
       },
       {
        "pos": 6,
        "nome": "astrorock285",
        "auto": "RS 5 Turbo DTM '19",
-       "distacco": "+31.663",
+       "distacco": "+32.348",
        "giro": "1:45.596",
        "punti": null,
        "team": "PRT",
-       "q": 6
+       "q": 7
       },
       {
        "pos": 7,
        "nome": "CBR_CrisZ.9",
        "auto": "RC F GT500 '16",
-       "distacco": "+49.822",
+       "distacco": "+50.507",
        "giro": "1:44.129",
        "punti": 13,
        "team": "CBR",
-       "q": 3
+       "q": 4
       },
       {
        "pos": 8,
        "nome": "DCT_Pescepoldo",
        "auto": "GT-R NISMO GT500 '16",
-       "distacco": "+57.866",
+       "distacco": "+58.551",
        "giro": "1:45.688",
        "punti": 10,
        "team": "DCT",
-       "q": 5
+       "q": 6
       },
       {
        "pos": 9,
        "nome": "MMS-DOCTORWEB",
        "auto": "RC F GT500 '16",
-       "distacco": "+1:06.254",
+       "distacco": "+1:06.939",
        "giro": "1:44.716",
        "punti": 8,
        "team": "MMS",
-       "q": 7
+       "q": 8
       },
       {
        "pos": 10,
        "nome": "Cipo",
        "auto": "GT-R NISMO GT500 '16",
-       "distacco": "+1:08.803",
+       "distacco": "+1:09.488",
        "giro": "1:47.341",
        "punti": 6,
        "team": "DCT",
-       "q": 4
+       "q": 5
       },
       {
        "pos": 11,
        "nome": "JackVenom",
        "auto": "RC F GT500 '16",
-       "distacco": "+1:52.933",
+       "distacco": "+1:53.618",
        "giro": "1:45.424",
        "punti": 4,
        "team": "MMS",
-       "q": 10
+       "q": 11
       },
       {
        "pos": 12,
@@ -37413,7 +37413,7 @@
        "q": null
       }
      ],
-     "pole": "The-Knipex",
+     "pole": "Fabrifox99",
      "giro_veloce": "CBR_CrisZ.9"
     },
     "A15": {

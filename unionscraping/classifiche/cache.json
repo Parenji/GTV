@@ -20789,7 +20789,7 @@
  "G5/PRO GOLD/A3": {
   "lega": "PRO GOLD",
   "immagine": "https://albixximo-union2026-r2.vercel.app/Gare/G5/PRO%20GOLD/A3.png",
-  "impronta": "\"623b2de70c508599e368884f110954fc\"",
+  "impronta": "\"f4ad20e076a577250338559804415516\"",
   "classifica": [
    {
     "pos": 1,
@@ -20887,7 +20887,7 @@
     "auto": "RC F GT500 '16",
     "distacco": "+1:36.949",
     "giro": "1:45.939",
-    "punti": 6,
+    "punti": null,
     "team": "PRT",
     "q": 11
    },
@@ -22299,117 +22299,117 @@
  "G5/PRO AMA/A6": {
   "lega": "PRO AMA",
   "immagine": "https://albixximo-union2026-r2.vercel.app/Gare/G5/PRO%20AMA/A6.png",
-  "impronta": "\"2dac3eb4bd461ccd0082b16e9375db23\"",
+  "impronta": "\"3bb969aa02bf9ab27d51ee2dd9ffb7ed\"",
   "classifica": [
    {
     "pos": 1,
-    "nome": "Fabrifox99",
-    "auto": "NSX CONCEPT-GT '16",
-    "distacco": "48:42.082",
-    "giro": "1:46.434",
-    "punti": 31,
-    "team": "RMT",
-    "q": null
+    "nome": "zarsantez",
+    "auto": "RS 5 Turbo DTM '19",
+    "distacco": "48:41.397",
+    "giro": "1:44.271",
+    "punti": 30,
+    "team": "SMI",
+    "q": 3
    },
    {
     "pos": 2,
-    "nome": "zarsantez",
-    "auto": "RS 5 Turbo DTM '19",
-    "distacco": "+04.315",
-    "giro": "1:44.271",
-    "punti": 26,
-    "team": "SMI",
-    "q": 2
+    "nome": "Fabrifox99",
+    "auto": "NSX CONCEPT-GT '16",
+    "distacco": "+00.685",
+    "giro": "1:46.434",
+    "punti": 27,
+    "team": "RMT",
+    "q": 1
    },
    {
     "pos": 3,
     "nome": "The-Knipex",
     "auto": "RS 5 Turbo DTM '19",
-    "distacco": "+07.286",
+    "distacco": "+07.971",
     "giro": "1:44.756",
     "punti": 22,
     "team": "PRT",
-    "q": 1
+    "q": 2
    },
    {
     "pos": 4,
     "nome": "R.Napoletano",
     "auto": "RS 5 Turbo DTM '19",
-    "distacco": "+18.820",
+    "distacco": "+19.505",
     "giro": "1:44.249",
     "punti": 18,
     "team": "FFM",
-    "q": 9
+    "q": 10
    },
    {
     "pos": 5,
     "nome": "PRT-Timmycicc",
     "auto": "RS 5 Turbo DTM '19",
-    "distacco": "+29.121",
+    "distacco": "+29.806",
     "giro": "1:45.803",
     "punti": 16,
     "team": "PRT",
-    "q": 8
+    "q": 9
    },
    {
     "pos": 6,
     "nome": "astrorock285",
     "auto": "RS 5 Turbo DTM '19",
-    "distacco": "+31.663",
+    "distacco": "+32.348",
     "giro": "1:45.596",
     "punti": null,
     "team": "PRT",
-    "q": 6
+    "q": 7
    },
    {
     "pos": 7,
     "nome": "CBR_CrisZ.9",
     "auto": "RC F GT500 '16",
-    "distacco": "+49.822",
+    "distacco": "+50.507",
     "giro": "1:44.129",
     "punti": 13,
     "team": "CBR",
-    "q": 3
+    "q": 4
    },
    {
     "pos": 8,
     "nome": "DCT_Pescepoldo",
     "auto": "GT-R NISMO GT500 '16",
-    "distacco": "+57.866",
+    "distacco": "+58.551",
     "giro": "1:45.688",
     "punti": 10,
     "team": "DCT",
-    "q": 5
+    "q": 6
    },
    {
     "pos": 9,
     "nome": "MMS-DOCTORWEB",
     "auto": "RC F GT500 '16",
-    "distacco": "+1:06.254",
+    "distacco": "+1:06.939",
     "giro": "1:44.716",
     "punti": 8,
     "team": "MMS",
-    "q": 7
+    "q": 8
    },
    {
     "pos": 10,
     "nome": "Cipo",
     "auto": "GT-R NISMO GT500 '16",
-    "distacco": "+1:08.803",
+    "distacco": "+1:09.488",
     "giro": "1:47.341",
     "punti": 6,
     "team": "DCT",
-    "q": 4
+    "q": 5
    },
    {
     "pos": 11,
     "nome": "JackVenom",
     "auto": "RC F GT500 '16",
-    "distacco": "+1:52.933",
+    "distacco": "+1:53.618",
     "giro": "1:45.424",
     "punti": 4,
     "team": "MMS",
-    "q": 10
+    "q": 11
    },
    {
     "pos": 12,
@@ -22445,7 +22445,7 @@
     "q": null
    }
   ],
-  "pole": "The-Knipex",
+  "pole": "Fabrifox99",
   "giro_veloce": "CBR_CrisZ.9"
  },
  "G5/PRO AMA/A15": {
