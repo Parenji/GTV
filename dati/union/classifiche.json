@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-11-28T20:34:05+00:00",
+  "generated_at": "2026-11-29T20:54:23+00:00",
   "source": "https://albixximo-union2026-r2.vercel.app/Classifiche/portal.html",
   "gare_pubblicate": [
    1,
@@ -8535,7 +8535,6 @@
        "pos": 4
       }
      ],
-     "finale": 14,
      "storico_pos": [
       15,
       7,
@@ -8612,6 +8611,7 @@
        "fl": true
       }
      ],
+     "finale": 14,
      "storico_pos": [
       5,
       7,
@@ -13215,7 +13215,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 8,
      "storico_pos": [
       16,
       13,
@@ -13255,7 +13254,7 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 9,
+     "finale": 8,
      "storico_pos": [
       10,
       16,
@@ -13295,7 +13294,7 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 10,
+     "finale": 9,
      "storico_pos": [
       27,
       18,
@@ -13334,7 +13333,7 @@
        "pos": 3
       }
      ],
-     "finale": 11,
+     "finale": 10,
      "storico_pos": [
       7,
       10,
@@ -13373,7 +13372,7 @@
        "pos": 1
       }
      ],
-     "finale": 12,
+     "finale": 11,
      "storico_pos": [
       17,
       37,
@@ -13414,7 +13413,7 @@
        "pos": 6
       }
      ],
-     "finale": 13,
+     "finale": 12,
      "storico_pos": [
       17,
       7,
@@ -13454,7 +13453,7 @@
        "pole": true
       }
      ],
-     "finale": 14,
+     "finale": 13,
      "storico_pos": [
       22,
       12,
@@ -13493,6 +13492,7 @@
        "pos": 3
       }
      ],
+     "finale": 14,
      "storico_pos": [
       17,
       21,
