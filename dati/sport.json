@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-03T08:57:46+00:00",
+    "updated_at": "2026-12-03T10:20:38+00:00",
     "fonte": "gt-gridstats.com (dati Sport Mode Gran Turismo 7)",
     "piloti_gtv": 25,
     "piloti_con_dati": 24,
@@ -20,7 +20,7 @@
         "chiusura": "2026-12-17T06:59:59Z",
         "miglior_tempo": "1:03.593",
         "leader": "MetalGear9493",
-        "partecipanti": 2552,
+        "partecipanti": 4594,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": []
@@ -36,7 +36,7 @@
         "chiusura": "2026-12-10T06:59:59Z",
         "miglior_tempo": "1:36.590",
         "leader": "SFE_BRacer",
-        "partecipanti": 101384,
+        "partecipanti": 101794,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": [
@@ -47,7 +47,7 @@
             "squadra": "GTV",
             "tempo": "1:38.090",
             "tempo_ms": 98090,
-            "pos_assoluta": 1077,
+            "pos_assoluta": 1079,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
             "distacco_assoluto_pct": 1.553
@@ -59,7 +59,7 @@
             "squadra": "GTV",
             "tempo": "1:38.116",
             "tempo_ms": 98116,
-            "pos_assoluta": 1136,
+            "pos_assoluta": 1138,
             "pos_gtv": 2,
             "distacco_gtv_pct": 0.027,
             "distacco_assoluto_pct": 1.58
@@ -71,7 +71,7 @@
             "squadra": "GTV",
             "tempo": "1:38.210",
             "tempo_ms": 98210,
-            "pos_assoluta": 1403,
+            "pos_assoluta": 1405,
             "pos_gtv": 3,
             "distacco_gtv_pct": 0.122,
             "distacco_assoluto_pct": 1.677
@@ -83,7 +83,7 @@
             "squadra": "GTV",
             "tempo": "1:38.261",
             "tempo_ms": 98261,
-            "pos_assoluta": 1574,
+            "pos_assoluta": 1577,
             "pos_gtv": 4,
             "distacco_gtv_pct": 0.174,
             "distacco_assoluto_pct": 1.73
@@ -95,7 +95,7 @@
             "squadra": "GTV",
             "tempo": "1:38.647",
             "tempo_ms": 98647,
-            "pos_assoluta": 3471,
+            "pos_assoluta": 3482,
             "pos_gtv": 5,
             "distacco_gtv_pct": 0.568,
             "distacco_assoluto_pct": 2.13
@@ -107,7 +107,7 @@
             "squadra": "GTV",
             "tempo": "1:38.749",
             "tempo_ms": 98749,
-            "pos_assoluta": 4259,
+            "pos_assoluta": 4274,
             "pos_gtv": 6,
             "distacco_gtv_pct": 0.672,
             "distacco_assoluto_pct": 2.235
@@ -137,7 +137,7 @@
         "chiusura": "2026-12-10T06:59:59Z",
         "miglior_tempo": "1:36.644",
         "leader": "gyalog_kakukk123",
-        "partecipanti": 76157,
+        "partecipanti": 76475,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": [
@@ -148,7 +148,7 @@
             "squadra": "GTV",
             "tempo": "1:39.695",
             "tempo_ms": 99695,
-            "pos_assoluta": 4660,
+            "pos_assoluta": 4690,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
             "distacco_assoluto_pct": 3.157
@@ -673,7 +673,7 @@
         {
           "data": "2026-12-10",
           "tipo": "time_trial",
-          "rank": 1403,
+          "rank": 1405,
           "tempo": "1:38.210",
           "evento": "Fuji International Speedway"
         },
@@ -5171,7 +5171,7 @@
         {
           "data": "2026-12-10",
           "tipo": "time_trial",
-          "rank": 1136,
+          "rank": 1138,
           "tempo": "1:38.116",
           "evento": "Fuji International Speedway"
         },
@@ -6556,7 +6556,7 @@
         {
           "data": "2026-12-10",
           "tipo": "time_trial",
-          "rank": 3471,
+          "rank": 3482,
           "tempo": "1:38.647",
           "evento": "Fuji International Speedway"
         },
@@ -7981,7 +7981,7 @@
       "dr": "B",
       "sr": "S",
       "miglior_rank": 1043,
-      "rank_medio": 17779,
+      "rank_medio": 17780,
       "eventi_pubblicati": 105,
       "ultimo_evento_data": "2026-12-10",
       "ultimo_evento": "Fuji International Speedway",
@@ -7990,14 +7990,14 @@
         {
           "data": "2026-12-10",
           "tipo": "time_trial",
-          "rank": 1077,
+          "rank": 1079,
           "tempo": "1:38.090",
           "evento": "Fuji International Speedway"
         },
         {
           "data": "2026-12-10",
           "tipo": "time_trial",
-          "rank": 4660,
+          "rank": 4690,
           "tempo": "1:39.695",
           "evento": "Yas Marina Circuit"
         },
@@ -8011,7 +8011,7 @@
         {
           "data": "2026-11-30",
           "tipo": "gara",
-          "rank": 6122,
+          "rank": 6146,
           "tempo": "1:18.409",
           "evento": "SUGO International Racing Course"
         },
@@ -12381,7 +12381,7 @@
       "dr": "B",
       "sr": "S",
       "miglior_rank": 1491,
-      "rank_medio": 18442,
+      "rank_medio": 18443,
       "eventi_pubblicati": 124,
       "ultimo_evento_data": "2026-12-10",
       "ultimo_evento": "Yas Marina Circuit",
@@ -12404,7 +12404,7 @@
         {
           "data": "2026-11-30",
           "tipo": "gara",
-          "rank": 9316,
+          "rank": 9353,
           "tempo": "1:18.762",
           "evento": "SUGO International Racing Course"
         },
@@ -13275,7 +13275,7 @@
         {
           "data": "2026-12-10",
           "tipo": "time_trial",
-          "rank": 4259,
+          "rank": 4274,
           "tempo": "1:38.749",
           "evento": "Fuji International Speedway"
         },
@@ -14293,7 +14293,7 @@
       "categoria": "",
       "dr": "A",
       "sr": "S",
-      "miglior_rank": 1574,
+      "miglior_rank": 1577,
       "rank_medio": 45875,
       "eventi_pubblicati": 156,
       "ultimo_evento_data": "2026-12-10",
@@ -14303,7 +14303,7 @@
         {
           "data": "2026-12-10",
           "tipo": "time_trial",
-          "rank": 1574,
+          "rank": 1577,
           "tempo": "1:38.261",
           "evento": "Fuji International Speedway"
         },
