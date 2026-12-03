@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-03T04:54:28+00:00",
+    "updated_at": "2026-12-03T08:57:46+00:00",
     "fonte": "gt-gridstats.com (dati Sport Mode Gran Turismo 7)",
     "piloti_gtv": 25,
     "piloti_con_dati": 24,
@@ -9,6 +9,22 @@
   },
   "time_trial": {
     "attivi": [
+      {
+        "nome": "Tsukuba Circuit",
+        "pista": "Tsukuba Circuit",
+        "logo": "images/tracks/tsukuba.png",
+        "auto": "Mitsubishi Lancer Evolution VIII MR GSR '04",
+        "inizio": "03 Dic 2026",
+        "fine": "17 Dic 2026",
+        "scadenza": "17 Dic 2026",
+        "chiusura": "2026-12-17T06:59:59Z",
+        "miglior_tempo": "1:03.593",
+        "leader": "MetalGear9493",
+        "partecipanti": 2552,
+        "fonte_leader": "ufficiale",
+        "conclusa": false,
+        "classifica": []
+      },
       {
         "nome": "Fuji International Speedway",
         "pista": "Fuji International Speedway",
@@ -20,7 +36,7 @@
         "chiusura": "2026-12-10T06:59:59Z",
         "miglior_tempo": "1:36.590",
         "leader": "SFE_BRacer",
-        "partecipanti": 100720,
+        "partecipanti": 101384,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": [
@@ -31,7 +47,7 @@
             "squadra": "GTV",
             "tempo": "1:38.090",
             "tempo_ms": 98090,
-            "pos_assoluta": 1069,
+            "pos_assoluta": 1077,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
             "distacco_assoluto_pct": 1.553
@@ -43,7 +59,7 @@
             "squadra": "GTV",
             "tempo": "1:38.116",
             "tempo_ms": 98116,
-            "pos_assoluta": 1128,
+            "pos_assoluta": 1136,
             "pos_gtv": 2,
             "distacco_gtv_pct": 0.027,
             "distacco_assoluto_pct": 1.58
@@ -55,7 +71,7 @@
             "squadra": "GTV",
             "tempo": "1:38.210",
             "tempo_ms": 98210,
-            "pos_assoluta": 1393,
+            "pos_assoluta": 1403,
             "pos_gtv": 3,
             "distacco_gtv_pct": 0.122,
             "distacco_assoluto_pct": 1.677
@@ -67,7 +83,7 @@
             "squadra": "GTV",
             "tempo": "1:38.261",
             "tempo_ms": 98261,
-            "pos_assoluta": 1563,
+            "pos_assoluta": 1574,
             "pos_gtv": 4,
             "distacco_gtv_pct": 0.174,
             "distacco_assoluto_pct": 1.73
@@ -79,7 +95,7 @@
             "squadra": "GTV",
             "tempo": "1:38.647",
             "tempo_ms": 98647,
-            "pos_assoluta": 3452,
+            "pos_assoluta": 3471,
             "pos_gtv": 5,
             "distacco_gtv_pct": 0.568,
             "distacco_assoluto_pct": 2.13
@@ -91,7 +107,7 @@
             "squadra": "GTV",
             "tempo": "1:38.749",
             "tempo_ms": 98749,
-            "pos_assoluta": 4239,
+            "pos_assoluta": 4259,
             "pos_gtv": 6,
             "distacco_gtv_pct": 0.672,
             "distacco_assoluto_pct": 2.235
@@ -121,7 +137,7 @@
         "chiusura": "2026-12-10T06:59:59Z",
         "miglior_tempo": "1:36.644",
         "leader": "gyalog_kakukk123",
-        "partecipanti": 75660,
+        "partecipanti": 76157,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": [
@@ -132,7 +148,7 @@
             "squadra": "GTV",
             "tempo": "1:39.695",
             "tempo_ms": 99695,
-            "pos_assoluta": 4633,
+            "pos_assoluta": 4660,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
             "distacco_assoluto_pct": 3.157
@@ -162,7 +178,9 @@
             "distacco_assoluto_pct": 5.33
           }
         ]
-      },
+      }
+    ],
+    "passati": [
       {
         "nome": "Tokyo Expressway - Central Counterclockwise",
         "pista": "Tokyo Expressway - Central Counterclockwise",
@@ -174,9 +192,9 @@
         "chiusura": "2026-12-03T06:59:59Z",
         "miglior_tempo": "1:21.373",
         "leader": "L-Shooter_RB26",
-        "partecipanti": 123550,
+        "partecipanti": 123735,
         "fonte_leader": "ufficiale",
-        "conclusa": false,
+        "conclusa": true,
         "classifica": [
           {
             "psn": "InuyashaGodYokai",
@@ -185,7 +203,7 @@
             "squadra": "GTV",
             "tempo": "1:23.331",
             "tempo_ms": 83331,
-            "pos_assoluta": 1512,
+            "pos_assoluta": 1515,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
             "distacco_assoluto_pct": 2.406
@@ -197,7 +215,7 @@
             "squadra": "GTV",
             "tempo": "1:23.602",
             "tempo_ms": 83602,
-            "pos_assoluta": 3118,
+            "pos_assoluta": 3131,
             "pos_gtv": 2,
             "distacco_gtv_pct": 0.325,
             "distacco_assoluto_pct": 2.739
@@ -209,7 +227,7 @@
             "squadra": "GTV",
             "tempo": "1:23.763",
             "tempo_ms": 83763,
-            "pos_assoluta": 4749,
+            "pos_assoluta": 4773,
             "pos_gtv": 3,
             "distacco_gtv_pct": 0.518,
             "distacco_assoluto_pct": 2.937
@@ -227,9 +245,7 @@
             "distacco_assoluto_pct": 5.96
           }
         ]
-      }
-    ],
-    "passati": [
+      },
       {
         "nome": "Watkins Glen Long Course",
         "pista": "Watkins Glen Long Course",
@@ -633,119 +649,6 @@
             "distacco_assoluto_pct": 7.812
           }
         ]
-      },
-      {
-        "nome": "Circuit de Barcelona-Catalunya GP Layout No Chicane",
-        "pista": "Circuit de Barcelona-Catalunya GP Layout No Chicane",
-        "logo": "images/tracks/barcelona.png",
-        "auto": "Hyundai ELANTRA N TC",
-        "inizio": "22 Ott 2026",
-        "fine": "05 Nov 2026",
-        "scadenza": "05 Nov 2026",
-        "chiusura": "2026-11-05T06:59:59Z",
-        "miglior_tempo": "1:49.897",
-        "leader": "L-Shooter_RB26",
-        "partecipanti": 177485,
-        "fonte_leader": "ufficiale",
-        "conclusa": true,
-        "classifica": [
-          {
-            "psn": "Vale34_",
-            "gt7name": "Vale34",
-            "numero": "34",
-            "squadra": "GTV",
-            "tempo": "1:51.358",
-            "tempo_ms": 111358,
-            "pos_assoluta": 1815,
-            "pos_gtv": 1,
-            "distacco_gtv_pct": 0.0,
-            "distacco_assoluto_pct": 1.329
-          },
-          {
-            "psn": "titirolamadonn",
-            "gt7name": "Bowie knife99",
-            "numero": "666",
-            "squadra": "GTV",
-            "tempo": "1:51.664",
-            "tempo_ms": 111664,
-            "pos_assoluta": 3584,
-            "pos_gtv": 2,
-            "distacco_gtv_pct": 0.275,
-            "distacco_assoluto_pct": 1.608
-          },
-          {
-            "psn": "Snake-asr88",
-            "gt7name": "Iceman",
-            "numero": "8",
-            "squadra": "GTV",
-            "tempo": "1:51.888",
-            "tempo_ms": 111888,
-            "pos_assoluta": 5710,
-            "pos_gtv": 3,
-            "distacco_gtv_pct": 0.476,
-            "distacco_assoluto_pct": 1.812
-          },
-          {
-            "psn": "Yukimura9221",
-            "gt7name": "Yukimura",
-            "numero": "106",
-            "squadra": "GTV",
-            "tempo": "1:51.935",
-            "tempo_ms": 111935,
-            "pos_assoluta": 6253,
-            "pos_gtv": 4,
-            "distacco_gtv_pct": 0.518,
-            "distacco_assoluto_pct": 1.854
-          },
-          {
-            "psn": "Fil_GTracing",
-            "gt7name": "F.Kaniewski",
-            "numero": "73",
-            "squadra": "GTV",
-            "tempo": "1:52.030",
-            "tempo_ms": 112030,
-            "pos_assoluta": 7415,
-            "pos_gtv": 5,
-            "distacco_gtv_pct": 0.603,
-            "distacco_assoluto_pct": 1.941
-          },
-          {
-            "psn": "GTV_legendafluo",
-            "gt7name": "GTV-Oriano06",
-            "numero": "6",
-            "squadra": "GTV",
-            "tempo": "1:52.226",
-            "tempo_ms": 112226,
-            "pos_assoluta": 10069,
-            "pos_gtv": 6,
-            "distacco_gtv_pct": 0.779,
-            "distacco_assoluto_pct": 2.119
-          },
-          {
-            "psn": "Abramo1991",
-            "gt7name": "Maverick",
-            "numero": "14",
-            "squadra": "GTV",
-            "tempo": "1:53.915",
-            "tempo_ms": 113915,
-            "pos_assoluta": 51375,
-            "pos_gtv": 7,
-            "distacco_gtv_pct": 2.296,
-            "distacco_assoluto_pct": 3.656
-          },
-          {
-            "psn": "Carlos_mania",
-            "gt7name": "Sun|)own",
-            "numero": "54",
-            "squadra": "GTV",
-            "tempo": "1:54.219",
-            "tempo_ms": 114219,
-            "pos_assoluta": 52215,
-            "pos_gtv": 8,
-            "distacco_gtv_pct": 2.569,
-            "distacco_assoluto_pct": 3.933
-          }
-        ]
       }
     ]
   },
@@ -770,7 +673,7 @@
         {
           "data": "2026-12-10",
           "tipo": "time_trial",
-          "rank": 1393,
+          "rank": 1403,
           "tempo": "1:38.210",
           "evento": "Fuji International Speedway"
         },
@@ -5268,7 +5171,7 @@
         {
           "data": "2026-12-10",
           "tipo": "time_trial",
-          "rank": 1128,
+          "rank": 1136,
           "tempo": "1:38.116",
           "evento": "Fuji International Speedway"
         },
@@ -6653,7 +6556,7 @@
         {
           "data": "2026-12-10",
           "tipo": "time_trial",
-          "rank": 3452,
+          "rank": 3471,
           "tempo": "1:38.647",
           "evento": "Fuji International Speedway"
         },
@@ -8078,7 +7981,7 @@
       "dr": "B",
       "sr": "S",
       "miglior_rank": 1043,
-      "rank_medio": 17778,
+      "rank_medio": 17779,
       "eventi_pubblicati": 105,
       "ultimo_evento_data": "2026-12-10",
       "ultimo_evento": "Fuji International Speedway",
@@ -8087,28 +7990,28 @@
         {
           "data": "2026-12-10",
           "tipo": "time_trial",
-          "rank": 1069,
+          "rank": 1077,
           "tempo": "1:38.090",
           "evento": "Fuji International Speedway"
         },
         {
           "data": "2026-12-10",
           "tipo": "time_trial",
-          "rank": 4633,
+          "rank": 4660,
           "tempo": "1:39.695",
           "evento": "Yas Marina Circuit"
         },
         {
           "data": "2026-12-03",
           "tipo": "time_trial",
-          "rank": 3118,
+          "rank": 3131,
           "tempo": "1:23.602",
           "evento": "Tokyo Expressway - Central Counterclockwise"
         },
         {
           "data": "2026-11-30",
           "tipo": "gara",
-          "rank": 6027,
+          "rank": 6122,
           "tempo": "1:18.409",
           "evento": "SUGO International Racing Course"
         },
@@ -8839,7 +8742,7 @@
         {
           "data": "2026-12-03",
           "tipo": "time_trial",
-          "rank": 1512,
+          "rank": 1515,
           "tempo": "1:23.331",
           "evento": "Tokyo Expressway - Central Counterclockwise"
         },
@@ -12478,7 +12381,7 @@
       "dr": "B",
       "sr": "S",
       "miglior_rank": 1491,
-      "rank_medio": 18441,
+      "rank_medio": 18442,
       "eventi_pubblicati": 124,
       "ultimo_evento_data": "2026-12-10",
       "ultimo_evento": "Yas Marina Circuit",
@@ -12501,7 +12404,7 @@
         {
           "data": "2026-11-30",
           "tipo": "gara",
-          "rank": 9180,
+          "rank": 9316,
           "tempo": "1:18.762",
           "evento": "SUGO International Racing Course"
         },
@@ -13372,7 +13275,7 @@
         {
           "data": "2026-12-10",
           "tipo": "time_trial",
-          "rank": 4239,
+          "rank": 4259,
           "tempo": "1:38.749",
           "evento": "Fuji International Speedway"
         },
@@ -14390,7 +14293,7 @@
       "categoria": "",
       "dr": "A",
       "sr": "S",
-      "miglior_rank": 1563,
+      "miglior_rank": 1574,
       "rank_medio": 45875,
       "eventi_pubblicati": 156,
       "ultimo_evento_data": "2026-12-10",
@@ -14400,7 +14303,7 @@
         {
           "data": "2026-12-10",
           "tipo": "time_trial",
-          "rank": 1563,
+          "rank": 1574,
           "tempo": "1:38.261",
           "evento": "Fuji International Speedway"
         },
@@ -14414,7 +14317,7 @@
         {
           "data": "2026-12-03",
           "tipo": "time_trial",
-          "rank": 4749,
+          "rank": 4773,
           "tempo": "1:23.763",
           "evento": "Tokyo Expressway - Central Counterclockwise"
         },
