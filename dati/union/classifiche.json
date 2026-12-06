@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-11-29T20:54:23+00:00",
+  "generated_at": "2026-12-06T08:08:48+00:00",
   "source": "https://albixximo-union2026-r2.vercel.app/Classifiche/portal.html",
   "gare_pubblicate": [
    1,
@@ -47,7 +47,6 @@
        "pole": true
       }
      ],
-     "finale": 1,
      "storico_pos": [
       1,
       2,
@@ -90,7 +89,6 @@
        "fl": true
       }
      ],
-     "finale": 2,
      "storico_pos": [
       1,
       1,
@@ -132,7 +130,6 @@
        "fl": true
       }
      ],
-     "finale": 3,
      "storico_pos": [
       19,
       6,
@@ -171,7 +168,6 @@
        "pos": 4
       }
      ],
-     "finale": 4,
      "storico_pos": [
       5,
       2,
@@ -213,7 +209,6 @@
        "pole": true
       }
      ],
-     "finale": 5,
      "storico_pos": [
       54,
       21,
@@ -255,7 +250,6 @@
        "pole": true
       }
      ],
-     "finale": 6,
      "storico_pos": [
       1,
       12,
@@ -293,7 +287,6 @@
        "pos": 3
       }
      ],
-     "finale": 7,
      "storico_pos": [
       5,
       4,
@@ -333,7 +326,6 @@
        "pos": 2
       }
      ],
-     "finale": 8,
      "storico_pos": [
       19,
       8,
@@ -372,7 +364,6 @@
        "pos": 1
       }
      ],
-     "finale": 9,
      "storico_pos": [
       29,
       12,
@@ -412,7 +403,6 @@
        "pole": true
       }
      ],
-     "finale": 10,
      "storico_pos": [
       35,
       22,
@@ -451,7 +441,6 @@
        "pos": 5
       }
      ],
-     "finale": 11,
      "storico_pos": [
       35,
       11,
@@ -491,7 +480,6 @@
        "fl": true
       }
      ],
-     "finale": 12,
      "storico_pos": [
       35,
       29,
@@ -531,7 +519,6 @@
        "pos": 2
       }
      ],
-     "finale": 13,
      "storico_pos": [
       19,
       29,
@@ -569,7 +556,6 @@
        "pos": 3
       }
      ],
-     "finale": 14,
      "storico_pos": [
       14,
       15,
@@ -2497,7 +2483,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 1,
      "storico_pos": [
       13,
       6,
@@ -2536,7 +2521,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 2,
      "storico_pos": [
       5,
       2,
@@ -2575,7 +2559,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 3,
      "storico_pos": [
       9,
       8,
@@ -2617,7 +2600,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 4,
      "storico_pos": [
       2,
       7,
@@ -2656,7 +2638,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 5,
      "storico_pos": [
       13,
       15,
@@ -2736,7 +2717,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 6,
      "storico_pos": [
       null,
       null,
@@ -2780,7 +2760,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 7,
      "storico_pos": [
       2,
       1,
@@ -2819,7 +2798,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 8,
      "storico_pos": [
       35,
       22,
@@ -2860,7 +2838,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 9,
      "storico_pos": [
       13,
       22,
@@ -2898,7 +2875,6 @@
        "pos": 2
       }
      ],
-     "finale": 10,
      "storico_pos": [
       19,
       19,
@@ -2938,7 +2914,6 @@
        "pos": 5
       }
      ],
-     "finale": 11,
      "storico_pos": [
       25,
       12,
@@ -2979,7 +2954,6 @@
        "pos": 4
       }
      ],
-     "finale": 12,
      "storico_pos": [
       1,
       4,
@@ -3018,7 +2992,6 @@
        "pos": 6
       }
      ],
-     "finale": 13,
      "storico_pos": [
       56,
       29,
@@ -3057,7 +3030,6 @@
        "pos": 4
       }
      ],
-     "finale": 14,
      "storico_pos": [
       9,
       5,
@@ -5183,7 +5155,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 1,
      "storico_pos": [
       6,
       2,
@@ -5224,7 +5195,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 2,
      "storico_pos": [
       6,
       1,
@@ -5269,7 +5239,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 3,
      "storico_pos": [
       11,
       18,
@@ -5308,7 +5277,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 4,
      "storico_pos": [
       11,
       2,
@@ -5347,7 +5315,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 5,
      "storico_pos": [
       6,
       34,
@@ -5391,7 +5358,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 6,
      "storico_pos": [
       56,
       56,
@@ -5474,7 +5440,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 7,
      "storico_pos": [
       1,
       25,
@@ -5513,7 +5478,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 8,
      "storico_pos": [
       23,
       16,
@@ -5553,7 +5517,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 9,
      "storico_pos": [
       30,
       32,
@@ -5591,7 +5554,6 @@
        "pos": 6
       }
      ],
-     "finale": 10,
      "storico_pos": [
       36,
       9,
@@ -5629,7 +5591,6 @@
        "pole": true
       }
      ],
-     "finale": 11,
      "storico_pos": [
       null,
       null,
@@ -5667,7 +5628,6 @@
        "pos": 4
       }
      ],
-     "finale": 12,
      "storico_pos": [
       18,
       5,
@@ -5706,7 +5666,6 @@
        "pos": 6
       }
      ],
-     "finale": 13,
      "storico_pos": [
       11,
       2,
@@ -5744,7 +5703,6 @@
        "pos": 8
       }
      ],
-     "finale": 14,
      "storico_pos": [
       36,
       23,
@@ -8012,7 +7970,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 1,
      "storico_pos": [
       1,
       2,
@@ -8054,7 +8011,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 2,
      "storico_pos": [
       5,
       1,
@@ -8096,7 +8052,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 3,
      "storico_pos": [
       4,
       2,
@@ -8139,7 +8094,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 4,
      "storico_pos": [
       null,
       null,
@@ -8178,7 +8132,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 5,
      "storico_pos": [
       10,
       5,
@@ -8218,7 +8171,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 6,
      "storico_pos": [
       10,
       5,
@@ -8257,7 +8209,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 7,
      "storico_pos": [
       10,
       7,
@@ -8297,7 +8248,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 8,
      "storico_pos": [
       3,
       4,
@@ -8337,7 +8287,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 9,
      "storico_pos": [
       1,
       20,
@@ -8377,7 +8326,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 10,
      "storico_pos": [
       15,
       10,
@@ -8419,7 +8367,6 @@
        "fl": true
       }
      ],
-     "finale": 11,
      "storico_pos": [
       null,
       null,
@@ -8459,7 +8406,6 @@
        "pos": 3
       }
      ],
-     "finale": 12,
      "storico_pos": [
       52,
       17,
@@ -8497,7 +8443,6 @@
        "pos": 5
       }
      ],
-     "finale": 13,
      "storico_pos": [
       21,
       25,
@@ -8611,7 +8556,6 @@
        "fl": true
       }
      ],
-     "finale": 14,
      "storico_pos": [
       5,
       7,
@@ -10390,7 +10334,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 1,
      "storico_pos": [
       6,
       1,
@@ -10431,7 +10374,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 2,
      "storico_pos": [
       2,
       1,
@@ -10474,7 +10416,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 3,
      "storico_pos": [
       2,
       4,
@@ -10514,7 +10455,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 4,
      "storico_pos": [
       22,
       11,
@@ -10555,7 +10495,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 5,
      "storico_pos": [
       27,
       14,
@@ -10597,7 +10536,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 6,
      "storico_pos": [
       17,
       19,
@@ -10641,7 +10579,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 7,
      "storico_pos": [
       52,
       37,
@@ -10681,7 +10618,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 8,
      "storico_pos": [
       17,
       16,
@@ -10724,7 +10660,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 9,
      "storico_pos": [
       1,
       8,
@@ -10764,7 +10699,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 10,
      "storico_pos": [
       2,
       10,
@@ -10804,7 +10738,6 @@
        "pole": true
       }
      ],
-     "finale": 11,
      "storico_pos": [
       6,
       5,
@@ -10842,7 +10775,6 @@
        "pos": 8
       }
      ],
-     "finale": 12,
      "storico_pos": [
       11,
       7,
@@ -10883,7 +10815,6 @@
        "fl": true
       }
      ],
-     "finale": 13,
      "storico_pos": [
       11,
       16,
@@ -10959,7 +10890,6 @@
        "pos": 4
       }
      ],
-     "finale": 14,
      "storico_pos": [
       52,
       42,
@@ -12925,7 +12855,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 1,
      "storico_pos": [
       2,
       2,
@@ -12969,7 +12898,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 2,
      "storico_pos": [
       7,
       13,
@@ -13009,7 +12937,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 3,
      "storico_pos": [
       10,
       10,
@@ -13048,7 +12975,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 4,
      "storico_pos": [
       7,
       8,
@@ -13087,7 +13013,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 5,
      "storico_pos": [
       4,
       3,
@@ -13128,7 +13053,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 6,
      "storico_pos": [
       4,
       9,
@@ -13173,7 +13097,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 7,
      "storico_pos": [
       1,
       1,
@@ -13254,7 +13177,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 8,
      "storico_pos": [
       10,
       16,
@@ -13294,7 +13216,6 @@
       }
      ],
      "movimento": "promosso",
-     "finale": 9,
      "storico_pos": [
       27,
       18,
@@ -13333,7 +13254,6 @@
        "pos": 3
       }
      ],
-     "finale": 10,
      "storico_pos": [
       7,
       10,
@@ -13372,7 +13292,6 @@
        "pos": 1
       }
      ],
-     "finale": 11,
      "storico_pos": [
       17,
       37,
@@ -13413,7 +13332,6 @@
        "pos": 6
       }
      ],
-     "finale": 12,
      "storico_pos": [
       17,
       7,
@@ -13453,7 +13371,6 @@
        "pole": true
       }
      ],
-     "finale": 13,
      "storico_pos": [
       22,
       12,
@@ -13492,7 +13409,6 @@
        "pos": 3
       }
      ],
-     "finale": 14,
      "storico_pos": [
       17,
       21,
