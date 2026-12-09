@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-09T18:52:34+00:00",
+    "updated_at": "2026-12-09T22:21:06+00:00",
     "fonte": "gt-gridstats.com (dati Sport Mode Gran Turismo 7)",
     "piloti_gtv": 25,
     "piloti_con_dati": 24,
@@ -20,7 +20,7 @@
         "chiusura": "2026-12-17T06:59:59Z",
         "miglior_tempo": "1:03.418",
         "leader": "AT__1826",
-        "partecipanti": 95691,
+        "partecipanti": 96966,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": [
@@ -97,7 +97,7 @@
         "chiusura": "2026-12-10T06:59:59Z",
         "miglior_tempo": "1:36.532",
         "leader": "ALN_Sillon40",
-        "partecipanti": 149248,
+        "partecipanti": 150453,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": [
@@ -222,7 +222,7 @@
         "chiusura": "2026-12-10T06:59:59Z",
         "miglior_tempo": "1:36.644",
         "leader": "gyalog_kakukk123",
-        "partecipanti": 113046,
+        "partecipanti": 114116,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": [
