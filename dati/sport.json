@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-09T22:21:06+00:00",
+    "updated_at": "2026-12-09T23:31:11+00:00",
     "fonte": "gt-gridstats.com (dati Sport Mode Gran Turismo 7)",
     "piloti_gtv": 25,
     "piloti_con_dati": 24,
@@ -18,9 +18,9 @@
         "fine": "17 Dic 2026",
         "scadenza": "17 Dic 2026",
         "chiusura": "2026-12-17T06:59:59Z",
-        "miglior_tempo": "1:03.418",
-        "leader": "AT__1826",
-        "partecipanti": 96966,
+        "miglior_tempo": "1:03.416",
+        "leader": "ran251087",
+        "partecipanti": 97317,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": [
@@ -34,7 +34,7 @@
             "pos_assoluta": 2522,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
-            "distacco_assoluto_pct": 2.085
+            "distacco_assoluto_pct": 2.088
           },
           {
             "psn": "GTV_legendafluo",
@@ -46,7 +46,7 @@
             "pos_assoluta": 7814,
             "pos_gtv": 2,
             "distacco_gtv_pct": 0.7,
-            "distacco_assoluto_pct": 2.799
+            "distacco_assoluto_pct": 2.802
           },
           {
             "psn": "Mirco94-",
@@ -58,7 +58,7 @@
             "pos_assoluta": 21033,
             "pos_gtv": 3,
             "distacco_gtv_pct": 1.813,
-            "distacco_assoluto_pct": 3.936
+            "distacco_assoluto_pct": 3.939
           },
           {
             "psn": "Giusdandri",
@@ -70,7 +70,7 @@
             "pos_assoluta": 29447,
             "pos_gtv": 4,
             "distacco_gtv_pct": 2.288,
-            "distacco_assoluto_pct": 4.42
+            "distacco_assoluto_pct": 4.423
           },
           {
             "psn": "Yukimura9221",
@@ -82,7 +82,7 @@
             "pos_assoluta": 46547,
             "pos_gtv": 5,
             "distacco_gtv_pct": 3.108,
-            "distacco_assoluto_pct": 5.257
+            "distacco_assoluto_pct": 5.261
           }
         ]
       },
@@ -97,7 +97,7 @@
         "chiusura": "2026-12-10T06:59:59Z",
         "miglior_tempo": "1:36.532",
         "leader": "ALN_Sillon40",
-        "partecipanti": 150453,
+        "partecipanti": 150782,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": [
@@ -222,7 +222,7 @@
         "chiusura": "2026-12-10T06:59:59Z",
         "miglior_tempo": "1:36.644",
         "leader": "gyalog_kakukk123",
-        "partecipanti": 114116,
+        "partecipanti": 114414,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": [
