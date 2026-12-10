@@ -1,27 +1,72 @@
 {
   "meta": {
-    "updated_at": "2026-12-10T06:48:13+00:00",
+    "updated_at": "2026-12-10T20:50:34+00:00",
     "fonte": "gt-gridstats.com (dati Sport Mode Gran Turismo 7)",
     "piloti_gtv": 25,
     "piloti_con_dati": 24,
     "nota": "Sito non ufficiale della community, non affiliato a Polyphony Digital/Sony.",
-    "fonte_ufficiale": "HTTPError: HTTP Error 403: Forbidden"
+    "fonte_ufficiale": "ok"
   },
   "time_trial": {
     "attivi": [
       {
+        "nome": "Unknown Track",
+        "pista": "Unknown Track",
+        "logo": null,
+        "auto": "BMW 2002 Turbo '74",
+        "inizio": "10 Dic 2026",
+        "fine": "24 Dic 2026",
+        "scadenza": "24 Dic 2026",
+        "chiusura": "2026-12-24T06:59:59Z",
+        "miglior_tempo": "0:45.423",
+        "leader": "MetalGear9493",
+        "partecipanti": 29891,
+        "fonte_leader": "ufficiale",
+        "conclusa": false,
+        "classifica": [
+          {
+            "psn": "Giusdandri",
+            "gt7name": "Giusdandri",
+            "numero": "87",
+            "squadra": "GTV",
+            "tempo": "0:47.886",
+            "tempo_ms": 47886,
+            "pos_assoluta": 9731,
+            "pos_gtv": 1,
+            "distacco_gtv_pct": 0.0,
+            "distacco_assoluto_pct": 5.422
+          }
+        ]
+      },
+      {
         "nome": "Tsukuba Circuit",
         "pista": "Tsukuba Circuit",
         "logo": "images/tracks/tsukuba.png",
-        "auto": "Mitsubishi Lancer Evolution VIII MR GSR '04",
+        "auto": "Toyota GR86 Drift Car '24",
+        "inizio": "10 Dic 2026",
+        "fine": "24 Dic 2026",
+        "scadenza": "24 Dic 2026",
+        "chiusura": "2026-12-24T06:59:59Z",
+        "miglior_tempo": "1:03.416",
+        "leader": "ran251087",
+        "partecipanti": null,
+        "fonte_leader": "gt-gridstats",
+        "conclusa": false,
+        "classifica": []
+      },
+      {
+        "nome": "Tsukuba Circuit",
+        "pista": "Tsukuba Circuit",
+        "logo": "images/tracks/tsukuba.png",
+        "auto": "Toyota GR86 Drift Car '24",
         "inizio": "03 Dic 2026",
         "fine": "17 Dic 2026",
         "scadenza": "17 Dic 2026",
         "chiusura": "2026-12-17T06:59:59Z",
-        "miglior_tempo": "1:03.447",
-        "leader": "Blackwing-_rako",
-        "partecipanti": 97317,
-        "fonte_leader": "gt-gridstats",
+        "miglior_tempo": "1:03.416",
+        "leader": "ran251087",
+        "partecipanti": 105999,
+        "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": [
           {
@@ -31,10 +76,10 @@
             "squadra": "GTV",
             "tempo": "1:04.740",
             "tempo_ms": 64740,
-            "pos_assoluta": 2522,
+            "pos_assoluta": 2955,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
-            "distacco_assoluto_pct": 2.038
+            "distacco_assoluto_pct": 2.088
           },
           {
             "psn": "GTV_legendafluo",
@@ -43,10 +88,10 @@
             "squadra": "GTV",
             "tempo": "1:05.193",
             "tempo_ms": 65193,
-            "pos_assoluta": 7814,
+            "pos_assoluta": 9645,
             "pos_gtv": 2,
             "distacco_gtv_pct": 0.7,
-            "distacco_assoluto_pct": 2.752
+            "distacco_assoluto_pct": 2.802
           },
           {
             "psn": "Mirco94-",
@@ -58,7 +103,7 @@
             "pos_assoluta": 21033,
             "pos_gtv": 3,
             "distacco_gtv_pct": 1.813,
-            "distacco_assoluto_pct": 3.888
+            "distacco_assoluto_pct": 3.939
           },
           {
             "psn": "Giusdandri",
@@ -70,7 +115,7 @@
             "pos_assoluta": 29447,
             "pos_gtv": 4,
             "distacco_gtv_pct": 2.288,
-            "distacco_assoluto_pct": 4.372
+            "distacco_assoluto_pct": 4.423
           },
           {
             "psn": "Yukimura9221",
@@ -82,24 +127,26 @@
             "pos_assoluta": 46547,
             "pos_gtv": 5,
             "distacco_gtv_pct": 3.108,
-            "distacco_assoluto_pct": 5.209
+            "distacco_assoluto_pct": 5.261
           }
         ]
-      },
+      }
+    ],
+    "passati": [
       {
         "nome": "Fuji International Speedway",
         "pista": "Fuji International Speedway",
         "logo": "images/tracks/fuji.png",
-        "auto": "Ferrari 296 GT3 '23",
+        "auto": "Ferrari 296 GT3",
         "inizio": "26 Nov 2026",
         "fine": "10 Dic 2026",
         "scadenza": "10 Dic 2026",
         "chiusura": "2026-12-10T06:59:59Z",
-        "miglior_tempo": "1:36.532",
-        "leader": "ALN_Sillon40",
-        "partecipanti": 150782,
-        "fonte_leader": "gt-gridstats",
-        "conclusa": false,
+        "miglior_tempo": "1:36.644",
+        "leader": "gyalog_kakukk123",
+        "partecipanti": 115453,
+        "fonte_leader": "ufficiale",
+        "conclusa": true,
         "classifica": [
           {
             "psn": "GTV_legendafluo",
@@ -111,7 +158,7 @@
             "pos_assoluta": 662,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
-            "distacco_assoluto_pct": 1.332
+            "distacco_assoluto_pct": 1.215
           },
           {
             "psn": "Vale34_",
@@ -123,7 +170,7 @@
             "pos_assoluta": 1401,
             "pos_gtv": 2,
             "distacco_gtv_pct": 0.278,
-            "distacco_assoluto_pct": 1.614
+            "distacco_assoluto_pct": 1.496
           },
           {
             "psn": "marse9191",
@@ -135,7 +182,7 @@
             "pos_assoluta": 1473,
             "pos_gtv": 3,
             "distacco_gtv_pct": 0.305,
-            "distacco_assoluto_pct": 1.641
+            "distacco_assoluto_pct": 1.523
           },
           {
             "psn": "Yukimura9221",
@@ -147,7 +194,7 @@
             "pos_assoluta": 2057,
             "pos_gtv": 4,
             "distacco_gtv_pct": 0.453,
-            "distacco_assoluto_pct": 1.791
+            "distacco_assoluto_pct": 1.673
           },
           {
             "psn": "Kappaonegt",
@@ -159,7 +206,7 @@
             "pos_assoluta": 4664,
             "pos_gtv": 5,
             "distacco_gtv_pct": 0.847,
-            "distacco_assoluto_pct": 2.191
+            "distacco_assoluto_pct": 2.073
           },
           {
             "psn": "titirolamadonn",
@@ -171,7 +218,7 @@
             "pos_assoluta": 5741,
             "pos_gtv": 6,
             "distacco_gtv_pct": 0.949,
-            "distacco_assoluto_pct": 2.294
+            "distacco_assoluto_pct": 2.175
           },
           {
             "psn": "Utile_ruspante",
@@ -183,7 +230,7 @@
             "pos_assoluta": 5769,
             "pos_gtv": 7,
             "distacco_gtv_pct": 0.952,
-            "distacco_assoluto_pct": 2.297
+            "distacco_assoluto_pct": 2.178
           },
           {
             "psn": "Mirco94-",
@@ -195,7 +242,7 @@
             "pos_assoluta": 19628,
             "pos_gtv": 8,
             "distacco_gtv_pct": 1.576,
-            "distacco_assoluto_pct": 2.93
+            "distacco_assoluto_pct": 2.81
           },
           {
             "psn": "Giusdandri",
@@ -207,7 +254,7 @@
             "pos_assoluta": 44915,
             "pos_gtv": 9,
             "distacco_gtv_pct": 2.696,
-            "distacco_assoluto_pct": 4.064
+            "distacco_assoluto_pct": 3.943
           }
         ]
       },
@@ -222,9 +269,9 @@
         "chiusura": "2026-12-10T06:59:59Z",
         "miglior_tempo": "1:36.644",
         "leader": "gyalog_kakukk123",
-        "partecipanti": 114414,
-        "fonte_leader": "gt-gridstats",
-        "conclusa": false,
+        "partecipanti": 115453,
+        "fonte_leader": "ufficiale",
+        "conclusa": true,
         "classifica": [
           {
             "psn": "titirolamadonn",
@@ -287,9 +334,7 @@
             "distacco_assoluto_pct": 5.33
           }
         ]
-      }
-    ],
-    "passati": [
+      },
       {
         "nome": "Tokyo Expressway - Central Counterclockwise",
         "pista": "Tokyo Expressway - Central Counterclockwise",
@@ -299,10 +344,10 @@
         "fine": "03 Dic 2026",
         "scadenza": "03 Dic 2026",
         "chiusura": "2026-12-03T06:59:59Z",
-        "miglior_tempo": null,
-        "leader": null,
-        "partecipanti": null,
-        "fonte_leader": null,
+        "miglior_tempo": "1:21.373",
+        "leader": "L-Shooter_RB26",
+        "partecipanti": 123735,
+        "fonte_leader": "ufficiale",
         "conclusa": true,
         "classifica": [
           {
@@ -315,7 +360,7 @@
             "pos_assoluta": 1515,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
-            "distacco_assoluto_pct": null
+            "distacco_assoluto_pct": 2.406
           },
           {
             "psn": "Vale34_",
@@ -327,7 +372,7 @@
             "pos_assoluta": 3131,
             "pos_gtv": 2,
             "distacco_gtv_pct": 0.325,
-            "distacco_assoluto_pct": null
+            "distacco_assoluto_pct": 2.739
           },
           {
             "psn": "Yukimura9221",
@@ -339,7 +384,7 @@
             "pos_assoluta": 4773,
             "pos_gtv": 3,
             "distacco_gtv_pct": 0.518,
-            "distacco_assoluto_pct": null
+            "distacco_assoluto_pct": 2.937
           },
           {
             "psn": "Giusdandri",
@@ -351,7 +396,7 @@
             "pos_assoluta": 18863,
             "pos_gtv": 4,
             "distacco_gtv_pct": 3.47,
-            "distacco_assoluto_pct": null
+            "distacco_assoluto_pct": 5.96
           }
         ]
       },
@@ -364,10 +409,10 @@
         "fine": "26 Nov 2026",
         "scadenza": "26 Nov 2026",
         "chiusura": "2026-11-26T06:59:59Z",
-        "miglior_tempo": null,
-        "leader": null,
-        "partecipanti": null,
-        "fonte_leader": null,
+        "miglior_tempo": "2:08.650",
+        "leader": "L-Shooter_RB26",
+        "partecipanti": 148575,
+        "fonte_leader": "ufficiale",
         "conclusa": true,
         "classifica": [
           {
@@ -380,7 +425,7 @@
             "pos_assoluta": 1280,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
-            "distacco_assoluto_pct": null
+            "distacco_assoluto_pct": 1.935
           },
           {
             "psn": "Vale34_",
@@ -392,7 +437,7 @@
             "pos_assoluta": 2205,
             "pos_gtv": 2,
             "distacco_gtv_pct": 0.262,
-            "distacco_assoluto_pct": null
+            "distacco_assoluto_pct": 2.202
           },
           {
             "psn": "Abramo1991",
@@ -404,7 +449,7 @@
             "pos_assoluta": 34930,
             "pos_gtv": 3,
             "distacco_gtv_pct": 2.559,
-            "distacco_assoluto_pct": null
+            "distacco_assoluto_pct": 4.544
           },
           {
             "psn": "Carlos_mania",
@@ -416,7 +461,7 @@
             "pos_assoluta": 36045,
             "pos_gtv": 4,
             "distacco_gtv_pct": 2.594,
-            "distacco_assoluto_pct": null
+            "distacco_assoluto_pct": 4.58
           }
         ]
       },
@@ -424,15 +469,15 @@
         "nome": "Fuji International Speedway",
         "pista": "Fuji International Speedway",
         "logo": "images/tracks/fuji.png",
-        "auto": "Ferrari 296 GT3 '23",
+        "auto": "Jaguar F-type Gr.3",
         "inizio": "05 Nov 2026",
         "fine": "19 Nov 2026",
         "scadenza": "19 Nov 2026",
         "chiusura": "2026-11-19T06:59:59Z",
-        "miglior_tempo": "1:36.532",
-        "leader": "ALN_Sillon40",
-        "partecipanti": null,
-        "fonte_leader": "gt-gridstats",
+        "miglior_tempo": "1:39.865",
+        "leader": "N2_HyperzWC",
+        "partecipanti": 182858,
+        "fonte_leader": "ufficiale",
         "conclusa": true,
         "classifica": [
           {
@@ -445,7 +490,7 @@
             "pos_assoluta": 3535,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
-            "distacco_assoluto_pct": 5.318
+            "distacco_assoluto_pct": 1.803
           },
           {
             "psn": "Giusdandri",
@@ -457,7 +502,7 @@
             "pos_assoluta": 5149,
             "pos_gtv": 2,
             "distacco_gtv_pct": 0.164,
-            "distacco_assoluto_pct": 5.491
+            "distacco_assoluto_pct": 1.971
           },
           {
             "psn": "Yukimura9221",
@@ -469,7 +514,7 @@
             "pos_assoluta": 5752,
             "pos_gtv": 3,
             "distacco_gtv_pct": 0.213,
-            "distacco_assoluto_pct": 5.543
+            "distacco_assoluto_pct": 2.021
           },
           {
             "psn": "GTV_legendafluo",
@@ -481,7 +526,7 @@
             "pos_assoluta": 5927,
             "pos_gtv": 4,
             "distacco_gtv_pct": 0.225,
-            "distacco_assoluto_pct": 5.556
+            "distacco_assoluto_pct": 2.033
           },
           {
             "psn": "Abramo1991",
@@ -493,7 +538,7 @@
             "pos_assoluta": 18423,
             "pos_gtv": 5,
             "distacco_gtv_pct": 0.808,
-            "distacco_assoluto_pct": 6.169
+            "distacco_assoluto_pct": 2.626
           },
           {
             "psn": "Mirco94-",
@@ -505,7 +550,7 @@
             "pos_assoluta": 25615,
             "pos_gtv": 6,
             "distacco_gtv_pct": 0.98,
-            "distacco_assoluto_pct": 6.35
+            "distacco_assoluto_pct": 2.801
           },
           {
             "psn": "GTS-codebreaker",
@@ -517,245 +562,7 @@
             "pos_assoluta": 39039,
             "pos_gtv": 7,
             "distacco_gtv_pct": 1.39,
-            "distacco_assoluto_pct": 6.782
-          }
-        ]
-      },
-      {
-        "nome": "Nürburgring GP",
-        "pista": "Nürburgring GP",
-        "logo": "images/tracks/nurburgring.png",
-        "auto": "Porsche 911 GT3 R (992)",
-        "inizio": "02 Nov 2026",
-        "fine": "16 Nov 2026",
-        "scadenza": "16 Nov 2026",
-        "chiusura": "2026-11-16T06:59:59Z",
-        "miglior_tempo": null,
-        "leader": null,
-        "partecipanti": null,
-        "fonte_leader": null,
-        "conclusa": true,
-        "classifica": [
-          {
-            "psn": "GTV_legendafluo",
-            "gt7name": "GTV-Oriano06",
-            "numero": "6",
-            "squadra": "GTV",
-            "tempo": "1:58.716",
-            "tempo_ms": 118716,
-            "pos_assoluta": 497,
-            "pos_gtv": 1,
-            "distacco_gtv_pct": 0.0,
-            "distacco_assoluto_pct": null
-          },
-          {
-            "psn": "Kappaonegt",
-            "gt7name": "Kevin",
-            "numero": "26",
-            "squadra": "GTV",
-            "tempo": "1:59.080",
-            "tempo_ms": 119080,
-            "pos_assoluta": 1095,
-            "pos_gtv": 2,
-            "distacco_gtv_pct": 0.307,
-            "distacco_assoluto_pct": null
-          },
-          {
-            "psn": "titirolamadonn",
-            "gt7name": "Bowie knife99",
-            "numero": "666",
-            "squadra": "GTV",
-            "tempo": "1:59.384",
-            "tempo_ms": 119384,
-            "pos_assoluta": 1854,
-            "pos_gtv": 3,
-            "distacco_gtv_pct": 0.563,
-            "distacco_assoluto_pct": null
-          },
-          {
-            "psn": "marse9191",
-            "gt7name": "Brook24",
-            "numero": "24",
-            "squadra": "GTV",
-            "tempo": "1:59.448",
-            "tempo_ms": 119448,
-            "pos_assoluta": 2082,
-            "pos_gtv": 4,
-            "distacco_gtv_pct": 0.617,
-            "distacco_assoluto_pct": null
-          },
-          {
-            "psn": "Vale34_",
-            "gt7name": "Vale34",
-            "numero": "34",
-            "squadra": "GTV",
-            "tempo": "1:59.709",
-            "tempo_ms": 119709,
-            "pos_assoluta": 3532,
-            "pos_gtv": 5,
-            "distacco_gtv_pct": 0.836,
-            "distacco_assoluto_pct": null
-          },
-          {
-            "psn": "Snake-asr88",
-            "gt7name": "Iceman",
-            "numero": "8",
-            "squadra": "GTV",
-            "tempo": "1:59.739",
-            "tempo_ms": 119739,
-            "pos_assoluta": 3756,
-            "pos_gtv": 6,
-            "distacco_gtv_pct": 0.862,
-            "distacco_assoluto_pct": null
-          },
-          {
-            "psn": "Mirco94-",
-            "gt7name": "Mirco",
-            "numero": "94",
-            "squadra": "JGTV",
-            "tempo": "1:59.837",
-            "tempo_ms": 119837,
-            "pos_assoluta": 4699,
-            "pos_gtv": 7,
-            "distacco_gtv_pct": 0.944,
-            "distacco_assoluto_pct": null
-          },
-          {
-            "psn": "Giusdandri",
-            "gt7name": "Giusdandri",
-            "numero": "87",
-            "squadra": "GTV",
-            "tempo": "1:59.872",
-            "tempo_ms": 119872,
-            "pos_assoluta": 5135,
-            "pos_gtv": 8,
-            "distacco_gtv_pct": 0.974,
-            "distacco_assoluto_pct": null
-          },
-          {
-            "psn": "Fil_GTracing",
-            "gt7name": "F.Kaniewski",
-            "numero": "73",
-            "squadra": "GTV",
-            "tempo": "2:00.078",
-            "tempo_ms": 120078,
-            "pos_assoluta": 7964,
-            "pos_gtv": 9,
-            "distacco_gtv_pct": 1.147,
-            "distacco_assoluto_pct": null
-          },
-          {
-            "psn": "Yukimura9221",
-            "gt7name": "Yukimura",
-            "numero": "106",
-            "squadra": "GTV",
-            "tempo": "2:00.232",
-            "tempo_ms": 120232,
-            "pos_assoluta": 10736,
-            "pos_gtv": 10,
-            "distacco_gtv_pct": 1.277,
-            "distacco_assoluto_pct": null
-          },
-          {
-            "psn": "Utile_ruspante",
-            "gt7name": "Barda88",
-            "numero": "88",
-            "squadra": "GTV",
-            "tempo": "2:00.401",
-            "tempo_ms": 120401,
-            "pos_assoluta": 13349,
-            "pos_gtv": 11,
-            "distacco_gtv_pct": 1.419,
-            "distacco_assoluto_pct": null
-          },
-          {
-            "psn": "SP_Samuele",
-            "gt7name": "Zabo",
-            "numero": "25",
-            "squadra": "GTV",
-            "tempo": "2:00.487",
-            "tempo_ms": 120487,
-            "pos_assoluta": 14078,
-            "pos_gtv": 12,
-            "distacco_gtv_pct": 1.492,
-            "distacco_assoluto_pct": null
-          },
-          {
-            "psn": "Abramo1991",
-            "gt7name": "Maverick",
-            "numero": "14",
-            "squadra": "GTV",
-            "tempo": "2:01.681",
-            "tempo_ms": 121681,
-            "pos_assoluta": 31104,
-            "pos_gtv": 13,
-            "distacco_gtv_pct": 2.498,
-            "distacco_assoluto_pct": null
-          }
-        ]
-      },
-      {
-        "nome": "Blue Moon Bay Speedway - Infield A",
-        "pista": "Blue Moon Bay Speedway - Infield A",
-        "logo": "images/tracks/bluemoonbay.png",
-        "auto": "Maserati A6GCS/53 Spyder",
-        "inizio": "29 Ott 2026",
-        "fine": "12 Nov 2026",
-        "scadenza": "12 Nov 2026",
-        "chiusura": "2026-11-12T06:59:59Z",
-        "miglior_tempo": null,
-        "leader": null,
-        "partecipanti": null,
-        "fonte_leader": null,
-        "conclusa": true,
-        "classifica": [
-          {
-            "psn": "Vale34_",
-            "gt7name": "Vale34",
-            "numero": "34",
-            "squadra": "GTV",
-            "tempo": "1:22.574",
-            "tempo_ms": 82574,
-            "pos_assoluta": 5448,
-            "pos_gtv": 1,
-            "distacco_gtv_pct": 0.0,
-            "distacco_assoluto_pct": null
-          },
-          {
-            "psn": "Snake-asr88",
-            "gt7name": "Iceman",
-            "numero": "8",
-            "squadra": "GTV",
-            "tempo": "1:23.177",
-            "tempo_ms": 83177,
-            "pos_assoluta": 19795,
-            "pos_gtv": 2,
-            "distacco_gtv_pct": 0.73,
-            "distacco_assoluto_pct": null
-          },
-          {
-            "psn": "Abramo1991",
-            "gt7name": "Maverick",
-            "numero": "14",
-            "squadra": "GTV",
-            "tempo": "1:24.762",
-            "tempo_ms": 84762,
-            "pos_assoluta": 50818,
-            "pos_gtv": 3,
-            "distacco_gtv_pct": 2.65,
-            "distacco_assoluto_pct": null
-          },
-          {
-            "psn": "Carlos_mania",
-            "gt7name": "Sun|)own",
-            "numero": "54",
-            "squadra": "GTV",
-            "tempo": "1:26.902",
-            "tempo_ms": 86902,
-            "pos_assoluta": 52937,
-            "pos_gtv": 4,
-            "distacco_gtv_pct": 5.241,
-            "distacco_assoluto_pct": null
+            "distacco_assoluto_pct": 3.218
           }
         ]
       }
@@ -773,8 +580,8 @@
       "dr": "B",
       "sr": "S",
       "miglior_rank": 497,
-      "rank_medio": 26934,
-      "eventi_pubblicati": 113,
+      "rank_medio": 26226,
+      "eventi_pubblicati": 122,
       "ultimo_evento_data": "2026-12-17",
       "ultimo_evento": "Tsukuba Circuit",
       "ultima_gara": "SUGO International Racing Course",
@@ -782,7 +589,7 @@
         {
           "data": "2026-12-17",
           "tipo": "time_trial",
-          "rank": 7814,
+          "rank": 9645,
           "tempo": "1:05.193",
           "evento": "Tsukuba Circuit"
         },
@@ -890,6 +697,13 @@
           "rank": 40621,
           "tempo": "1:40.576",
           "evento": "Dragon Trail - Seaside"
+        },
+        {
+          "data": "2026-08-31",
+          "tipo": "gara",
+          "rank": 12164,
+          "tempo": "1:47.021",
+          "evento": "Watkins Glen - Long Course"
         },
         {
           "data": "2026-08-31",
@@ -1015,6 +829,13 @@
           "tipo": "gara",
           "rank": 17906,
           "tempo": "1:57.743",
+          "evento": "Watkins Glen - Long Course"
+        },
+        {
+          "data": "2026-02-23",
+          "tipo": "gara",
+          "rank": 17906,
+          "tempo": "1:57.743",
           "evento": "Watkins Glen Long Course"
         },
         {
@@ -1092,6 +913,13 @@
           "tipo": "gara",
           "rank": 39218,
           "tempo": "0:47.946",
+          "evento": "Daytona - Tri-Oval"
+        },
+        {
+          "data": "2025-10-06",
+          "tipo": "gara",
+          "rank": 39218,
+          "tempo": "0:47.946",
           "evento": "Daytona Tri-Oval"
         },
         {
@@ -1120,6 +948,13 @@
           "tipo": "gara",
           "rank": 20308,
           "tempo": "1:43.232",
+          "evento": "Circuit de Barcelona-Catalunya - GP Layout No Chicane"
+        },
+        {
+          "data": "2025-09-22",
+          "tipo": "gara",
+          "rank": 20308,
+          "tempo": "1:43.232",
           "evento": "Circuit de Barcelona-Catalunya GP Layout No Chicane"
         },
         {
@@ -1142,6 +977,13 @@
           "rank": 43955,
           "tempo": "2:08.250",
           "evento": "Nürburgring GP"
+        },
+        {
+          "data": "2025-08-25",
+          "tipo": "gara",
+          "rank": 8646,
+          "tempo": "1:47.793",
+          "evento": "Watkins Glen - Long Course"
         },
         {
           "data": "2025-08-25",
@@ -1239,6 +1081,13 @@
           "tipo": "gara",
           "rank": 13518,
           "tempo": "1:41.782",
+          "evento": "Circuit de Barcelona-Catalunya - GP Layout No Chicane"
+        },
+        {
+          "data": "2025-06-16",
+          "tipo": "gara",
+          "rank": 13518,
+          "tempo": "1:41.782",
           "evento": "Circuit de Barcelona-Catalunya GP Layout No Chicane"
         },
         {
@@ -1282,6 +1131,13 @@
           "rank": 19425,
           "tempo": "1:38.040",
           "evento": "Suzuka Circuit"
+        },
+        {
+          "data": "2025-03-17",
+          "tipo": "gara",
+          "rank": 15785,
+          "tempo": "1:32.434",
+          "evento": "Brands Hatch - Grand Prix Circuit"
         },
         {
           "data": "2025-03-17",
@@ -1352,6 +1208,13 @@
           "rank": 74860,
           "tempo": "1:25.588",
           "evento": "Red Bull Ring"
+        },
+        {
+          "data": "2024-11-04",
+          "tipo": "gara",
+          "rank": 18374,
+          "tempo": "1:43.180",
+          "evento": "Circuit de Barcelona-Catalunya - GP Layout No Chicane"
         },
         {
           "data": "2024-11-04",
@@ -1477,6 +1340,13 @@
           "tipo": "gara",
           "rank": 8268,
           "tempo": "1:41.947",
+          "evento": "Circuit de Barcelona-Catalunya - GP Layout No Chicane"
+        },
+        {
+          "data": "2024-08-19",
+          "tipo": "gara",
+          "rank": 8268,
+          "tempo": "1:41.947",
           "evento": "Circuit de Barcelona-Catalunya GP Layout No Chicane"
         },
         {
@@ -1581,8 +1451,8 @@
       "dr": "A",
       "sr": "S",
       "miglior_rank": 1238,
-      "rank_medio": 30877,
-      "eventi_pubblicati": 106,
+      "rank_medio": 30182,
+      "eventi_pubblicati": 110,
       "ultimo_evento_data": "2026-12-07",
       "ultimo_evento": "Nürburgring GP",
       "ultima_gara": "Autodrome Lago Maggiore - Full Course Reverse",
@@ -1590,7 +1460,7 @@
         {
           "data": "2026-12-07",
           "tipo": "gara",
-          "rank": 1629,
+          "rank": 2698,
           "tempo": "2:09.321",
           "evento": "Autodrome Lago Maggiore - Full Course Reverse"
         },
@@ -1942,6 +1812,13 @@
           "tipo": "gara",
           "rank": 7340,
           "tempo": "1:48.588",
+          "evento": "Circuit de Barcelona-Catalunya - GP Layout No Chicane"
+        },
+        {
+          "data": "2024-12-23",
+          "tipo": "gara",
+          "rank": 7340,
+          "tempo": "1:48.588",
           "evento": "Circuit de Barcelona-Catalunya GP Layout No Chicane"
         },
         {
@@ -1991,7 +1868,7 @@
           "tipo": "gara",
           "rank": 8763,
           "tempo": "1:30.941",
-          "evento": "Watkins Glen Long Course"
+          "evento": "Watkins Glen - Long Course"
         },
         {
           "data": "2024-10-21",
@@ -1999,6 +1876,13 @@
           "rank": 6793,
           "tempo": "1:20.425",
           "evento": "Nürburgring Sprint"
+        },
+        {
+          "data": "2024-10-21",
+          "tipo": "gara",
+          "rank": 8763,
+          "tempo": "1:30.941",
+          "evento": "Watkins Glen Long Course"
         },
         {
           "data": "2024-10-10",
@@ -2034,6 +1918,20 @@
           "rank": 28319,
           "tempo": "1:29.264",
           "evento": "Deep Forest Raceway Reverse"
+        },
+        {
+          "data": "2024-09-16",
+          "tipo": "gara",
+          "rank": 25507,
+          "tempo": "0:49.080",
+          "evento": "Brands Hatch - Indy Circuit"
+        },
+        {
+          "data": "2024-09-16",
+          "tipo": "gara",
+          "rank": 4371,
+          "tempo": "1:23.046",
+          "evento": "Watkins Glen - Short Course"
         },
         {
           "data": "2024-09-16",
@@ -2340,8 +2238,8 @@
       "dr": "C",
       "sr": "A",
       "miglior_rank": 5983,
-      "rank_medio": 47041,
-      "eventi_pubblicati": 95,
+      "rank_medio": 45355,
+      "eventi_pubblicati": 104,
       "ultimo_evento_data": "2026-08-27",
       "ultimo_evento": "Autopolis International Racing Course - Short Course",
       "ultima_gara": "Yas Marina Circuit",
@@ -2415,6 +2313,13 @@
           "rank": 72091,
           "tempo": "1:02.111",
           "evento": "Willow Springs International Raceway: Horse Thief Mile"
+        },
+        {
+          "data": "2026-07-06",
+          "tipo": "gara",
+          "rank": 30758,
+          "tempo": "1:35.151",
+          "evento": "Watkins Glen - Long Course"
         },
         {
           "data": "2026-07-06",
@@ -2512,6 +2417,13 @@
           "tipo": "gara",
           "rank": 19532,
           "tempo": "1:26.707",
+          "evento": "Brands Hatch - Grand Prix Circuit"
+        },
+        {
+          "data": "2026-03-16",
+          "tipo": "gara",
+          "rank": 19532,
+          "tempo": "1:26.707",
           "evento": "Brands Hatch Grand Prix Circuit"
         },
         {
@@ -2526,7 +2438,7 @@
           "tipo": "gara",
           "rank": 21180,
           "tempo": "1:58.032",
-          "evento": "Watkins Glen Long Course"
+          "evento": "Watkins Glen - Long Course"
         },
         {
           "data": "2026-02-23",
@@ -2534,6 +2446,13 @@
           "rank": 50452,
           "tempo": "2:09.362",
           "evento": "Mount Panorama Motor Racing Circuit"
+        },
+        {
+          "data": "2026-02-23",
+          "tipo": "gara",
+          "rank": 21180,
+          "tempo": "1:58.032",
+          "evento": "Watkins Glen Long Course"
         },
         {
           "data": "2026-02-16",
@@ -2555,6 +2474,13 @@
           "rank": 81176,
           "tempo": "1:40.510",
           "evento": "Suzuka Circuit"
+        },
+        {
+          "data": "2025-10-27",
+          "tipo": "gara",
+          "rank": 23427,
+          "tempo": "1:48.634",
+          "evento": "Daytona - Road Course"
         },
         {
           "data": "2025-10-27",
@@ -2680,6 +2606,13 @@
           "tipo": "gara",
           "rank": 59490,
           "tempo": "1:50.264",
+          "evento": "Watkins Glen - Long Course"
+        },
+        {
+          "data": "2025-04-07",
+          "tipo": "gara",
+          "rank": 59490,
+          "tempo": "1:50.264",
           "evento": "Watkins Glen Long Course"
         },
         {
@@ -2709,6 +2642,13 @@
           "rank": 29622,
           "tempo": "1:39.572",
           "evento": "Dragon Trail - Seaside"
+        },
+        {
+          "data": "2025-02-24",
+          "tipo": "gara",
+          "rank": 25825,
+          "tempo": "1:57.768",
+          "evento": "Watkins Glen - Long Course"
         },
         {
           "data": "2025-02-24",
@@ -2778,6 +2718,13 @@
           "tipo": "gara",
           "rank": 16729,
           "tempo": "1:32.703",
+          "evento": "Watkins Glen - Long Course"
+        },
+        {
+          "data": "2024-10-21",
+          "tipo": "gara",
+          "rank": 16729,
+          "tempo": "1:32.703",
           "evento": "Watkins Glen Long Course"
         },
         {
@@ -2800,6 +2747,13 @@
           "rank": 9048,
           "tempo": "1:56.242",
           "evento": "Nürburgring GP"
+        },
+        {
+          "data": "2024-09-30",
+          "tipo": "gara",
+          "rank": 40355,
+          "tempo": "1:49.925",
+          "evento": "Daytona - Road Course"
         },
         {
           "data": "2024-09-30",
@@ -2898,6 +2852,13 @@
           "rank": 12390,
           "tempo": "1:40.405",
           "evento": "Fuji International Speedway"
+        },
+        {
+          "data": "2024-05-27",
+          "tipo": "gara",
+          "rank": 10696,
+          "tempo": "1:24.693",
+          "evento": "Brands Hatch - Grand Prix Circuit"
         },
         {
           "data": "2024-05-27",
@@ -3022,8 +2983,8 @@
       "dr": "B",
       "sr": "S",
       "miglior_rank": 4810,
-      "rank_medio": 32666,
-      "eventi_pubblicati": 130,
+      "rank_medio": 32156,
+      "eventi_pubblicati": 133,
       "ultimo_evento_data": "2026-11-26",
       "ultimo_evento": "Watkins Glen Long Course",
       "ultima_gara": "Red Bull Ring",
@@ -3104,6 +3065,13 @@
           "rank": 7905,
           "tempo": "1:51.538",
           "evento": "Autodromo Nazionale Monza"
+        },
+        {
+          "data": "2026-09-14",
+          "tipo": "gara",
+          "rank": 7090,
+          "tempo": "1:30.833",
+          "evento": "Brands Hatch - Grand Prix Circuit"
         },
         {
           "data": "2026-09-14",
@@ -3831,6 +3799,13 @@
           "tipo": "gara",
           "rank": 15598,
           "tempo": "1:54.733",
+          "evento": "Watkins Glen - Long Course"
+        },
+        {
+          "data": "2024-04-01",
+          "tipo": "gara",
+          "rank": 15598,
+          "tempo": "1:54.733",
           "evento": "Watkins Glen Long Course"
         },
         {
@@ -3929,6 +3904,13 @@
           "tipo": "gara",
           "rank": 7519,
           "tempo": "1:45.667",
+          "evento": "Watkins Glen - Long Course"
+        },
+        {
+          "data": "2024-01-29",
+          "tipo": "gara",
+          "rank": 7519,
+          "tempo": "1:45.667",
           "evento": "Watkins Glen Long Course"
         },
         {
@@ -3949,8 +3931,8 @@
       "dr": "A+",
       "sr": "S",
       "miglior_rank": 37,
-      "rank_medio": 7406,
-      "eventi_pubblicati": 124,
+      "rank_medio": 7368,
+      "eventi_pubblicati": 125,
       "ultimo_evento_data": "2026-10-29",
       "ultimo_evento": "Sportsland SUGO",
       "ultima_gara": "Sardegna - Road Track - A",
@@ -4388,6 +4370,13 @@
           "rank": 450,
           "tempo": "1:45.568",
           "evento": "Brands Hatch Grand Prix Circuit"
+        },
+        {
+          "data": "2024-05-27",
+          "tipo": "gara",
+          "rank": 2678,
+          "tempo": "1:23.489",
+          "evento": "Brands Hatch - Grand Prix Circuit"
         },
         {
           "data": "2024-05-27",
@@ -4834,8 +4823,8 @@
       "dr": "A",
       "sr": "S",
       "miglior_rank": 100,
-      "rank_medio": 12680,
-      "eventi_pubblicati": 63,
+      "rank_medio": 12539,
+      "eventi_pubblicati": 64,
       "ultimo_evento_data": "2026-10-08",
       "ultimo_evento": "Michelin Raceway Road Atlanta",
       "ultima_gara": "Mount Panorama Motor Racing Circuit",
@@ -5237,6 +5226,13 @@
           "tipo": "gara",
           "rank": 3595,
           "tempo": "1:23.692",
+          "evento": "Brands Hatch - Grand Prix Circuit"
+        },
+        {
+          "data": "2024-05-27",
+          "tipo": "gara",
+          "rank": 3595,
+          "tempo": "1:23.692",
           "evento": "Brands Hatch Grand Prix Circuit"
         },
         {
@@ -5292,11 +5288,11 @@
       "dr": "B",
       "sr": "S",
       "miglior_rank": 478,
-      "rank_medio": 18491,
-      "eventi_pubblicati": 142,
+      "rank_medio": 18642,
+      "eventi_pubblicati": 153,
       "ultimo_evento_data": "2026-12-10",
       "ultimo_evento": "Yas Marina Circuit",
-      "ultima_gara": "Yas Marina Circuit",
+      "ultima_gara": "Kyoto Driving Park - Miyabi",
       "eventi": [
         {
           "data": "2026-12-10",
@@ -5367,6 +5363,13 @@
           "rank": 21497,
           "tempo": "2:02.098",
           "evento": "Suzuka Circuit"
+        },
+        {
+          "data": "2026-08-31",
+          "tipo": "gara",
+          "rank": 5961,
+          "tempo": "1:46.446",
+          "evento": "Watkins Glen - Long Course"
         },
         {
           "data": "2026-08-31",
@@ -5513,6 +5516,13 @@
           "tipo": "gara",
           "rank": 5015,
           "tempo": "1:44.696",
+          "evento": "Watkins Glen - Long Course"
+        },
+        {
+          "data": "2026-05-25",
+          "tipo": "gara",
+          "rank": 5015,
+          "tempo": "1:44.696",
           "evento": "Watkins Glen Long Course"
         },
         {
@@ -5625,6 +5635,13 @@
           "tipo": "gara",
           "rank": 24838,
           "tempo": "1:58.352",
+          "evento": "Watkins Glen - Long Course"
+        },
+        {
+          "data": "2026-02-23",
+          "tipo": "gara",
+          "rank": 24838,
+          "tempo": "1:58.352",
           "evento": "Watkins Glen Long Course"
         },
         {
@@ -5709,6 +5726,13 @@
           "tipo": "gara",
           "rank": 12117,
           "tempo": "1:16.362",
+          "evento": "Watkins Glen - Short Course"
+        },
+        {
+          "data": "2025-10-06",
+          "tipo": "gara",
+          "rank": 12117,
+          "tempo": "1:16.362",
           "evento": "Watkins Glen Short Course"
         },
         {
@@ -5738,6 +5762,13 @@
           "rank": 4294,
           "tempo": "1:26.311",
           "evento": "Autodromo Nazionale Monza No Chicane"
+        },
+        {
+          "data": "2025-09-22",
+          "tipo": "gara",
+          "rank": 19107,
+          "tempo": "1:43.147",
+          "evento": "Circuit de Barcelona-Catalunya - GP Layout No Chicane"
         },
         {
           "data": "2025-09-22",
@@ -5787,6 +5818,13 @@
           "rank": 10561,
           "tempo": "2:05.498",
           "evento": "Nürburgring GP"
+        },
+        {
+          "data": "2025-08-25",
+          "tipo": "gara",
+          "rank": 7485,
+          "tempo": "1:47.667",
+          "evento": "Watkins Glen - Long Course"
         },
         {
           "data": "2025-08-25",
@@ -5905,6 +5943,13 @@
           "tipo": "gara",
           "rank": 25114,
           "tempo": "1:59.981",
+          "evento": "Watkins Glen - Long Course"
+        },
+        {
+          "data": "2025-06-16",
+          "tipo": "gara",
+          "rank": 25114,
+          "tempo": "1:59.981",
           "evento": "Watkins Glen Long Course"
         },
         {
@@ -6003,6 +6048,13 @@
           "tipo": "gara",
           "rank": 44190,
           "tempo": "1:53.403",
+          "evento": "Circuit de Barcelona-Catalunya - GP Layout No Chicane"
+        },
+        {
+          "data": "2025-03-31",
+          "tipo": "gara",
+          "rank": 44190,
+          "tempo": "1:53.403",
           "evento": "Circuit de Barcelona-Catalunya GP Layout No Chicane"
         },
         {
@@ -6018,6 +6070,13 @@
           "rank": 29520,
           "tempo": "1:58.327",
           "evento": "Autodrome Lago Maggiore - Full Course"
+        },
+        {
+          "data": "2025-03-10",
+          "tipo": "gara",
+          "rank": 25785,
+          "tempo": "0:47.561",
+          "evento": "Daytona - Tri-Oval"
         },
         {
           "data": "2025-03-10",
@@ -6052,7 +6111,7 @@
           "tipo": "gara",
           "rank": 33330,
           "tempo": "1:59.195",
-          "evento": "Watkins Glen Long Course"
+          "evento": "Watkins Glen - Long Course"
         },
         {
           "data": "2025-02-24",
@@ -6060,6 +6119,13 @@
           "rank": 35211,
           "tempo": "1:39.941",
           "evento": "Dragon Trail - Seaside"
+        },
+        {
+          "data": "2025-02-24",
+          "tipo": "gara",
+          "rank": 33330,
+          "tempo": "1:59.195",
+          "evento": "Watkins Glen Long Course"
         },
         {
           "data": "2025-02-17",
@@ -6158,6 +6224,13 @@
           "rank": 42312,
           "tempo": "4:32.870",
           "evento": "Special Stage Route X"
+        },
+        {
+          "data": "2024-12-23",
+          "tipo": "gara",
+          "rank": 23499,
+          "tempo": "1:50.545",
+          "evento": "Circuit de Barcelona-Catalunya - GP Layout No Chicane"
         },
         {
           "data": "2024-12-23",
@@ -6303,8 +6376,8 @@
       "dr": "B",
       "sr": "B",
       "miglior_rank": 4550,
-      "rank_medio": 33264,
-      "eventi_pubblicati": 53,
+      "rank_medio": 32962,
+      "eventi_pubblicati": 54,
       "ultimo_evento_data": "2026-11-16",
       "ultimo_evento": "Nürburgring GP",
       "ultima_gara": "Yas Marina Circuit",
@@ -6573,7 +6646,7 @@
           "tipo": "gara",
           "rank": 16931,
           "tempo": "1:31.356",
-          "evento": "Brands Hatch Grand Prix Circuit"
+          "evento": "Brands Hatch - Grand Prix Circuit"
         },
         {
           "data": "2023-09-18",
@@ -6581,6 +6654,13 @@
           "rank": 10811,
           "tempo": "1:57.029",
           "evento": "Autodrome Lago Maggiore - Full Course"
+        },
+        {
+          "data": "2023-09-18",
+          "tipo": "gara",
+          "rank": 16931,
+          "tempo": "1:31.356",
+          "evento": "Brands Hatch Grand Prix Circuit"
         },
         {
           "data": "2023-09-14",
@@ -6691,8 +6771,8 @@
       "dr": "A",
       "sr": "A",
       "miglior_rank": 85,
-      "rank_medio": 20135,
-      "eventi_pubblicati": 91,
+      "rank_medio": 18906,
+      "eventi_pubblicati": 99,
       "ultimo_evento_data": "2026-12-10",
       "ultimo_evento": "Fuji International Speedway",
       "ultima_gara": "Michelin Raceway Road Atlanta",
@@ -6779,7 +6859,7 @@
           "tipo": "gara",
           "rank": 3051,
           "tempo": "1:45.992",
-          "evento": "Watkins Glen Long Course"
+          "evento": "Watkins Glen - Long Course"
         },
         {
           "data": "2026-08-31",
@@ -6787,6 +6867,13 @@
           "rank": 3463,
           "tempo": "2:21.133",
           "evento": "Suzuka Circuit"
+        },
+        {
+          "data": "2026-08-31",
+          "tipo": "gara",
+          "rank": 3051,
+          "tempo": "1:45.992",
+          "evento": "Watkins Glen Long Course"
         },
         {
           "data": "2026-08-27",
@@ -6850,6 +6937,13 @@
           "rank": 72190,
           "tempo": "1:09.236",
           "evento": "High Speed Ring"
+        },
+        {
+          "data": "2026-03-16",
+          "tipo": "gara",
+          "rank": 4287,
+          "tempo": "1:25.375",
+          "evento": "Brands Hatch - Grand Prix Circuit"
         },
         {
           "data": "2026-03-16",
@@ -6996,7 +7090,7 @@
           "tipo": "gara",
           "rank": 20415,
           "tempo": "1:13.992",
-          "evento": "Willow Springs International Raceway: Big Willow"
+          "evento": "Willow Springs International Raceway - Big Willow"
         },
         {
           "data": "2025-10-13",
@@ -7006,11 +7100,25 @@
           "evento": "Autopolis International Racing Course - Short Course"
         },
         {
+          "data": "2025-10-13",
+          "tipo": "gara",
+          "rank": 20415,
+          "tempo": "1:13.992",
+          "evento": "Willow Springs International Raceway: Big Willow"
+        },
+        {
           "data": "2025-10-06",
           "tipo": "gara",
           "rank": 72961,
           "tempo": "2:30.336",
           "evento": "Spa 24h layout"
+        },
+        {
+          "data": "2025-10-06",
+          "tipo": "gara",
+          "rank": 778,
+          "tempo": "0:47.291",
+          "evento": "Daytona - Tri-Oval"
         },
         {
           "data": "2025-10-06",
@@ -7066,7 +7174,7 @@
           "tipo": "gara",
           "rank": 2656,
           "tempo": "1:46.918",
-          "evento": "Watkins Glen Long Course"
+          "evento": "Watkins Glen - Long Course"
         },
         {
           "data": "2025-08-25",
@@ -7074,6 +7182,13 @@
           "rank": 2943,
           "tempo": "1:47.449",
           "evento": "Autodrome Lago Maggiore - West Reverse"
+        },
+        {
+          "data": "2025-08-25",
+          "tipo": "gara",
+          "rank": 2656,
+          "tempo": "1:46.918",
+          "evento": "Watkins Glen Long Course"
         },
         {
           "data": "2025-08-21",
@@ -7102,6 +7217,20 @@
           "rank": 7536,
           "tempo": "2:02.784",
           "evento": "Trial Mountain Circuit"
+        },
+        {
+          "data": "2025-08-04",
+          "tipo": "gara",
+          "rank": 5817,
+          "tempo": "0:48.327",
+          "evento": "Brands Hatch - Indy Circuit"
+        },
+        {
+          "data": "2025-08-04",
+          "tipo": "gara",
+          "rank": 1442,
+          "tempo": "1:10.253",
+          "evento": "Suzuka Circuit - East Course"
         },
         {
           "data": "2025-08-04",
@@ -7158,6 +7287,13 @@
           "rank": 7624,
           "tempo": "2:03.287",
           "evento": "Trial Mountain Circuit Reverse"
+        },
+        {
+          "data": "2025-06-23",
+          "tipo": "gara",
+          "rank": 1002,
+          "tempo": "1:27.497",
+          "evento": "Goodwood - Motor Circuit"
         },
         {
           "data": "2025-06-23",
@@ -7345,8 +7481,8 @@
       "dr": "D",
       "sr": "S",
       "miglior_rank": 7988,
-      "rank_medio": 73319,
-      "eventi_pubblicati": 109,
+      "rank_medio": 70754,
+      "eventi_pubblicati": 116,
       "ultimo_evento_data": "2026-08-06",
       "ultimo_evento": "Fuji International Speedway",
       "ultima_gara": "Suzuka Circuit",
@@ -7426,7 +7562,7 @@
           "tipo": "gara",
           "rank": 22041,
           "tempo": "1:17.110",
-          "evento": "Watkins Glen Short Course"
+          "evento": "Watkins Glen - Short Course"
         },
         {
           "data": "2025-10-06",
@@ -7434,6 +7570,13 @@
           "rank": 29606,
           "tempo": "2:22.901",
           "evento": "Spa 24h layout"
+        },
+        {
+          "data": "2025-10-06",
+          "tipo": "gara",
+          "rank": 22041,
+          "tempo": "1:17.110",
+          "evento": "Watkins Glen Short Course"
         },
         {
           "data": "2025-09-29",
@@ -7503,6 +7646,13 @@
           "tipo": "gara",
           "rank": 24271,
           "tempo": "1:49.119",
+          "evento": "Watkins Glen - Long Course"
+        },
+        {
+          "data": "2025-08-25",
+          "tipo": "gara",
+          "rank": 24271,
+          "tempo": "1:49.119",
           "evento": "Watkins Glen Long Course"
         },
         {
@@ -7511,6 +7661,20 @@
           "rank": 77549,
           "tempo": "2:06.127",
           "evento": "Trial Mountain Circuit"
+        },
+        {
+          "data": "2025-08-04",
+          "tipo": "gara",
+          "rank": 21594,
+          "tempo": "1:14.663",
+          "evento": "Willow Springs International Raceway - Big Willow"
+        },
+        {
+          "data": "2025-08-04",
+          "tipo": "gara",
+          "rank": 9097,
+          "tempo": "1:11.528",
+          "evento": "Suzuka Circuit - East Course"
         },
         {
           "data": "2025-08-04",
@@ -7573,6 +7737,13 @@
           "tipo": "gara",
           "rank": 56502,
           "tempo": "1:45.520",
+          "evento": "Circuit de Barcelona-Catalunya - GP Layout No Chicane"
+        },
+        {
+          "data": "2025-06-16",
+          "tipo": "gara",
+          "rank": 56502,
+          "tempo": "1:45.520",
           "evento": "Circuit de Barcelona-Catalunya GP Layout No Chicane"
         },
         {
@@ -7609,6 +7780,13 @@
           "rank": 30036,
           "tempo": "1:44.968",
           "evento": "Autodrome Lago Maggiore - Full Course"
+        },
+        {
+          "data": "2025-03-31",
+          "tipo": "gara",
+          "rank": 43474,
+          "tempo": "1:53.304",
+          "evento": "Circuit de Barcelona-Catalunya - GP Layout No Chicane"
         },
         {
           "data": "2025-03-31",
@@ -8063,7 +8241,7 @@
           "tipo": "gara",
           "rank": 38708,
           "tempo": "1:38.328",
-          "evento": "Brands Hatch Grand Prix Circuit"
+          "evento": "Brands Hatch - Grand Prix Circuit"
         },
         {
           "data": "2024-03-04",
@@ -8071,6 +8249,13 @@
           "rank": 48901,
           "tempo": "1:56.133",
           "evento": "Trial Mountain Circuit"
+        },
+        {
+          "data": "2024-03-04",
+          "tipo": "gara",
+          "rank": 38708,
+          "tempo": "1:38.328",
+          "evento": "Brands Hatch Grand Prix Circuit"
         },
         {
           "data": "2024-02-29",
@@ -8125,16 +8310,16 @@
       "dr": "B",
       "sr": "S",
       "miglior_rank": 1043,
-      "rank_medio": 17498,
-      "eventi_pubblicati": 107,
+      "rank_medio": 17600,
+      "eventi_pubblicati": 115,
       "ultimo_evento_data": "2026-12-17",
       "ultimo_evento": "Tsukuba Circuit",
-      "ultima_gara": "Yas Marina Circuit",
+      "ultima_gara": "SUGO International Racing Course",
       "eventi": [
         {
           "data": "2026-12-17",
           "tipo": "time_trial",
-          "rank": 2522,
+          "rank": 2955,
           "tempo": "1:04.740",
           "evento": "Tsukuba Circuit"
         },
@@ -8402,6 +8587,13 @@
           "tipo": "gara",
           "rank": 5097,
           "tempo": "1:59.143",
+          "evento": "Circuit de Barcelona-Catalunya - GP Layout No Chicane"
+        },
+        {
+          "data": "2026-06-15",
+          "tipo": "gara",
+          "rank": 5097,
+          "tempo": "1:59.143",
           "evento": "Circuit de Barcelona-Catalunya GP Layout No Chicane"
         },
         {
@@ -8452,6 +8644,13 @@
           "rank": 53619,
           "tempo": "1:27.923",
           "evento": "Autodromo Nazionale Monza"
+        },
+        {
+          "data": "2026-05-25",
+          "tipo": "gara",
+          "rank": 28079,
+          "tempo": "1:46.619",
+          "evento": "Watkins Glen - Long Course"
         },
         {
           "data": "2026-05-25",
@@ -8528,6 +8727,13 @@
           "tipo": "gara",
           "rank": 44167,
           "tempo": "1:28.502",
+          "evento": "Brands Hatch - Grand Prix Circuit"
+        },
+        {
+          "data": "2026-03-16",
+          "tipo": "gara",
+          "rank": 44167,
+          "tempo": "1:28.502",
           "evento": "Brands Hatch Grand Prix Circuit"
         },
         {
@@ -8564,6 +8770,13 @@
           "rank": 64352,
           "tempo": "2:15.067",
           "evento": "Mount Panorama Motor Racing Circuit"
+        },
+        {
+          "data": "2026-02-23",
+          "tipo": "gara",
+          "rank": 18613,
+          "tempo": "1:57.800",
+          "evento": "Watkins Glen - Long Course"
         },
         {
           "data": "2026-02-23",
@@ -8654,6 +8867,13 @@
           "tipo": "gara",
           "rank": 12935,
           "tempo": "1:42.799",
+          "evento": "Circuit de Barcelona-Catalunya - GP Layout No Chicane"
+        },
+        {
+          "data": "2026-01-12",
+          "tipo": "gara",
+          "rank": 12935,
+          "tempo": "1:42.799",
           "evento": "Circuit de Barcelona-Catalunya GP Layout No Chicane"
         },
         {
@@ -8662,6 +8882,13 @@
           "rank": 11035,
           "tempo": "1:56.208",
           "evento": "Grand Valley - Highway 1"
+        },
+        {
+          "data": "2026-01-05",
+          "tipo": "gara",
+          "rank": 4687,
+          "tempo": "1:19.376",
+          "evento": "Willow Springs International Raceway - Big Willow"
         },
         {
           "data": "2026-01-05",
@@ -8871,7 +9098,21 @@
           "tipo": "gara",
           "rank": 21558,
           "tempo": "1:43.312",
+          "evento": "Circuit de Barcelona-Catalunya - GP Layout No Chicane"
+        },
+        {
+          "data": "2025-09-22",
+          "tipo": "gara",
+          "rank": 21558,
+          "tempo": "1:43.312",
           "evento": "Circuit de Barcelona-Catalunya GP Layout No Chicane"
+        },
+        {
+          "data": "2025-09-15",
+          "tipo": "gara",
+          "rank": 16215,
+          "tempo": "1:33.793",
+          "evento": "Brands Hatch - Grand Prix Circuit"
         },
         {
           "data": "2025-09-15",
@@ -8891,8 +9132,8 @@
       "dr": "A+",
       "sr": "S",
       "miglior_rank": 30,
-      "rank_medio": 579,
-      "eventi_pubblicati": 130,
+      "rank_medio": 604,
+      "eventi_pubblicati": 135,
       "ultimo_evento_data": "2026-12-03",
       "ultimo_evento": "Tokyo Expressway - Central Counterclockwise",
       "ultima_gara": "SUGO International Racing Course",
@@ -8924,6 +9165,13 @@
           "rank": 201,
           "tempo": "1:36.123",
           "evento": "Dragon Trail - Seaside"
+        },
+        {
+          "data": "2026-08-31",
+          "tipo": "gara",
+          "rank": 359,
+          "tempo": "1:45.093",
+          "evento": "Watkins Glen - Long Course"
         },
         {
           "data": "2026-08-31",
@@ -9014,6 +9262,13 @@
           "tipo": "gara",
           "rank": 2351,
           "tempo": "1:25.040",
+          "evento": "Brands Hatch - Grand Prix Circuit"
+        },
+        {
+          "data": "2026-03-16",
+          "tipo": "gara",
+          "rank": 2351,
+          "tempo": "1:25.040",
           "evento": "Brands Hatch Grand Prix Circuit"
         },
         {
@@ -9022,6 +9277,13 @@
           "rank": 45,
           "tempo": "1:48.960",
           "evento": "Suzuka Circuit"
+        },
+        {
+          "data": "2025-12-15",
+          "tipo": "gara",
+          "rank": 75,
+          "tempo": "0:44.387",
+          "evento": "Daytona - Tri-Oval"
         },
         {
           "data": "2025-12-15",
@@ -9071,6 +9333,13 @@
           "rank": 996,
           "tempo": "1:07.748",
           "evento": "Michelin Raceway Road Atlanta"
+        },
+        {
+          "data": "2025-10-06",
+          "tipo": "gara",
+          "rank": 2957,
+          "tempo": "0:47.338",
+          "evento": "Daytona - Tri-Oval"
         },
         {
           "data": "2025-10-06",
@@ -9490,6 +9759,13 @@
           "tipo": "gara",
           "rank": 579,
           "tempo": "1:41.545",
+          "evento": "Circuit de Barcelona-Catalunya - GP Layout No Chicane"
+        },
+        {
+          "data": "2024-04-01",
+          "tipo": "gara",
+          "rank": 579,
+          "tempo": "1:41.545",
           "evento": "Circuit de Barcelona-Catalunya GP Layout No Chicane"
         },
         {
@@ -9818,8 +10094,8 @@
       "dr": "B",
       "sr": "B",
       "miglior_rank": 2956,
-      "rank_medio": 45390,
-      "eventi_pubblicati": 129,
+      "rank_medio": 44278,
+      "eventi_pubblicati": 135,
       "ultimo_evento_data": "2026-11-26",
       "ultimo_evento": "Watkins Glen Long Course",
       "ultima_gara": "SUGO International Racing Course",
@@ -10508,6 +10784,13 @@
           "tipo": "gara",
           "rank": 12884,
           "tempo": "2:09.262",
+          "evento": "Daytona - Road Course"
+        },
+        {
+          "data": "2024-06-03",
+          "tipo": "gara",
+          "rank": 12884,
+          "tempo": "2:09.262",
           "evento": "Daytona Road Course"
         },
         {
@@ -10627,6 +10910,13 @@
           "tipo": "gara",
           "rank": 16322,
           "tempo": "1:30.168",
+          "evento": "Watkins Glen - Short Course"
+        },
+        {
+          "data": "2024-02-26",
+          "tipo": "gara",
+          "rank": 16322,
+          "tempo": "1:30.168",
           "evento": "Watkins Glen Short Course"
         },
         {
@@ -10655,6 +10945,13 @@
           "tipo": "gara",
           "rank": 29896,
           "tempo": "0:52.613",
+          "evento": "Brands Hatch - Indy Circuit"
+        },
+        {
+          "data": "2024-02-05",
+          "tipo": "gara",
+          "rank": 29896,
+          "tempo": "0:52.613",
           "evento": "Brands Hatch Indy Circuit"
         },
         {
@@ -10663,6 +10960,13 @@
           "rank": 16927,
           "tempo": "1:29.361",
           "evento": "Autodrome Lago Maggiore - East Reverse"
+        },
+        {
+          "data": "2024-01-29",
+          "tipo": "gara",
+          "rank": 33955,
+          "tempo": "1:47.652",
+          "evento": "Watkins Glen - Long Course"
         },
         {
           "data": "2024-01-29",
@@ -10711,7 +11015,7 @@
           "tipo": "gara",
           "rank": 8941,
           "tempo": "1:49.115",
-          "evento": "Circuit de Barcelona-Catalunya GP Layout No Chicane"
+          "evento": "Circuit de Barcelona-Catalunya - GP Layout No Chicane"
         },
         {
           "data": "2024-01-01",
@@ -10719,6 +11023,20 @@
           "rank": 27550,
           "tempo": "2:04.597",
           "evento": "Suzuka Circuit"
+        },
+        {
+          "data": "2024-01-01",
+          "tipo": "gara",
+          "rank": 8941,
+          "tempo": "1:49.115",
+          "evento": "Circuit de Barcelona-Catalunya GP Layout No Chicane"
+        },
+        {
+          "data": "2023-12-11",
+          "tipo": "gara",
+          "rank": 20210,
+          "tempo": "1:33.507",
+          "evento": "Brands Hatch - Grand Prix Circuit"
         },
         {
           "data": "2023-12-11",
@@ -10738,8 +11056,8 @@
       "dr": "B",
       "sr": "S",
       "miglior_rank": 2299,
-      "rank_medio": 49749,
-      "eventi_pubblicati": 124,
+      "rank_medio": 47760,
+      "eventi_pubblicati": 131,
       "ultimo_evento_data": "2026-11-19",
       "ultimo_evento": "Fuji International Speedway",
       "ultima_gara": "Autopolis International Racing Course",
@@ -10868,6 +11186,13 @@
           "tipo": "gara",
           "rank": 22360,
           "tempo": "1:43.450",
+          "evento": "Circuit de Barcelona-Catalunya - GP Layout No Chicane"
+        },
+        {
+          "data": "2026-01-12",
+          "tipo": "gara",
+          "rank": 22360,
+          "tempo": "1:43.450",
           "evento": "Circuit de Barcelona-Catalunya GP Layout No Chicane"
         },
         {
@@ -10904,6 +11229,13 @@
           "rank": 45793,
           "tempo": "2:02.284",
           "evento": "Suzuka Circuit"
+        },
+        {
+          "data": "2025-09-22",
+          "tipo": "gara",
+          "rank": 18225,
+          "tempo": "1:43.085",
+          "evento": "Circuit de Barcelona-Catalunya - GP Layout No Chicane"
         },
         {
           "data": "2025-09-22",
@@ -10960,6 +11292,13 @@
           "rank": 70413,
           "tempo": "0:54.572",
           "evento": "Alsace - Test Course"
+        },
+        {
+          "data": "2025-06-09",
+          "tipo": "gara",
+          "rank": 5143,
+          "tempo": "0:53.402",
+          "evento": "Brands Hatch - Indy Circuit"
         },
         {
           "data": "2025-06-09",
@@ -11190,6 +11529,13 @@
           "tipo": "gara",
           "rank": 2299,
           "tempo": "1:22.237",
+          "evento": "Watkins Glen - Short Course"
+        },
+        {
+          "data": "2024-05-13",
+          "tipo": "gara",
+          "rank": 2299,
+          "tempo": "1:22.237",
           "evento": "Watkins Glen Short Course"
         },
         {
@@ -11317,6 +11663,20 @@
           "rank": 65094,
           "tempo": "1:23.480",
           "evento": "Watkins Glen Short Course"
+        },
+        {
+          "data": "2023-12-04",
+          "tipo": "gara",
+          "rank": 31429,
+          "tempo": "1:43.636",
+          "evento": "Circuit de Barcelona-Catalunya - GP Layout No Chicane"
+        },
+        {
+          "data": "2023-12-04",
+          "tipo": "gara",
+          "rank": 3816,
+          "tempo": "1:50.805",
+          "evento": "Lake Louise - Long Track"
         },
         {
           "data": "2023-12-04",
@@ -11512,6 +11872,13 @@
           "tipo": "gara",
           "rank": 4471,
           "tempo": "1:46.838",
+          "evento": "Daytona - Road Course"
+        },
+        {
+          "data": "2023-07-24",
+          "tipo": "gara",
+          "rank": 4471,
+          "tempo": "1:46.838",
           "evento": "Daytona Road Course"
         },
         {
@@ -11623,8 +11990,8 @@
       "dr": "A",
       "sr": "S",
       "miglior_rank": 317,
-      "rank_medio": 33481,
-      "eventi_pubblicati": 110,
+      "rank_medio": 30208,
+      "eventi_pubblicati": 126,
       "ultimo_evento_data": "2026-11-16",
       "ultimo_evento": "Nürburgring GP",
       "ultima_gara": "Michelin Raceway Road Atlanta",
@@ -11655,6 +12022,13 @@
           "tipo": "gara",
           "rank": 778,
           "tempo": "1:54.817",
+          "evento": "Watkins Glen - Long Course"
+        },
+        {
+          "data": "2026-11-02",
+          "tipo": "gara",
+          "rank": 778,
+          "tempo": "1:54.817",
           "evento": "Watkins Glen Long Course"
         },
         {
@@ -11676,6 +12050,13 @@
           "tipo": "gara",
           "rank": 5438,
           "tempo": "1:33.712",
+          "evento": "Circuit de Barcelona-Catalunya - GP Layout"
+        },
+        {
+          "data": "2026-07-27",
+          "tipo": "gara",
+          "rank": 5438,
+          "tempo": "1:33.712",
           "evento": "Circuit de Barcelona-Catalunya GP Layout"
         },
         {
@@ -11684,6 +12065,13 @@
           "rank": 16021,
           "tempo": "1:46.893",
           "evento": "Circuit Gilles-Villeneuve"
+        },
+        {
+          "data": "2026-07-20",
+          "tipo": "gara",
+          "rank": 577,
+          "tempo": "1:24.538",
+          "evento": "Brands Hatch - Grand Prix Circuit"
         },
         {
           "data": "2026-07-20",
@@ -11753,6 +12141,13 @@
           "tipo": "gara",
           "rank": 523,
           "tempo": "0:47.735",
+          "evento": "Brands Hatch - Indy Circuit"
+        },
+        {
+          "data": "2026-06-08",
+          "tipo": "gara",
+          "rank": 523,
+          "tempo": "0:47.735",
           "evento": "Brands Hatch Indy Circuit"
         },
         {
@@ -11774,6 +12169,13 @@
           "tipo": "gara",
           "rank": 10928,
           "tempo": "1:56.763",
+          "evento": "Daytona - Road Course"
+        },
+        {
+          "data": "2026-04-27",
+          "tipo": "gara",
+          "rank": 10928,
+          "tempo": "1:56.763",
           "evento": "Daytona Road Course"
         },
         {
@@ -11788,6 +12190,13 @@
           "tipo": "gara",
           "rank": 7465,
           "tempo": "1:49.887",
+          "evento": "Circuit de Barcelona-Catalunya - GP Layout No Chicane"
+        },
+        {
+          "data": "2026-04-13",
+          "tipo": "gara",
+          "rank": 7465,
+          "tempo": "1:49.887",
           "evento": "Circuit de Barcelona-Catalunya GP Layout No Chicane"
         },
         {
@@ -11796,6 +12205,13 @@
           "rank": 20873,
           "tempo": "1:30.254",
           "evento": "Michelin Raceway Road Atlanta"
+        },
+        {
+          "data": "2026-03-16",
+          "tipo": "gara",
+          "rank": 2187,
+          "tempo": "1:25.002",
+          "evento": "Brands Hatch - Grand Prix Circuit"
         },
         {
           "data": "2026-03-16",
@@ -11837,6 +12253,13 @@
           "tipo": "gara",
           "rank": 317,
           "tempo": "1:55.147",
+          "evento": "Watkins Glen - Long Course"
+        },
+        {
+          "data": "2026-02-23",
+          "tipo": "gara",
+          "rank": 317,
+          "tempo": "1:55.147",
           "evento": "Watkins Glen Long Course"
         },
         {
@@ -11859,6 +12282,20 @@
           "rank": 6091,
           "tempo": "1:14.969",
           "evento": "Blue Moon Bay Speedway - Infield A Reverse"
+        },
+        {
+          "data": "2026-01-12",
+          "tipo": "gara",
+          "rank": 26871,
+          "tempo": "1:43.741",
+          "evento": "Circuit de Barcelona-Catalunya - GP Layout No Chicane"
+        },
+        {
+          "data": "2026-01-12",
+          "tipo": "gara",
+          "rank": 8576,
+          "tempo": "2:16.134",
+          "evento": "Daytona - Road Course"
         },
         {
           "data": "2026-01-12",
@@ -11935,6 +12372,13 @@
           "tipo": "gara",
           "rank": 6636,
           "tempo": "1:32.452",
+          "evento": "Brands Hatch - Grand Prix Circuit"
+        },
+        {
+          "data": "2025-09-15",
+          "tipo": "gara",
+          "rank": 6636,
+          "tempo": "1:32.452",
           "evento": "Brands Hatch Grand Prix Circuit"
         },
         {
@@ -11943,6 +12387,13 @@
           "rank": 14010,
           "tempo": "1:29.453",
           "evento": "WeatherTech Raceway Laguna Seca"
+        },
+        {
+          "data": "2025-08-25",
+          "tipo": "gara",
+          "rank": 9198,
+          "tempo": "1:47.847",
+          "evento": "Watkins Glen - Long Course"
         },
         {
           "data": "2025-08-25",
@@ -11984,6 +12435,13 @@
           "tipo": "gara",
           "rank": 11950,
           "tempo": "1:58.038",
+          "evento": "Watkins Glen - Long Course"
+        },
+        {
+          "data": "2025-06-16",
+          "tipo": "gara",
+          "rank": 11950,
+          "tempo": "1:58.038",
           "evento": "Watkins Glen Long Course"
         },
         {
@@ -12013,6 +12471,13 @@
           "rank": 11180,
           "tempo": "1:57.382",
           "evento": "Tokyo Expressway - South Counterclockwise"
+        },
+        {
+          "data": "2025-05-26",
+          "tipo": "gara",
+          "rank": 15657,
+          "tempo": "1:20.662",
+          "evento": "Willow Springs International Raceway - Big Willow"
         },
         {
           "data": "2025-05-26",
@@ -12124,7 +12589,7 @@
           "tipo": "gara",
           "rank": 9750,
           "tempo": "1:31.746",
-          "evento": "Brands Hatch Grand Prix Circuit"
+          "evento": "Brands Hatch - Grand Prix Circuit"
         },
         {
           "data": "2025-03-17",
@@ -12132,6 +12597,13 @@
           "rank": 22620,
           "tempo": "1:29.325",
           "evento": "Red Bull Ring"
+        },
+        {
+          "data": "2025-03-17",
+          "tipo": "gara",
+          "rank": 9750,
+          "tempo": "1:31.746",
+          "evento": "Brands Hatch Grand Prix Circuit"
         },
         {
           "data": "2025-03-10",
@@ -12167,6 +12639,13 @@
           "rank": 21256,
           "tempo": "1:39.021",
           "evento": "Dragon Trail - Seaside"
+        },
+        {
+          "data": "2025-02-24",
+          "tipo": "gara",
+          "rank": 6413,
+          "tempo": "1:55.083",
+          "evento": "Watkins Glen - Long Course"
         },
         {
           "data": "2025-02-24",
@@ -12410,8 +12889,8 @@
       "dr": "C",
       "sr": "S",
       "miglior_rank": 7417,
-      "rank_medio": 46721,
-      "eventi_pubblicati": 16,
+      "rank_medio": 42603,
+      "eventi_pubblicati": 18,
       "ultimo_evento_data": "2024-04-04",
       "ultimo_evento": "Daytona Tri-Oval",
       "ultima_gara": "Trial Mountain Circuit Reverse",
@@ -12477,6 +12956,13 @@
           "tipo": "gara",
           "rank": 7417,
           "tempo": "1:43.703",
+          "evento": "Fuji International Speedway - Short"
+        },
+        {
+          "data": "2023-09-11",
+          "tipo": "gara",
+          "rank": 7417,
+          "tempo": "1:43.703",
           "evento": "Fuji International Speedway (Short)"
         },
         {
@@ -12492,6 +12978,13 @@
           "rank": 10964,
           "tempo": "1:31.971",
           "evento": "Autódromo de Interlagos"
+        },
+        {
+          "data": "2023-07-24",
+          "tipo": "gara",
+          "rank": 11910,
+          "tempo": "1:47.728",
+          "evento": "Daytona - Road Course"
         },
         {
           "data": "2023-07-24",
@@ -12537,14 +13030,21 @@
       "squadra": "GTV",
       "categoria": "ELITE",
       "dr": "B",
-      "sr": "A",
+      "sr": "B",
       "miglior_rank": 1491,
-      "rank_medio": 18584,
-      "eventi_pubblicati": 127,
-      "ultimo_evento_data": "2026-12-17",
-      "ultimo_evento": "Tsukuba Circuit",
+      "rank_medio": 17959,
+      "eventi_pubblicati": 136,
+      "ultimo_evento_data": "2026-12-24",
+      "ultimo_evento": "Unknown Track",
       "ultima_gara": "Autodrome Lago Maggiore - Full Course Reverse",
       "eventi": [
+        {
+          "data": "2026-12-24",
+          "tipo": "time_trial",
+          "rank": 9731,
+          "tempo": "0:47.886",
+          "evento": "Unknown Track"
+        },
         {
           "data": "2026-12-17",
           "tipo": "time_trial",
@@ -12569,8 +13069,8 @@
         {
           "data": "2026-12-07",
           "tipo": "gara",
-          "rank": 2392,
-          "tempo": "2:09.904",
+          "rank": 3290,
+          "tempo": "2:09.596",
           "evento": "Autodrome Lago Maggiore - Full Course Reverse"
         },
         {
@@ -12648,6 +13148,13 @@
           "tipo": "gara",
           "rank": 5195,
           "tempo": "1:55.907",
+          "evento": "Watkins Glen - Long Course"
+        },
+        {
+          "data": "2026-11-02",
+          "tipo": "gara",
+          "rank": 5195,
+          "tempo": "1:55.907",
           "evento": "Watkins Glen Long Course"
         },
         {
@@ -12697,6 +13204,13 @@
           "tipo": "gara",
           "rank": 3037,
           "tempo": "1:30.018",
+          "evento": "Brands Hatch - Grand Prix Circuit"
+        },
+        {
+          "data": "2026-09-14",
+          "tipo": "gara",
+          "rank": 3037,
+          "tempo": "1:30.018",
           "evento": "Brands Hatch Grand Prix Circuit"
         },
         {
@@ -12718,7 +13232,7 @@
           "tipo": "gara",
           "rank": 7164,
           "tempo": "1:46.573",
-          "evento": "Watkins Glen Long Course"
+          "evento": "Watkins Glen - Long Course"
         },
         {
           "data": "2026-08-31",
@@ -12726,6 +13240,13 @@
           "rank": 2345,
           "tempo": "3:32.219",
           "evento": "24 Heures du Mans Racing Circuit"
+        },
+        {
+          "data": "2026-08-31",
+          "tipo": "gara",
+          "rank": 7164,
+          "tempo": "1:46.573",
+          "evento": "Watkins Glen Long Course"
         },
         {
           "data": "2026-08-31",
@@ -12788,6 +13309,13 @@
           "tipo": "gara",
           "rank": 7062,
           "tempo": "1:33.988",
+          "evento": "Circuit de Barcelona-Catalunya - GP Layout"
+        },
+        {
+          "data": "2026-07-27",
+          "tipo": "gara",
+          "rank": 7062,
+          "tempo": "1:33.988",
           "evento": "Circuit de Barcelona-Catalunya GP Layout"
         },
         {
@@ -12796,6 +13324,13 @@
           "rank": 70876,
           "tempo": "2:36.745",
           "evento": "Circuit de Spa-Francorchamps"
+        },
+        {
+          "data": "2026-07-20",
+          "tipo": "gara",
+          "rank": 2981,
+          "tempo": "1:25.280",
+          "evento": "Brands Hatch - Grand Prix Circuit"
         },
         {
           "data": "2026-07-20",
@@ -12942,7 +13477,7 @@
           "tipo": "gara",
           "rank": 8961,
           "tempo": "1:56.531",
-          "evento": "Daytona Road Course"
+          "evento": "Daytona - Road Course"
         },
         {
           "data": "2026-04-27",
@@ -12950,6 +13485,13 @@
           "rank": 6540,
           "tempo": "1:38.041",
           "evento": "Circuit Gilles-Villeneuve"
+        },
+        {
+          "data": "2026-04-27",
+          "tipo": "gara",
+          "rank": 8961,
+          "tempo": "1:56.531",
+          "evento": "Daytona Road Course"
         },
         {
           "data": "2026-04-20",
@@ -13005,6 +13547,13 @@
           "tipo": "gara",
           "rank": 13985,
           "tempo": "1:26.301",
+          "evento": "Brands Hatch - Grand Prix Circuit"
+        },
+        {
+          "data": "2026-03-16",
+          "tipo": "gara",
+          "rank": 13985,
+          "tempo": "1:26.301",
           "evento": "Brands Hatch Grand Prix Circuit"
         },
         {
@@ -13027,6 +13576,13 @@
           "rank": 16537,
           "tempo": "2:04.531",
           "evento": "Mount Panorama Motor Racing Circuit"
+        },
+        {
+          "data": "2026-02-23",
+          "tipo": "gara",
+          "rank": 23258,
+          "tempo": "1:58.213",
+          "evento": "Watkins Glen - Long Course"
         },
         {
           "data": "2026-02-23",
@@ -13129,16 +13685,16 @@
         {
           "data": "2025-12-25",
           "tipo": "time_trial",
-          "rank": 107847,
-          "tempo": "1:00.710",
-          "evento": "Tsukuba Circuit"
+          "rank": 142283,
+          "tempo": "2:08.086",
+          "evento": "Circuit de Spa-Francorchamps"
         },
         {
           "data": "2025-12-25",
           "tipo": "time_trial",
-          "rank": 142283,
-          "tempo": "2:08.086",
-          "evento": "Circuit de Spa-Francorchamps"
+          "rank": 107847,
+          "tempo": "1:00.710",
+          "evento": "Tsukuba Circuit"
         },
         {
           "data": "2025-12-22",
@@ -13445,11 +14001,11 @@
       "dr": "B",
       "sr": "S",
       "miglior_rank": 1348,
-      "rank_medio": 18318,
-      "eventi_pubblicati": 109,
+      "rank_medio": 18040,
+      "eventi_pubblicati": 114,
       "ultimo_evento_data": "2026-12-10",
       "ultimo_evento": "Fuji International Speedway",
-      "ultima_gara": "Yas Marina Circuit",
+      "ultima_gara": "SUGO International Racing Course",
       "eventi": [
         {
           "data": "2026-12-10",
@@ -13533,6 +14089,13 @@
           "tipo": "gara",
           "rank": 9267,
           "tempo": "1:46.180",
+          "evento": "Daytona - Road Course"
+        },
+        {
+          "data": "2026-10-05",
+          "tipo": "gara",
+          "rank": 9267,
+          "tempo": "1:46.180",
           "evento": "Daytona Road Course"
         },
         {
@@ -13590,6 +14153,13 @@
           "rank": 1348,
           "tempo": "3:31.238",
           "evento": "24 Heures du Mans Racing Circuit"
+        },
+        {
+          "data": "2026-08-31",
+          "tipo": "gara",
+          "rank": 8038,
+          "tempo": "1:46.662",
+          "evento": "Watkins Glen - Long Course"
         },
         {
           "data": "2026-08-31",
@@ -13694,6 +14264,13 @@
           "tipo": "gara",
           "rank": 20784,
           "tempo": "1:35.873",
+          "evento": "Circuit de Barcelona-Catalunya - GP Layout"
+        },
+        {
+          "data": "2026-07-27",
+          "tipo": "gara",
+          "rank": 20784,
+          "tempo": "1:35.873",
           "evento": "Circuit de Barcelona-Catalunya GP Layout"
         },
         {
@@ -13702,6 +14279,13 @@
           "rank": 4074,
           "tempo": "2:17.724",
           "evento": "Circuit de Spa-Francorchamps"
+        },
+        {
+          "data": "2026-07-06",
+          "tipo": "gara",
+          "rank": 5722,
+          "tempo": "1:30.881",
+          "evento": "Watkins Glen - Long Course"
         },
         {
           "data": "2026-07-06",
@@ -13772,6 +14356,13 @@
           "rank": 8424,
           "tempo": "1:32.542",
           "evento": "Autódromo de Interlagos"
+        },
+        {
+          "data": "2026-06-08",
+          "tipo": "gara",
+          "rank": 16047,
+          "tempo": "0:48.989",
+          "evento": "Brands Hatch - Indy Circuit"
         },
         {
           "data": "2026-06-08",
@@ -14225,8 +14816,8 @@
       "dr": "B",
       "sr": "S",
       "miglior_rank": 4947,
-      "rank_medio": 32603,
-      "eventi_pubblicati": 35,
+      "rank_medio": 32940,
+      "eventi_pubblicati": 39,
       "ultimo_evento_data": "2026-08-27",
       "ultimo_evento": "Autopolis International Racing Course - Short Course",
       "ultima_gara": "24 Heures du Mans Racing Circuit",
@@ -14272,6 +14863,13 @@
           "rank": 5001,
           "tempo": "2:18.613",
           "evento": "Circuit de Spa-Francorchamps"
+        },
+        {
+          "data": "2026-03-16",
+          "tipo": "gara",
+          "rank": 47816,
+          "tempo": "1:28.831",
+          "evento": "Brands Hatch - Grand Prix Circuit"
         },
         {
           "data": "2026-03-16",
@@ -14425,6 +15023,13 @@
           "tipo": "gara",
           "rank": 49115,
           "tempo": "1:51.743",
+          "evento": "Watkins Glen - Long Course"
+        },
+        {
+          "data": "2025-08-25",
+          "tipo": "gara",
+          "rank": 49115,
+          "tempo": "1:51.743",
           "evento": "Watkins Glen Long Course"
         },
         {
@@ -14433,6 +15038,13 @@
           "rank": 33699,
           "tempo": "1:35.737",
           "evento": "Autódromo de Interlagos"
+        },
+        {
+          "data": "2025-08-04",
+          "tipo": "gara",
+          "rank": 23081,
+          "tempo": "1:14.803",
+          "evento": "Willow Springs International Raceway - Big Willow"
         },
         {
           "data": "2025-08-04",
@@ -14460,7 +15072,7 @@
           "tipo": "gara",
           "rank": 23538,
           "tempo": "1:25.628",
-          "evento": "Watkins Glen Short Course"
+          "evento": "Watkins Glen - Short Course"
         },
         {
           "data": "2025-07-21",
@@ -14475,6 +15087,13 @@
           "rank": 38270,
           "tempo": "1:32.584",
           "evento": "Red Bull Ring"
+        },
+        {
+          "data": "2025-07-21",
+          "tipo": "gara",
+          "rank": 23538,
+          "tempo": "1:25.628",
+          "evento": "Watkins Glen Short Course"
         }
       ]
     },
@@ -14487,11 +15106,11 @@
       "dr": "A",
       "sr": "S",
       "miglior_rank": 2057,
-      "rank_medio": 45684,
-      "eventi_pubblicati": 158,
+      "rank_medio": 44521,
+      "eventi_pubblicati": 165,
       "ultimo_evento_data": "2026-12-17",
       "ultimo_evento": "Tsukuba Circuit",
-      "ultima_gara": "Yas Marina Circuit",
+      "ultima_gara": "Deep Forest Raceway",
       "eventi": [
         {
           "data": "2026-12-17",
@@ -14904,6 +15523,13 @@
           "tipo": "gara",
           "rank": 23289,
           "tempo": "1:58.216",
+          "evento": "Watkins Glen - Long Course"
+        },
+        {
+          "data": "2026-02-23",
+          "tipo": "gara",
+          "rank": 23289,
+          "tempo": "1:58.216",
           "evento": "Watkins Glen Long Course"
         },
         {
@@ -14988,6 +15614,13 @@
           "tipo": "gara",
           "rank": 19695,
           "tempo": "1:43.279",
+          "evento": "Circuit de Barcelona-Catalunya - GP Layout No Chicane"
+        },
+        {
+          "data": "2026-01-12",
+          "tipo": "gara",
+          "rank": 19695,
+          "tempo": "1:43.279",
           "evento": "Circuit de Barcelona-Catalunya GP Layout No Chicane"
         },
         {
@@ -14996,6 +15629,13 @@
           "rank": 86244,
           "tempo": "2:00.862",
           "evento": "Grand Valley - Highway 1"
+        },
+        {
+          "data": "2026-01-05",
+          "tipo": "gara",
+          "rank": 14398,
+          "tempo": "1:20.239",
+          "evento": "Willow Springs International Raceway - Big Willow"
         },
         {
           "data": "2026-01-05",
@@ -15051,7 +15691,7 @@
           "tipo": "gara",
           "rank": 16684,
           "tempo": "0:48.220",
-          "evento": "Daytona Tri-Oval"
+          "evento": "Daytona - Tri-Oval"
         },
         {
           "data": "2025-12-15",
@@ -15059,6 +15699,13 @@
           "rank": 27369,
           "tempo": "1:43.390",
           "evento": "Sardegna - Road Track - A"
+        },
+        {
+          "data": "2025-12-15",
+          "tipo": "gara",
+          "rank": 16684,
+          "tempo": "0:48.220",
+          "evento": "Daytona Tri-Oval"
         },
         {
           "data": "2025-12-11",
@@ -15114,7 +15761,7 @@
           "tipo": "gara",
           "rank": 2627,
           "tempo": "1:12.971",
-          "evento": "Watkins Glen Short Course"
+          "evento": "Watkins Glen - Short Course"
         },
         {
           "data": "2025-11-24",
@@ -15122,6 +15769,13 @@
           "rank": 31549,
           "tempo": "2:34.028",
           "evento": "Circuit de Spa-Francorchamps"
+        },
+        {
+          "data": "2025-11-24",
+          "tipo": "gara",
+          "rank": 2627,
+          "tempo": "1:12.971",
+          "evento": "Watkins Glen Short Course"
         },
         {
           "data": "2025-11-17",
@@ -15205,7 +15859,7 @@
           "tipo": "gara",
           "rank": 20087,
           "tempo": "0:47.527",
-          "evento": "Daytona Tri-Oval"
+          "evento": "Daytona - Tri-Oval"
         },
         {
           "data": "2025-10-06",
@@ -15213,6 +15867,13 @@
           "rank": 31840,
           "tempo": "2:23.078",
           "evento": "Spa 24h layout"
+        },
+        {
+          "data": "2025-10-06",
+          "tipo": "gara",
+          "rank": 20087,
+          "tempo": "0:47.527",
+          "evento": "Daytona Tri-Oval"
         },
         {
           "data": "2025-09-29",
@@ -15255,6 +15916,13 @@
           "rank": 9116,
           "tempo": "1:30.744",
           "evento": "Tokyo Expressway - Central Clockwise"
+        },
+        {
+          "data": "2025-09-22",
+          "tipo": "gara",
+          "rank": 31193,
+          "tempo": "1:43.958",
+          "evento": "Circuit de Barcelona-Catalunya - GP Layout No Chicane"
         },
         {
           "data": "2025-09-22",
@@ -15610,8 +16278,8 @@
       "dr": "A",
       "sr": "S",
       "miglior_rank": 119,
-      "rank_medio": 5383,
-      "eventi_pubblicati": 93,
+      "rank_medio": 5268,
+      "eventi_pubblicati": 98,
       "ultimo_evento_data": "2026-12-10",
       "ultimo_evento": "Yas Marina Circuit",
       "ultima_gara": "Fuji International Speedway",
@@ -15761,6 +16429,13 @@
           "tipo": "gara",
           "rank": 5205,
           "tempo": "1:44.722",
+          "evento": "Watkins Glen - Long Course"
+        },
+        {
+          "data": "2026-05-25",
+          "tipo": "gara",
+          "rank": 5205,
+          "tempo": "1:44.722",
           "evento": "Watkins Glen Long Course"
         },
         {
@@ -15776,6 +16451,13 @@
           "rank": 5475,
           "tempo": "1:22.765",
           "evento": "WeatherTech Raceway Laguna Seca"
+        },
+        {
+          "data": "2026-05-11",
+          "tipo": "gara",
+          "rank": 3415,
+          "tempo": "1:19.218",
+          "evento": "Willow Springs International Raceway - Big Willow"
         },
         {
           "data": "2026-05-11",
@@ -15957,6 +16639,13 @@
           "tipo": "gara",
           "rank": 1337,
           "tempo": "1:48.025",
+          "evento": "Daytona - Road Course"
+        },
+        {
+          "data": "2025-07-14",
+          "tipo": "gara",
+          "rank": 1337,
+          "tempo": "1:48.025",
           "evento": "Daytona Road Course"
         },
         {
@@ -16041,7 +16730,7 @@
           "tipo": "gara",
           "rank": 1086,
           "tempo": "1:44.987",
-          "evento": "Watkins Glen Long Course"
+          "evento": "Watkins Glen - Long Course"
         },
         {
           "data": "2025-04-07",
@@ -16051,11 +16740,25 @@
           "evento": "Tsukuba Circuit"
         },
         {
+          "data": "2025-04-07",
+          "tipo": "gara",
+          "rank": 1086,
+          "tempo": "1:44.987",
+          "evento": "Watkins Glen Long Course"
+        },
+        {
           "data": "2025-04-03",
           "tipo": "time_trial",
           "rank": 7014,
           "tempo": "0:49.975",
           "evento": "Brands Hatch Indy Circuit"
+        },
+        {
+          "data": "2025-03-31",
+          "tipo": "gara",
+          "rank": 4568,
+          "tempo": "1:49.282",
+          "evento": "Circuit de Barcelona-Catalunya - GP Layout No Chicane"
         },
         {
           "data": "2025-03-31",
@@ -16278,8 +16981,8 @@
       "dr": "?",
       "sr": "N/A",
       "miglior_rank": 8554,
-      "rank_medio": 31538,
-      "eventi_pubblicati": 17,
+      "rank_medio": 33012,
+      "eventi_pubblicati": 18,
       "ultimo_evento_data": "2026-10-19",
       "ultimo_evento": null,
       "ultima_gara": "Suzuka Circuit",
@@ -16387,6 +17090,13 @@
           "tipo": "gara",
           "rank": 58084,
           "tempo": "1:46.205",
+          "evento": "Circuit de Barcelona-Catalunya - GP Layout No Chicane"
+        },
+        {
+          "data": "2026-01-12",
+          "tipo": "gara",
+          "rank": 58084,
+          "tempo": "1:46.205",
           "evento": "Circuit de Barcelona-Catalunya GP Layout No Chicane"
         },
         {
@@ -16414,8 +17124,8 @@
       "dr": "C",
       "sr": "S",
       "miglior_rank": 6003,
-      "rank_medio": 30792,
-      "eventi_pubblicati": 36,
+      "rank_medio": 30828,
+      "eventi_pubblicati": 40,
       "ultimo_evento_data": "2026-10-19",
       "ultimo_evento": "Circuit de Spa-Francorchamps",
       "ultima_gara": "Suzuka Circuit",
@@ -16551,7 +17261,21 @@
           "tipo": "gara",
           "rank": 33653,
           "tempo": "1:37.734",
+          "evento": "Daytona - Road Course"
+        },
+        {
+          "data": "2026-01-19",
+          "tipo": "gara",
+          "rank": 33653,
+          "tempo": "1:37.734",
           "evento": "Daytona Road Course"
+        },
+        {
+          "data": "2026-01-12",
+          "tipo": "gara",
+          "rank": 11636,
+          "tempo": "1:42.702",
+          "evento": "Circuit de Barcelona-Catalunya - GP Layout No Chicane"
         },
         {
           "data": "2026-01-12",
@@ -16572,7 +17296,7 @@
           "tipo": "gara",
           "rank": 30806,
           "tempo": "0:49.630",
-          "evento": "Daytona Tri-Oval"
+          "evento": "Daytona - Tri-Oval"
         },
         {
           "data": "2025-12-15",
@@ -16580,6 +17304,13 @@
           "rank": 13208,
           "tempo": "1:42.663",
           "evento": "Sardegna - Road Track - A"
+        },
+        {
+          "data": "2025-12-15",
+          "tipo": "gara",
+          "rank": 30806,
+          "tempo": "0:49.630",
+          "evento": "Daytona Tri-Oval"
         },
         {
           "data": "2025-12-08",
@@ -16670,6 +17401,13 @@
           "tipo": "gara",
           "rank": 48501,
           "tempo": "1:56.511",
+          "evento": "Circuit de Barcelona-Catalunya - GP Layout No Chicane"
+        },
+        {
+          "data": "2024-12-23",
+          "tipo": "gara",
+          "rank": 48501,
+          "tempo": "1:56.511",
           "evento": "Circuit de Barcelona-Catalunya GP Layout No Chicane"
         }
       ]
@@ -16683,11 +17421,11 @@
       "dr": "B",
       "sr": "S",
       "miglior_rank": 1225,
-      "rank_medio": 25501,
-      "eventi_pubblicati": 147,
+      "rank_medio": 24356,
+      "eventi_pubblicati": 158,
       "ultimo_evento_data": "2026-12-17",
       "ultimo_evento": "Tsukuba Circuit",
-      "ultima_gara": "Yas Marina Circuit",
+      "ultima_gara": "SUGO International Racing Course",
       "eventi": [
         {
           "data": "2026-12-17",
@@ -16764,6 +17502,13 @@
           "tipo": "gara",
           "rank": 21705,
           "tempo": "1:22.573",
+          "evento": "Willow Springs International Raceway - Big Willow"
+        },
+        {
+          "data": "2026-10-26",
+          "tipo": "gara",
+          "rank": 21705,
+          "tempo": "1:22.573",
           "evento": "Willow Springs International Raceway: Big Willow"
         },
         {
@@ -16800,6 +17545,13 @@
           "rank": 11221,
           "tempo": "2:17.739",
           "evento": "Mount Panorama Motor Racing Circuit"
+        },
+        {
+          "data": "2026-08-31",
+          "tipo": "gara",
+          "rank": 7505,
+          "tempo": "1:46.608",
+          "evento": "Watkins Glen - Long Course"
         },
         {
           "data": "2026-08-31",
@@ -16904,6 +17656,13 @@
           "tipo": "gara",
           "rank": 5961,
           "tempo": "0:48.436",
+          "evento": "Brands Hatch - Indy Circuit"
+        },
+        {
+          "data": "2026-06-08",
+          "tipo": "gara",
+          "rank": 5961,
+          "tempo": "0:48.436",
           "evento": "Brands Hatch Indy Circuit"
         },
         {
@@ -16939,6 +17698,13 @@
           "tipo": "gara",
           "rank": 10206,
           "tempo": "1:45.255",
+          "evento": "Watkins Glen - Long Course"
+        },
+        {
+          "data": "2026-05-25",
+          "tipo": "gara",
+          "rank": 10206,
+          "tempo": "1:45.255",
           "evento": "Watkins Glen Long Course"
         },
         {
@@ -16947,6 +17713,13 @@
           "rank": 1365,
           "tempo": "1:40.697",
           "evento": "Autódromo de Interlagos"
+        },
+        {
+          "data": "2026-05-11",
+          "tipo": "gara",
+          "rank": 10050,
+          "tempo": "1:19.966",
+          "evento": "Willow Springs International Raceway - Big Willow"
         },
         {
           "data": "2026-05-11",
@@ -17009,6 +17782,13 @@
           "tipo": "gara",
           "rank": 4291,
           "tempo": "1:25.376",
+          "evento": "Brands Hatch - Grand Prix Circuit"
+        },
+        {
+          "data": "2026-03-16",
+          "tipo": "gara",
+          "rank": 4291,
+          "tempo": "1:25.376",
           "evento": "Brands Hatch Grand Prix Circuit"
         },
         {
@@ -17017,6 +17797,13 @@
           "rank": 23796,
           "tempo": "1:51.665",
           "evento": "Autodromo Nazionale Monza"
+        },
+        {
+          "data": "2026-02-23",
+          "tipo": "gara",
+          "rank": 7655,
+          "tempo": "1:56.749",
+          "evento": "Watkins Glen - Long Course"
         },
         {
           "data": "2026-02-23",
@@ -17107,7 +17894,21 @@
           "tipo": "gara",
           "rank": 5030,
           "tempo": "1:42.051",
+          "evento": "Circuit de Barcelona-Catalunya - GP Layout No Chicane"
+        },
+        {
+          "data": "2026-01-12",
+          "tipo": "gara",
+          "rank": 5030,
+          "tempo": "1:42.051",
           "evento": "Circuit de Barcelona-Catalunya GP Layout No Chicane"
+        },
+        {
+          "data": "2026-01-05",
+          "tipo": "gara",
+          "rank": 4419,
+          "tempo": "1:19.342",
+          "evento": "Willow Springs International Raceway - Big Willow"
         },
         {
           "data": "2026-01-05",
@@ -17268,6 +18069,13 @@
           "tipo": "gara",
           "rank": 6431,
           "tempo": "1:42.108",
+          "evento": "Circuit de Barcelona-Catalunya - GP Layout No Chicane"
+        },
+        {
+          "data": "2025-09-22",
+          "tipo": "gara",
+          "rank": 6431,
+          "tempo": "1:42.108",
           "evento": "Circuit de Barcelona-Catalunya GP Layout No Chicane"
         },
         {
@@ -17297,6 +18105,13 @@
           "rank": 8148,
           "tempo": "1:52.594",
           "evento": "Sardegna - Road Track - A"
+        },
+        {
+          "data": "2025-08-25",
+          "tipo": "gara",
+          "rank": 16450,
+          "tempo": "1:48.502",
+          "evento": "Watkins Glen - Long Course"
         },
         {
           "data": "2025-08-25",
@@ -17725,29 +18540,29 @@
     "fasce_rank": [
       {
         "etichetta": "Top 100",
-        "conteggio": 23
+        "conteggio": 24
       },
       {
         "etichetta": "101 – 500",
-        "conteggio": 98
+        "conteggio": 100
       },
       {
         "etichetta": "501 – 1.000",
-        "conteggio": 80
+        "conteggio": 85
       },
       {
         "etichetta": "1.001 – 5.000",
-        "conteggio": 329
+        "conteggio": 353
       },
       {
         "etichetta": "5.001 – 20.000",
-        "conteggio": 756
+        "conteggio": 823
       },
       {
         "etichetta": "oltre 20.000",
-        "conteggio": 1078
+        "conteggio": 1123
       }
     ],
-    "eventi_totali": 2364
+    "eventi_totali": 2508
   }
 }
