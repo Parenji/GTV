@@ -1,11 +1,11 @@
 {
   "meta": {
-    "updated_at": "2026-12-09T23:31:11+00:00",
+    "updated_at": "2026-12-10T06:48:13+00:00",
     "fonte": "gt-gridstats.com (dati Sport Mode Gran Turismo 7)",
     "piloti_gtv": 25,
     "piloti_con_dati": 24,
     "nota": "Sito non ufficiale della community, non affiliato a Polyphony Digital/Sony.",
-    "fonte_ufficiale": "ok"
+    "fonte_ufficiale": "HTTPError: HTTP Error 403: Forbidden"
   },
   "time_trial": {
     "attivi": [
@@ -18,10 +18,10 @@
         "fine": "17 Dic 2026",
         "scadenza": "17 Dic 2026",
         "chiusura": "2026-12-17T06:59:59Z",
-        "miglior_tempo": "1:03.416",
-        "leader": "ran251087",
+        "miglior_tempo": "1:03.447",
+        "leader": "Blackwing-_rako",
         "partecipanti": 97317,
-        "fonte_leader": "ufficiale",
+        "fonte_leader": "gt-gridstats",
         "conclusa": false,
         "classifica": [
           {
@@ -34,7 +34,7 @@
             "pos_assoluta": 2522,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
-            "distacco_assoluto_pct": 2.088
+            "distacco_assoluto_pct": 2.038
           },
           {
             "psn": "GTV_legendafluo",
@@ -46,7 +46,7 @@
             "pos_assoluta": 7814,
             "pos_gtv": 2,
             "distacco_gtv_pct": 0.7,
-            "distacco_assoluto_pct": 2.802
+            "distacco_assoluto_pct": 2.752
           },
           {
             "psn": "Mirco94-",
@@ -58,7 +58,7 @@
             "pos_assoluta": 21033,
             "pos_gtv": 3,
             "distacco_gtv_pct": 1.813,
-            "distacco_assoluto_pct": 3.939
+            "distacco_assoluto_pct": 3.888
           },
           {
             "psn": "Giusdandri",
@@ -70,7 +70,7 @@
             "pos_assoluta": 29447,
             "pos_gtv": 4,
             "distacco_gtv_pct": 2.288,
-            "distacco_assoluto_pct": 4.423
+            "distacco_assoluto_pct": 4.372
           },
           {
             "psn": "Yukimura9221",
@@ -82,7 +82,7 @@
             "pos_assoluta": 46547,
             "pos_gtv": 5,
             "distacco_gtv_pct": 3.108,
-            "distacco_assoluto_pct": 5.261
+            "distacco_assoluto_pct": 5.209
           }
         ]
       },
@@ -98,7 +98,7 @@
         "miglior_tempo": "1:36.532",
         "leader": "ALN_Sillon40",
         "partecipanti": 150782,
-        "fonte_leader": "ufficiale",
+        "fonte_leader": "gt-gridstats",
         "conclusa": false,
         "classifica": [
           {
@@ -223,7 +223,7 @@
         "miglior_tempo": "1:36.644",
         "leader": "gyalog_kakukk123",
         "partecipanti": 114414,
-        "fonte_leader": "ufficiale",
+        "fonte_leader": "gt-gridstats",
         "conclusa": false,
         "classifica": [
           {
@@ -299,10 +299,10 @@
         "fine": "03 Dic 2026",
         "scadenza": "03 Dic 2026",
         "chiusura": "2026-12-03T06:59:59Z",
-        "miglior_tempo": "1:21.373",
-        "leader": "L-Shooter_RB26",
-        "partecipanti": 123735,
-        "fonte_leader": "ufficiale",
+        "miglior_tempo": null,
+        "leader": null,
+        "partecipanti": null,
+        "fonte_leader": null,
         "conclusa": true,
         "classifica": [
           {
@@ -315,7 +315,7 @@
             "pos_assoluta": 1515,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
-            "distacco_assoluto_pct": 2.406
+            "distacco_assoluto_pct": null
           },
           {
             "psn": "Vale34_",
@@ -327,7 +327,7 @@
             "pos_assoluta": 3131,
             "pos_gtv": 2,
             "distacco_gtv_pct": 0.325,
-            "distacco_assoluto_pct": 2.739
+            "distacco_assoluto_pct": null
           },
           {
             "psn": "Yukimura9221",
@@ -339,7 +339,7 @@
             "pos_assoluta": 4773,
             "pos_gtv": 3,
             "distacco_gtv_pct": 0.518,
-            "distacco_assoluto_pct": 2.937
+            "distacco_assoluto_pct": null
           },
           {
             "psn": "Giusdandri",
@@ -351,7 +351,7 @@
             "pos_assoluta": 18863,
             "pos_gtv": 4,
             "distacco_gtv_pct": 3.47,
-            "distacco_assoluto_pct": 5.96
+            "distacco_assoluto_pct": null
           }
         ]
       },
@@ -364,10 +364,10 @@
         "fine": "26 Nov 2026",
         "scadenza": "26 Nov 2026",
         "chiusura": "2026-11-26T06:59:59Z",
-        "miglior_tempo": "2:08.650",
-        "leader": "L-Shooter_RB26",
-        "partecipanti": 148575,
-        "fonte_leader": "ufficiale",
+        "miglior_tempo": null,
+        "leader": null,
+        "partecipanti": null,
+        "fonte_leader": null,
         "conclusa": true,
         "classifica": [
           {
@@ -380,7 +380,7 @@
             "pos_assoluta": 1280,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
-            "distacco_assoluto_pct": 1.935
+            "distacco_assoluto_pct": null
           },
           {
             "psn": "Vale34_",
@@ -392,7 +392,7 @@
             "pos_assoluta": 2205,
             "pos_gtv": 2,
             "distacco_gtv_pct": 0.262,
-            "distacco_assoluto_pct": 2.202
+            "distacco_assoluto_pct": null
           },
           {
             "psn": "Abramo1991",
@@ -404,7 +404,7 @@
             "pos_assoluta": 34930,
             "pos_gtv": 3,
             "distacco_gtv_pct": 2.559,
-            "distacco_assoluto_pct": 4.544
+            "distacco_assoluto_pct": null
           },
           {
             "psn": "Carlos_mania",
@@ -416,7 +416,7 @@
             "pos_assoluta": 36045,
             "pos_gtv": 4,
             "distacco_gtv_pct": 2.594,
-            "distacco_assoluto_pct": 4.58
+            "distacco_assoluto_pct": null
           }
         ]
       },
@@ -429,10 +429,10 @@
         "fine": "19 Nov 2026",
         "scadenza": "19 Nov 2026",
         "chiusura": "2026-11-19T06:59:59Z",
-        "miglior_tempo": "1:39.865",
-        "leader": "N2_HyperzWC",
-        "partecipanti": 182858,
-        "fonte_leader": "ufficiale",
+        "miglior_tempo": "1:36.532",
+        "leader": "ALN_Sillon40",
+        "partecipanti": null,
+        "fonte_leader": "gt-gridstats",
         "conclusa": true,
         "classifica": [
           {
@@ -445,7 +445,7 @@
             "pos_assoluta": 3535,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
-            "distacco_assoluto_pct": 1.803
+            "distacco_assoluto_pct": 5.318
           },
           {
             "psn": "Giusdandri",
@@ -457,7 +457,7 @@
             "pos_assoluta": 5149,
             "pos_gtv": 2,
             "distacco_gtv_pct": 0.164,
-            "distacco_assoluto_pct": 1.971
+            "distacco_assoluto_pct": 5.491
           },
           {
             "psn": "Yukimura9221",
@@ -469,7 +469,7 @@
             "pos_assoluta": 5752,
             "pos_gtv": 3,
             "distacco_gtv_pct": 0.213,
-            "distacco_assoluto_pct": 2.021
+            "distacco_assoluto_pct": 5.543
           },
           {
             "psn": "GTV_legendafluo",
@@ -481,7 +481,7 @@
             "pos_assoluta": 5927,
             "pos_gtv": 4,
             "distacco_gtv_pct": 0.225,
-            "distacco_assoluto_pct": 2.033
+            "distacco_assoluto_pct": 5.556
           },
           {
             "psn": "Abramo1991",
@@ -493,7 +493,7 @@
             "pos_assoluta": 18423,
             "pos_gtv": 5,
             "distacco_gtv_pct": 0.808,
-            "distacco_assoluto_pct": 2.626
+            "distacco_assoluto_pct": 6.169
           },
           {
             "psn": "Mirco94-",
@@ -505,7 +505,7 @@
             "pos_assoluta": 25615,
             "pos_gtv": 6,
             "distacco_gtv_pct": 0.98,
-            "distacco_assoluto_pct": 2.801
+            "distacco_assoluto_pct": 6.35
           },
           {
             "psn": "GTS-codebreaker",
@@ -517,7 +517,7 @@
             "pos_assoluta": 39039,
             "pos_gtv": 7,
             "distacco_gtv_pct": 1.39,
-            "distacco_assoluto_pct": 3.218
+            "distacco_assoluto_pct": 6.782
           }
         ]
       },
@@ -530,10 +530,10 @@
         "fine": "16 Nov 2026",
         "scadenza": "16 Nov 2026",
         "chiusura": "2026-11-16T06:59:59Z",
-        "miglior_tempo": "1:56.793",
-        "leader": "SFE_BRacer",
-        "partecipanti": 206275,
-        "fonte_leader": "ufficiale",
+        "miglior_tempo": null,
+        "leader": null,
+        "partecipanti": null,
+        "fonte_leader": null,
         "conclusa": true,
         "classifica": [
           {
@@ -546,7 +546,7 @@
             "pos_assoluta": 497,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
-            "distacco_assoluto_pct": 1.647
+            "distacco_assoluto_pct": null
           },
           {
             "psn": "Kappaonegt",
@@ -558,7 +558,7 @@
             "pos_assoluta": 1095,
             "pos_gtv": 2,
             "distacco_gtv_pct": 0.307,
-            "distacco_assoluto_pct": 1.958
+            "distacco_assoluto_pct": null
           },
           {
             "psn": "titirolamadonn",
@@ -570,7 +570,7 @@
             "pos_assoluta": 1854,
             "pos_gtv": 3,
             "distacco_gtv_pct": 0.563,
-            "distacco_assoluto_pct": 2.218
+            "distacco_assoluto_pct": null
           },
           {
             "psn": "marse9191",
@@ -582,7 +582,7 @@
             "pos_assoluta": 2082,
             "pos_gtv": 4,
             "distacco_gtv_pct": 0.617,
-            "distacco_assoluto_pct": 2.273
+            "distacco_assoluto_pct": null
           },
           {
             "psn": "Vale34_",
@@ -594,7 +594,7 @@
             "pos_assoluta": 3532,
             "pos_gtv": 5,
             "distacco_gtv_pct": 0.836,
-            "distacco_assoluto_pct": 2.497
+            "distacco_assoluto_pct": null
           },
           {
             "psn": "Snake-asr88",
@@ -606,7 +606,7 @@
             "pos_assoluta": 3756,
             "pos_gtv": 6,
             "distacco_gtv_pct": 0.862,
-            "distacco_assoluto_pct": 2.522
+            "distacco_assoluto_pct": null
           },
           {
             "psn": "Mirco94-",
@@ -618,7 +618,7 @@
             "pos_assoluta": 4699,
             "pos_gtv": 7,
             "distacco_gtv_pct": 0.944,
-            "distacco_assoluto_pct": 2.606
+            "distacco_assoluto_pct": null
           },
           {
             "psn": "Giusdandri",
@@ -630,7 +630,7 @@
             "pos_assoluta": 5135,
             "pos_gtv": 8,
             "distacco_gtv_pct": 0.974,
-            "distacco_assoluto_pct": 2.636
+            "distacco_assoluto_pct": null
           },
           {
             "psn": "Fil_GTracing",
@@ -642,7 +642,7 @@
             "pos_assoluta": 7964,
             "pos_gtv": 9,
             "distacco_gtv_pct": 1.147,
-            "distacco_assoluto_pct": 2.813
+            "distacco_assoluto_pct": null
           },
           {
             "psn": "Yukimura9221",
@@ -654,7 +654,7 @@
             "pos_assoluta": 10736,
             "pos_gtv": 10,
             "distacco_gtv_pct": 1.277,
-            "distacco_assoluto_pct": 2.945
+            "distacco_assoluto_pct": null
           },
           {
             "psn": "Utile_ruspante",
@@ -666,7 +666,7 @@
             "pos_assoluta": 13349,
             "pos_gtv": 11,
             "distacco_gtv_pct": 1.419,
-            "distacco_assoluto_pct": 3.089
+            "distacco_assoluto_pct": null
           },
           {
             "psn": "SP_Samuele",
@@ -678,7 +678,7 @@
             "pos_assoluta": 14078,
             "pos_gtv": 12,
             "distacco_gtv_pct": 1.492,
-            "distacco_assoluto_pct": 3.163
+            "distacco_assoluto_pct": null
           },
           {
             "psn": "Abramo1991",
@@ -690,7 +690,7 @@
             "pos_assoluta": 31104,
             "pos_gtv": 13,
             "distacco_gtv_pct": 2.498,
-            "distacco_assoluto_pct": 4.185
+            "distacco_assoluto_pct": null
           }
         ]
       },
@@ -703,10 +703,10 @@
         "fine": "12 Nov 2026",
         "scadenza": "12 Nov 2026",
         "chiusura": "2026-11-12T06:59:59Z",
-        "miglior_tempo": "1:20.605",
-        "leader": "L-Shooter_RB26",
-        "partecipanti": 168792,
-        "fonte_leader": "ufficiale",
+        "miglior_tempo": null,
+        "leader": null,
+        "partecipanti": null,
+        "fonte_leader": null,
         "conclusa": true,
         "classifica": [
           {
@@ -719,7 +719,7 @@
             "pos_assoluta": 5448,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
-            "distacco_assoluto_pct": 2.443
+            "distacco_assoluto_pct": null
           },
           {
             "psn": "Snake-asr88",
@@ -731,7 +731,7 @@
             "pos_assoluta": 19795,
             "pos_gtv": 2,
             "distacco_gtv_pct": 0.73,
-            "distacco_assoluto_pct": 3.191
+            "distacco_assoluto_pct": null
           },
           {
             "psn": "Abramo1991",
@@ -743,7 +743,7 @@
             "pos_assoluta": 50818,
             "pos_gtv": 3,
             "distacco_gtv_pct": 2.65,
-            "distacco_assoluto_pct": 5.157
+            "distacco_assoluto_pct": null
           },
           {
             "psn": "Carlos_mania",
@@ -755,7 +755,7 @@
             "pos_assoluta": 52937,
             "pos_gtv": 4,
             "distacco_gtv_pct": 5.241,
-            "distacco_assoluto_pct": 7.812
+            "distacco_assoluto_pct": null
           }
         ]
       }
