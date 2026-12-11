@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-11T01:38:20+00:00",
+    "updated_at": "2026-12-11T08:30:49+00:00",
     "fonte": "gt-gridstats.com (dati Sport Mode Gran Turismo 7)",
     "piloti_gtv": 25,
     "piloti_con_dati": 24,
@@ -10,8 +10,24 @@
   "time_trial": {
     "attivi": [
       {
-        "nome": "Unknown Track",
-        "pista": "Unknown Track",
+        "nome": "Evento",
+        "pista": null,
+        "logo": null,
+        "auto": null,
+        "inizio": "11 Dic 2026",
+        "fine": "27 Dic 2026",
+        "scadenza": "27 Dic 2026",
+        "chiusura": "2026-12-27T14:59:59Z",
+        "miglior_tempo": "1:30.977",
+        "leader": "BSCOMP_Ryun",
+        "partecipanti": 1421,
+        "fonte_leader": "ufficiale",
+        "conclusa": false,
+        "classifica": []
+      },
+      {
+        "nome": "Autumn Ring - Mini",
+        "pista": "Autumn Ring - Mini",
         "logo": null,
         "auto": "BMW 2002 Turbo '74",
         "inizio": "10 Dic 2026",
@@ -20,7 +36,7 @@
         "chiusura": "2026-12-24T06:59:59Z",
         "miglior_tempo": "0:45.355",
         "leader": "DoodleAM",
-        "partecipanti": 36991,
+        "partecipanti": 41383,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": [
@@ -31,7 +47,7 @@
             "squadra": "GTV",
             "tempo": "0:46.421",
             "tempo_ms": 46421,
-            "pos_assoluta": 862,
+            "pos_assoluta": 1007,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
             "distacco_assoluto_pct": 2.35
@@ -77,7 +93,7 @@
         "chiusura": "2026-12-17T06:59:59Z",
         "miglior_tempo": "1:03.416",
         "leader": "ran251087",
-        "partecipanti": 108246,
+        "partecipanti": 109874,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": [
@@ -88,7 +104,7 @@
             "squadra": "GTV",
             "tempo": "1:04.218",
             "tempo_ms": 64218,
-            "pos_assoluta": 803,
+            "pos_assoluta": 805,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
             "distacco_assoluto_pct": 1.265
@@ -100,7 +116,7 @@
             "squadra": "GTV",
             "tempo": "1:04.740",
             "tempo_ms": 64740,
-            "pos_assoluta": 2991,
+            "pos_assoluta": 3017,
             "pos_gtv": 2,
             "distacco_gtv_pct": 0.813,
             "distacco_assoluto_pct": 2.088
@@ -112,7 +128,7 @@
             "squadra": "GTV",
             "tempo": "1:05.193",
             "tempo_ms": 65193,
-            "pos_assoluta": 9790,
+            "pos_assoluta": 9930,
             "pos_gtv": 3,
             "distacco_gtv_pct": 1.518,
             "distacco_assoluto_pct": 2.802
@@ -616,7 +632,7 @@
       "dr": "B",
       "sr": "S",
       "miglior_rank": 497,
-      "rank_medio": 26227,
+      "rank_medio": 26228,
       "eventi_pubblicati": 122,
       "ultimo_evento_data": "2026-12-17",
       "ultimo_evento": "Tsukuba Circuit",
@@ -625,7 +641,7 @@
         {
           "data": "2026-12-17",
           "tipo": "time_trial",
-          "rank": 9790,
+          "rank": 9930,
           "tempo": "1:05.193",
           "evento": "Tsukuba Circuit"
         },
@@ -1487,7 +1503,7 @@
       "dr": "A",
       "sr": "S",
       "miglior_rank": 1238,
-      "rank_medio": 30182,
+      "rank_medio": 30183,
       "eventi_pubblicati": 110,
       "ultimo_evento_data": "2026-12-07",
       "ultimo_evento": "Nürburgring GP",
@@ -1496,7 +1512,7 @@
         {
           "data": "2026-12-07",
           "tipo": "gara",
-          "rank": 2754,
+          "rank": 2792,
           "tempo": "2:09.321",
           "evento": "Autodrome Lago Maggiore - Full Course Reverse"
         },
@@ -3976,7 +3992,7 @@
         {
           "data": "2026-12-17",
           "tipo": "time_trial",
-          "rank": 803,
+          "rank": 805,
           "tempo": "1:04.218",
           "evento": "Tsukuba Circuit"
         },
@@ -8360,12 +8376,19 @@
       "dr": "B",
       "sr": "S",
       "miglior_rank": 862,
-      "rank_medio": 17456,
-      "eventi_pubblicati": 116,
+      "rank_medio": 17316,
+      "eventi_pubblicati": 117,
       "ultimo_evento_data": "2026-12-24",
-      "ultimo_evento": "Unknown Track",
+      "ultimo_evento": "Autumn Ring - Mini",
       "ultima_gara": "Best Time",
       "eventi": [
+        {
+          "data": "2026-12-24",
+          "tipo": "time_trial",
+          "rank": 1007,
+          "tempo": "0:46.421",
+          "evento": "Autumn Ring - Mini"
+        },
         {
           "data": "2026-12-24",
           "tipo": "time_trial",
@@ -8376,7 +8399,7 @@
         {
           "data": "2026-12-17",
           "tipo": "time_trial",
-          "rank": 2991,
+          "rank": 3017,
           "tempo": "1:04.740",
           "evento": "Tsukuba Circuit"
         },
@@ -13089,12 +13112,19 @@
       "dr": "B",
       "sr": "B",
       "miglior_rank": 1491,
-      "rank_medio": 17871,
-      "eventi_pubblicati": 136,
+      "rank_medio": 17814,
+      "eventi_pubblicati": 137,
       "ultimo_evento_data": "2026-12-24",
-      "ultimo_evento": "Unknown Track",
+      "ultimo_evento": "Autumn Ring - Mini",
       "ultima_gara": "Autodrome Lago Maggiore - Full Course Reverse",
       "eventi": [
+        {
+          "data": "2026-12-24",
+          "tipo": "time_trial",
+          "rank": 9934,
+          "tempo": "0:47.590",
+          "evento": "Autumn Ring - Mini"
+        },
         {
           "data": "2026-12-24",
           "tipo": "time_trial",
@@ -13126,7 +13156,7 @@
         {
           "data": "2026-12-07",
           "tipo": "gara",
-          "rank": 3357,
+          "rank": 3394,
           "tempo": "2:09.596",
           "evento": "Autodrome Lago Maggiore - Full Course Reverse"
         },
@@ -18609,17 +18639,17 @@
       },
       {
         "etichetta": "1.001 – 5.000",
-        "conteggio": 353
+        "conteggio": 354
       },
       {
         "etichetta": "5.001 – 20.000",
-        "conteggio": 825
+        "conteggio": 826
       },
       {
         "etichetta": "oltre 20.000",
         "conteggio": 1122
       }
     ],
-    "eventi_totali": 2511
+    "eventi_totali": 2513
   }
 }
