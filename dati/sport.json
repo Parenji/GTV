@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-12T01:36:11+00:00",
+    "updated_at": "2026-12-12T08:43:36+00:00",
     "fonte": "gt-gridstats.com (dati Sport Mode Gran Turismo 7)",
     "piloti_gtv": 25,
     "piloti_con_dati": 24,
@@ -20,7 +20,7 @@
         "chiusura": "2026-12-27T14:59:59Z",
         "miglior_tempo": "1:30.868",
         "leader": "ZETA_Suzuki",
-        "partecipanti": 24719,
+        "partecipanti": 30529,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": []
@@ -36,10 +36,22 @@
         "chiusura": "2026-12-24T06:59:59Z",
         "miglior_tempo": "0:45.355",
         "leader": "DoodleAM",
-        "partecipanti": 59562,
+        "partecipanti": 63991,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": [
+          {
+            "psn": "Parenji",
+            "gt7name": "L. Parenti",
+            "numero": "16",
+            "squadra": "GTV",
+            "tempo": "0:46.234",
+            "tempo_ms": 46234,
+            "pos_assoluta": 712,
+            "pos_gtv": 1,
+            "distacco_gtv_pct": 0.0,
+            "distacco_assoluto_pct": 1.938
+          },
           {
             "psn": "Vale34_",
             "gt7name": "Vale34",
@@ -47,22 +59,10 @@
             "squadra": "GTV",
             "tempo": "0:46.421",
             "tempo_ms": 46421,
-            "pos_assoluta": 1440,
-            "pos_gtv": 1,
-            "distacco_gtv_pct": 0.0,
-            "distacco_assoluto_pct": 2.35
-          },
-          {
-            "psn": "Parenji",
-            "gt7name": "L. Parenti",
-            "numero": "16",
-            "squadra": "GTV",
-            "tempo": "0:46.664",
-            "tempo_ms": 46664,
-            "pos_assoluta": 3981,
+            "pos_assoluta": 1557,
             "pos_gtv": 2,
-            "distacco_gtv_pct": 0.523,
-            "distacco_assoluto_pct": 2.886
+            "distacco_gtv_pct": 0.404,
+            "distacco_assoluto_pct": 2.35
           },
           {
             "psn": "Giusdandri",
@@ -73,7 +73,7 @@
             "tempo_ms": 47590,
             "pos_assoluta": 16478,
             "pos_gtv": 3,
-            "distacco_gtv_pct": 2.518,
+            "distacco_gtv_pct": 2.933,
             "distacco_assoluto_pct": 4.928
           }
         ]
@@ -105,7 +105,7 @@
         "chiusura": "2026-12-17T06:59:59Z",
         "miglior_tempo": "1:03.416",
         "leader": "ran251087",
-        "partecipanti": 117861,
+        "partecipanti": 120121,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": [
@@ -116,7 +116,7 @@
             "squadra": "GTV",
             "tempo": "1:04.218",
             "tempo_ms": 64218,
-            "pos_assoluta": 819,
+            "pos_assoluta": 824,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
             "distacco_assoluto_pct": 1.265
@@ -128,7 +128,7 @@
             "squadra": "GTV",
             "tempo": "1:04.740",
             "tempo_ms": 64740,
-            "pos_assoluta": 3133,
+            "pos_assoluta": 3164,
             "pos_gtv": 2,
             "distacco_gtv_pct": 0.813,
             "distacco_assoluto_pct": 2.088
@@ -1515,7 +1515,7 @@
       "dr": "A",
       "sr": "S",
       "miglior_rank": 1238,
-      "rank_medio": 30184,
+      "rank_medio": 30185,
       "eventi_pubblicati": 110,
       "ultimo_evento_data": "2026-12-07",
       "ultimo_evento": "Nürburgring GP",
@@ -1524,7 +1524,7 @@
         {
           "data": "2026-12-07",
           "tipo": "gara",
-          "rank": 2948,
+          "rank": 2999,
           "tempo": "2:09.321",
           "evento": "Autodrome Lago Maggiore - Full Course Reverse"
         },
@@ -3995,7 +3995,7 @@
       "dr": "A+",
       "sr": "S",
       "miglior_rank": 37,
-      "rank_medio": 7290,
+      "rank_medio": 7264,
       "eventi_pubblicati": 127,
       "ultimo_evento_data": "2026-12-24",
       "ultimo_evento": "Autumn Ring - Mini",
@@ -4004,14 +4004,14 @@
         {
           "data": "2026-12-24",
           "tipo": "time_trial",
-          "rank": 3981,
-          "tempo": "0:46.664",
+          "rank": 712,
+          "tempo": "0:46.234",
           "evento": "Autumn Ring - Mini"
         },
         {
           "data": "2026-12-17",
           "tipo": "time_trial",
-          "rank": 819,
+          "rank": 824,
           "tempo": "1:04.218",
           "evento": "Tsukuba Circuit"
         },
@@ -5366,7 +5366,7 @@
       "dr": "B",
       "sr": "S",
       "miglior_rank": 478,
-      "rank_medio": 18677,
+      "rank_medio": 18678,
       "eventi_pubblicati": 153,
       "ultimo_evento_data": "2026-12-10",
       "ultimo_evento": "Yas Marina Circuit",
@@ -5389,7 +5389,7 @@
         {
           "data": "2026-12-07",
           "tipo": "gara",
-          "rank": 10760,
+          "rank": 10955,
           "tempo": "1:54.518",
           "evento": "Yas Marina Circuit"
         },
@@ -8395,7 +8395,7 @@
       "dr": "B",
       "sr": "S",
       "miglior_rank": 862,
-      "rank_medio": 17309,
+      "rank_medio": 17311,
       "eventi_pubblicati": 117,
       "ultimo_evento_data": "2026-12-24",
       "ultimo_evento": "Autumn Ring - Mini",
@@ -8404,7 +8404,7 @@
         {
           "data": "2026-12-24",
           "tipo": "time_trial",
-          "rank": 1440,
+          "rank": 1557,
           "tempo": "0:46.421",
           "evento": "Autumn Ring - Mini"
         },
@@ -8418,7 +8418,7 @@
         {
           "data": "2026-12-17",
           "tipo": "time_trial",
-          "rank": 3133,
+          "rank": 3164,
           "tempo": "1:04.740",
           "evento": "Tsukuba Circuit"
         },
@@ -8439,7 +8439,7 @@
         {
           "data": "2026-12-07",
           "tipo": "gara",
-          "rank": 2302,
+          "rank": 2345,
           "tempo": "1:52.916",
           "evento": "Yas Marina Circuit"
         },
@@ -13131,7 +13131,7 @@
       "dr": "B",
       "sr": "B",
       "miglior_rank": 1491,
-      "rank_medio": 17872,
+      "rank_medio": 17873,
       "eventi_pubblicati": 137,
       "ultimo_evento_data": "2026-12-24",
       "ultimo_evento": "Autumn Ring - Mini",
@@ -13175,7 +13175,7 @@
         {
           "data": "2026-12-07",
           "tipo": "gara",
-          "rank": 3608,
+          "rank": 3672,
           "tempo": "2:09.596",
           "evento": "Autodrome Lago Maggiore - Full Course Reverse"
         },
@@ -14107,7 +14107,7 @@
       "dr": "B",
       "sr": "S",
       "miglior_rank": 1348,
-      "rank_medio": 18058,
+      "rank_medio": 18059,
       "eventi_pubblicati": 114,
       "ultimo_evento_data": "2026-12-10",
       "ultimo_evento": "Fuji International Speedway",
@@ -14123,7 +14123,7 @@
         {
           "data": "2026-12-07",
           "tipo": "gara",
-          "rank": 4198,
+          "rank": 4283,
           "tempo": "1:53.420",
           "evento": "Yas Marina Circuit"
         },
@@ -15212,7 +15212,7 @@
       "dr": "A",
       "sr": "S",
       "miglior_rank": 2057,
-      "rank_medio": 44540,
+      "rank_medio": 44541,
       "eventi_pubblicati": 165,
       "ultimo_evento_data": "2026-12-17",
       "ultimo_evento": "Tsukuba Circuit",
@@ -15242,7 +15242,7 @@
         {
           "data": "2026-12-07",
           "tipo": "gara",
-          "rank": 7820,
+          "rank": 7988,
           "tempo": "1:54.060",
           "evento": "Yas Marina Circuit"
         },
@@ -17527,7 +17527,7 @@
       "dr": "B",
       "sr": "S",
       "miglior_rank": 1225,
-      "rank_medio": 24421,
+      "rank_medio": 24422,
       "eventi_pubblicati": 158,
       "ultimo_evento_data": "2026-12-17",
       "ultimo_evento": "Tsukuba Circuit",
@@ -17550,7 +17550,7 @@
         {
           "data": "2026-12-07",
           "tipo": "gara",
-          "rank": 4961,
+          "rank": 5057,
           "tempo": "1:53.580",
           "evento": "Yas Marina Circuit"
         },
@@ -18654,15 +18654,15 @@
       },
       {
         "etichetta": "501 – 1.000",
-        "conteggio": 87
+        "conteggio": 88
       },
       {
         "etichetta": "1.001 – 5.000",
-        "conteggio": 354
+        "conteggio": 352
       },
       {
         "etichetta": "5.001 – 20.000",
-        "conteggio": 826
+        "conteggio": 827
       },
       {
         "etichetta": "oltre 20.000",
