@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-14T22:20:58+00:00",
+    "updated_at": "2026-12-15T03:31:19+00:00",
     "fonte": "gt-gridstats.com (dati Sport Mode Gran Turismo 7)",
     "piloti_gtv": 25,
     "piloti_con_dati": 24,
@@ -18,9 +18,9 @@
         "fine": "27 Dic 2026",
         "scadenza": "27 Dic 2026",
         "chiusura": "2026-12-27T14:59:59Z",
-        "miglior_tempo": "1:30.804",
-        "leader": "Williams_Nono",
-        "partecipanti": 77765,
+        "miglior_tempo": "1:30.794",
+        "leader": "IGTSH_Szotyi42x",
+        "partecipanti": 79742,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": []
@@ -36,7 +36,7 @@
         "chiusura": "2026-12-24T06:59:59Z",
         "miglior_tempo": "0:45.320",
         "leader": "AT__1826",
-        "partecipanti": 105915,
+        "partecipanti": 107579,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": [
@@ -47,7 +47,7 @@
             "squadra": "GTV",
             "tempo": "0:46.044",
             "tempo_ms": 46044,
-            "pos_assoluta": 554,
+            "pos_assoluta": 564,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
             "distacco_assoluto_pct": 1.598
@@ -59,7 +59,7 @@
             "squadra": "GTV",
             "tempo": "0:46.421",
             "tempo_ms": 46421,
-            "pos_assoluta": 2639,
+            "pos_assoluta": 2688,
             "pos_gtv": 2,
             "distacco_gtv_pct": 0.819,
             "distacco_assoluto_pct": 2.429
@@ -71,10 +71,22 @@
             "squadra": "GTV",
             "tempo": "0:47.590",
             "tempo_ms": 47590,
-            "pos_assoluta": 28568,
+            "pos_assoluta": 32382,
             "pos_gtv": 3,
             "distacco_gtv_pct": 3.358,
             "distacco_assoluto_pct": 5.009
+          },
+          {
+            "psn": "Mirco94-",
+            "gt7name": "Mirco",
+            "numero": "94",
+            "squadra": "JGTV",
+            "tempo": "0:47.746",
+            "tempo_ms": 47746,
+            "pos_assoluta": 36385,
+            "pos_gtv": 4,
+            "distacco_gtv_pct": 3.696,
+            "distacco_assoluto_pct": 5.353
           }
         ]
       },
@@ -87,8 +99,8 @@
         "fine": "24 Dic 2026",
         "scadenza": "24 Dic 2026",
         "chiusura": "2026-12-24T06:59:59Z",
-        "miglior_tempo": "1:03.403",
-        "leader": "ASTER_Aswmr1129",
+        "miglior_tempo": "1:03.402",
+        "leader": "ran251087",
         "partecipanti": null,
         "fonte_leader": "gt-gridstats",
         "conclusa": false,
@@ -105,7 +117,7 @@
         "chiusura": "2026-12-17T06:59:59Z",
         "miglior_tempo": "1:03.402",
         "leader": "ran251087",
-        "partecipanti": 146526,
+        "partecipanti": 147756,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": [
@@ -116,7 +128,7 @@
             "squadra": "GTV",
             "tempo": "1:04.218",
             "tempo_ms": 64218,
-            "pos_assoluta": 949,
+            "pos_assoluta": 953,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
             "distacco_assoluto_pct": 1.287
@@ -128,7 +140,7 @@
             "squadra": "GTV",
             "tempo": "1:04.740",
             "tempo_ms": 64740,
-            "pos_assoluta": 3642,
+            "pos_assoluta": 3664,
             "pos_gtv": 2,
             "distacco_gtv_pct": 0.813,
             "distacco_assoluto_pct": 2.11
@@ -140,7 +152,7 @@
             "squadra": "GTV",
             "tempo": "1:05.193",
             "tempo_ms": 65193,
-            "pos_assoluta": 12474,
+            "pos_assoluta": 13272,
             "pos_gtv": 3,
             "distacco_gtv_pct": 1.518,
             "distacco_assoluto_pct": 2.825
@@ -152,7 +164,7 @@
             "squadra": "GTV",
             "tempo": "1:05.486",
             "tempo_ms": 65486,
-            "pos_assoluta": 21893,
+            "pos_assoluta": 23234,
             "pos_gtv": 4,
             "distacco_gtv_pct": 1.975,
             "distacco_assoluto_pct": 3.287
@@ -164,7 +176,7 @@
             "squadra": "GTV",
             "tempo": "1:05.620",
             "tempo_ms": 65620,
-            "pos_assoluta": 24827,
+            "pos_assoluta": 26338,
             "pos_gtv": 5,
             "distacco_gtv_pct": 2.183,
             "distacco_assoluto_pct": 3.498
@@ -176,7 +188,7 @@
             "squadra": "JGTV",
             "tempo": "1:05.914",
             "tempo_ms": 65914,
-            "pos_assoluta": 33889,
+            "pos_assoluta": 35895,
             "pos_gtv": 6,
             "distacco_gtv_pct": 2.641,
             "distacco_assoluto_pct": 3.962
@@ -644,7 +656,7 @@
       "dr": "B",
       "sr": "S",
       "miglior_rank": 497,
-      "rank_medio": 26249,
+      "rank_medio": 26255,
       "eventi_pubblicati": 122,
       "ultimo_evento_data": "2026-12-17",
       "ultimo_evento": "Tsukuba Circuit",
@@ -653,7 +665,7 @@
         {
           "data": "2026-12-17",
           "tipo": "time_trial",
-          "rank": 12474,
+          "rank": 13272,
           "tempo": "1:05.193",
           "evento": "Tsukuba Circuit"
         },
@@ -4004,14 +4016,14 @@
         {
           "data": "2026-12-24",
           "tipo": "time_trial",
-          "rank": 554,
+          "rank": 564,
           "tempo": "0:46.044",
           "evento": "Autumn Ring - Mini"
         },
         {
           "data": "2026-12-17",
           "tipo": "time_trial",
-          "rank": 949,
+          "rank": 953,
           "tempo": "1:04.218",
           "evento": "Tsukuba Circuit"
         },
@@ -6849,7 +6861,7 @@
       "dr": "A",
       "sr": "A",
       "miglior_rank": 85,
-      "rank_medio": 18966,
+      "rank_medio": 18981,
       "eventi_pubblicati": 100,
       "ultimo_evento_data": "2026-12-17",
       "ultimo_evento": "Tsukuba Circuit",
@@ -6858,7 +6870,7 @@
         {
           "data": "2026-12-17",
           "tipo": "time_trial",
-          "rank": 24827,
+          "rank": 26338,
           "tempo": "1:05.620",
           "evento": "Tsukuba Circuit"
         },
@@ -8404,7 +8416,7 @@
         {
           "data": "2026-12-24",
           "tipo": "time_trial",
-          "rank": 2639,
+          "rank": 2688,
           "tempo": "0:46.421",
           "evento": "Autumn Ring - Mini"
         },
@@ -8418,7 +8430,7 @@
         {
           "data": "2026-12-17",
           "tipo": "time_trial",
-          "rank": 3642,
+          "rank": 3664,
           "tempo": "1:04.740",
           "evento": "Tsukuba Circuit"
         },
@@ -13131,7 +13143,7 @@
       "dr": "B",
       "sr": "B",
       "miglior_rank": 1491,
-      "rank_medio": 17877,
+      "rank_medio": 17917,
       "eventi_pubblicati": 138,
       "ultimo_evento_data": "2026-12-24",
       "ultimo_evento": "Autumn Ring - Mini",
@@ -13140,7 +13152,7 @@
         {
           "data": "2026-12-24",
           "tipo": "time_trial",
-          "rank": 28568,
+          "rank": 32382,
           "tempo": "0:47.590",
           "evento": "Autumn Ring - Mini"
         },
@@ -13154,14 +13166,14 @@
         {
           "data": "2026-12-17",
           "tipo": "time_trial",
-          "rank": 21893,
+          "rank": 23234,
           "tempo": "1:05.486",
           "evento": "Tsukuba Circuit"
         },
         {
           "data": "2026-12-14",
           "tipo": "gara",
-          "rank": 1912,
+          "rank": 2279,
           "tempo": "1:26.791",
           "evento": "Brands Hatch - Grand Prix Circuit"
         },
@@ -17534,16 +17546,23 @@
       "dr": "B",
       "sr": "S",
       "miglior_rank": 1225,
-      "rank_medio": 24460,
-      "eventi_pubblicati": 158,
-      "ultimo_evento_data": "2026-12-17",
-      "ultimo_evento": "Tsukuba Circuit",
+      "rank_medio": 24548,
+      "eventi_pubblicati": 159,
+      "ultimo_evento_data": "2026-12-24",
+      "ultimo_evento": "Autumn Ring - Mini",
       "ultima_gara": "Yas Marina Circuit",
       "eventi": [
         {
+          "data": "2026-12-24",
+          "tipo": "time_trial",
+          "rank": 36385,
+          "tempo": "0:47.746",
+          "evento": "Autumn Ring - Mini"
+        },
+        {
           "data": "2026-12-17",
           "tipo": "time_trial",
-          "rank": 33889,
+          "rank": 35895,
           "tempo": "1:05.914",
           "evento": "Tsukuba Circuit"
         },
@@ -18673,9 +18692,9 @@
       },
       {
         "etichetta": "oltre 20.000",
-        "conteggio": 1125
+        "conteggio": 1126
       }
     ],
-    "eventi_totali": 2515
+    "eventi_totali": 2516
   }
 }
