@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-15T03:31:19+00:00",
+    "updated_at": "2026-12-15T05:17:14+00:00",
     "fonte": "gt-gridstats.com (dati Sport Mode Gran Turismo 7)",
     "piloti_gtv": 25,
     "piloti_con_dati": 24,
@@ -20,7 +20,7 @@
         "chiusura": "2026-12-27T14:59:59Z",
         "miglior_tempo": "1:30.794",
         "leader": "IGTSH_Szotyi42x",
-        "partecipanti": 79742,
+        "partecipanti": 80177,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": []
@@ -36,7 +36,7 @@
         "chiusura": "2026-12-24T06:59:59Z",
         "miglior_tempo": "0:45.320",
         "leader": "AT__1826",
-        "partecipanti": 107579,
+        "partecipanti": 107951,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": [
@@ -47,7 +47,7 @@
             "squadra": "GTV",
             "tempo": "0:46.044",
             "tempo_ms": 46044,
-            "pos_assoluta": 564,
+            "pos_assoluta": 566,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
             "distacco_assoluto_pct": 1.598
@@ -59,7 +59,7 @@
             "squadra": "GTV",
             "tempo": "0:46.421",
             "tempo_ms": 46421,
-            "pos_assoluta": 2688,
+            "pos_assoluta": 2702,
             "pos_gtv": 2,
             "distacco_gtv_pct": 0.819,
             "distacco_assoluto_pct": 2.429
@@ -99,8 +99,8 @@
         "fine": "24 Dic 2026",
         "scadenza": "24 Dic 2026",
         "chiusura": "2026-12-24T06:59:59Z",
-        "miglior_tempo": "1:03.402",
-        "leader": "ran251087",
+        "miglior_tempo": "1:03.397",
+        "leader": "ASTER_Aswmr1129",
         "partecipanti": null,
         "fonte_leader": "gt-gridstats",
         "conclusa": false,
@@ -115,9 +115,9 @@
         "fine": "17 Dic 2026",
         "scadenza": "17 Dic 2026",
         "chiusura": "2026-12-17T06:59:59Z",
-        "miglior_tempo": "1:03.402",
-        "leader": "ran251087",
-        "partecipanti": 147756,
+        "miglior_tempo": "1:03.397",
+        "leader": "ASTER_Aswmr1129",
+        "partecipanti": 148041,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": [
@@ -128,10 +128,10 @@
             "squadra": "GTV",
             "tempo": "1:04.218",
             "tempo_ms": 64218,
-            "pos_assoluta": 953,
+            "pos_assoluta": 954,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
-            "distacco_assoluto_pct": 1.287
+            "distacco_assoluto_pct": 1.295
           },
           {
             "psn": "Vale34_",
@@ -140,10 +140,10 @@
             "squadra": "GTV",
             "tempo": "1:04.740",
             "tempo_ms": 64740,
-            "pos_assoluta": 3664,
+            "pos_assoluta": 3674,
             "pos_gtv": 2,
             "distacco_gtv_pct": 0.813,
-            "distacco_assoluto_pct": 2.11
+            "distacco_assoluto_pct": 2.118
           },
           {
             "psn": "GTV_legendafluo",
@@ -155,7 +155,7 @@
             "pos_assoluta": 13272,
             "pos_gtv": 3,
             "distacco_gtv_pct": 1.518,
-            "distacco_assoluto_pct": 2.825
+            "distacco_assoluto_pct": 2.833
           },
           {
             "psn": "Giusdandri",
@@ -167,7 +167,7 @@
             "pos_assoluta": 23234,
             "pos_gtv": 4,
             "distacco_gtv_pct": 1.975,
-            "distacco_assoluto_pct": 3.287
+            "distacco_assoluto_pct": 3.295
           },
           {
             "psn": "Kappaonegt",
@@ -179,7 +179,7 @@
             "pos_assoluta": 26338,
             "pos_gtv": 5,
             "distacco_gtv_pct": 2.183,
-            "distacco_assoluto_pct": 3.498
+            "distacco_assoluto_pct": 3.506
           },
           {
             "psn": "Mirco94-",
@@ -191,7 +191,7 @@
             "pos_assoluta": 35895,
             "pos_gtv": 6,
             "distacco_gtv_pct": 2.641,
-            "distacco_assoluto_pct": 3.962
+            "distacco_assoluto_pct": 3.97
           },
           {
             "psn": "Yukimura9221",
@@ -203,7 +203,7 @@
             "pos_assoluta": 46547,
             "pos_gtv": 7,
             "distacco_gtv_pct": 3.946,
-            "distacco_assoluto_pct": 5.284
+            "distacco_assoluto_pct": 5.292
           }
         ]
       }
@@ -4016,14 +4016,14 @@
         {
           "data": "2026-12-24",
           "tipo": "time_trial",
-          "rank": 564,
+          "rank": 566,
           "tempo": "0:46.044",
           "evento": "Autumn Ring - Mini"
         },
         {
           "data": "2026-12-17",
           "tipo": "time_trial",
-          "rank": 953,
+          "rank": 954,
           "tempo": "1:04.218",
           "evento": "Tsukuba Circuit"
         },
@@ -8407,7 +8407,7 @@
       "dr": "B",
       "sr": "S",
       "miglior_rank": 862,
-      "rank_medio": 17328,
+      "rank_medio": 17329,
       "eventi_pubblicati": 117,
       "ultimo_evento_data": "2026-12-24",
       "ultimo_evento": "Autumn Ring - Mini",
@@ -8416,7 +8416,7 @@
         {
           "data": "2026-12-24",
           "tipo": "time_trial",
-          "rank": 2688,
+          "rank": 2702,
           "tempo": "0:46.421",
           "evento": "Autumn Ring - Mini"
         },
@@ -8430,7 +8430,7 @@
         {
           "data": "2026-12-17",
           "tipo": "time_trial",
-          "rank": 3664,
+          "rank": 3674,
           "tempo": "1:04.740",
           "evento": "Tsukuba Circuit"
         },
@@ -13173,7 +13173,7 @@
         {
           "data": "2026-12-14",
           "tipo": "gara",
-          "rank": 2279,
+          "rank": 2358,
           "tempo": "1:26.791",
           "evento": "Brands Hatch - Grand Prix Circuit"
         },
