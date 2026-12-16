@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-16T03:48:00+00:00",
+    "updated_at": "2026-12-16T08:01:23+00:00",
     "fonte": "gt-gridstats.com (dati Sport Mode Gran Turismo 7)",
     "piloti_gtv": 25,
     "piloti_con_dati": 24,
@@ -20,7 +20,7 @@
         "chiusura": "2026-12-30T20:59:59Z",
         "miglior_tempo": "6:51.071",
         "leader": "SZ_yuhki02",
-        "partecipanti": 2964,
+        "partecipanti": 4187,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": []
@@ -36,7 +36,7 @@
         "chiusura": "2026-12-27T14:59:59Z",
         "miglior_tempo": "1:30.751",
         "leader": "ZETA_Suzuki",
-        "partecipanti": 88975,
+        "partecipanti": 89659,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": []
@@ -52,7 +52,7 @@
         "chiusura": "2026-12-24T06:59:59Z",
         "miglior_tempo": "0:45.320",
         "leader": "AT__1826",
-        "partecipanti": 116077,
+        "partecipanti": 116720,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": [
@@ -63,7 +63,7 @@
             "squadra": "GTV",
             "tempo": "0:46.044",
             "tempo_ms": 46044,
-            "pos_assoluta": 601,
+            "pos_assoluta": 603,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
             "distacco_assoluto_pct": 1.598
@@ -75,7 +75,7 @@
             "squadra": "GTV",
             "tempo": "0:46.421",
             "tempo_ms": 46421,
-            "pos_assoluta": 2930,
+            "pos_assoluta": 2943,
             "pos_gtv": 2,
             "distacco_gtv_pct": 0.819,
             "distacco_assoluto_pct": 2.429
@@ -133,7 +133,7 @@
         "chiusura": "2026-12-17T06:59:59Z",
         "miglior_tempo": "1:03.370",
         "leader": "ran251087",
-        "partecipanti": 155053,
+        "partecipanti": 155670,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": [
@@ -144,7 +144,7 @@
             "squadra": "GTV",
             "tempo": "1:04.218",
             "tempo_ms": 64218,
-            "pos_assoluta": 982,
+            "pos_assoluta": 985,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
             "distacco_assoluto_pct": 1.338
@@ -156,7 +156,7 @@
             "squadra": "GTV",
             "tempo": "1:04.740",
             "tempo_ms": 64740,
-            "pos_assoluta": 3815,
+            "pos_assoluta": 3829,
             "pos_gtv": 2,
             "distacco_gtv_pct": 0.813,
             "distacco_assoluto_pct": 2.162
@@ -4032,14 +4032,14 @@
         {
           "data": "2026-12-24",
           "tipo": "time_trial",
-          "rank": 601,
+          "rank": 603,
           "tempo": "0:46.044",
           "evento": "Autumn Ring - Mini"
         },
         {
           "data": "2026-12-17",
           "tipo": "time_trial",
-          "rank": 982,
+          "rank": 985,
           "tempo": "1:04.218",
           "evento": "Tsukuba Circuit"
         },
@@ -8432,7 +8432,7 @@
         {
           "data": "2026-12-24",
           "tipo": "time_trial",
-          "rank": 2930,
+          "rank": 2943,
           "tempo": "0:46.421",
           "evento": "Autumn Ring - Mini"
         },
@@ -8446,7 +8446,7 @@
         {
           "data": "2026-12-17",
           "tipo": "time_trial",
-          "rank": 3815,
+          "rank": 3829,
           "tempo": "1:04.740",
           "evento": "Tsukuba Circuit"
         },
@@ -13159,7 +13159,7 @@
       "dr": "B",
       "sr": "B",
       "miglior_rank": 1491,
-      "rank_medio": 17962,
+      "rank_medio": 17963,
       "eventi_pubblicati": 138,
       "ultimo_evento_data": "2026-12-24",
       "ultimo_evento": "Autumn Ring - Mini",
@@ -13189,7 +13189,7 @@
         {
           "data": "2026-12-14",
           "tipo": "gara",
-          "rank": 3694,
+          "rank": 3778,
           "tempo": "1:26.791",
           "evento": "Brands Hatch - Grand Prix Circuit"
         },
