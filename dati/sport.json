@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-16T01:07:05+00:00",
+    "updated_at": "2026-12-16T02:55:46+00:00",
     "fonte": "gt-gridstats.com (dati Sport Mode Gran Turismo 7)",
     "piloti_gtv": 25,
     "piloti_con_dati": 24,
@@ -20,7 +20,7 @@
         "chiusura": "2026-12-30T20:59:59Z",
         "miglior_tempo": "6:51.071",
         "leader": "SZ_yuhki02",
-        "partecipanti": 2101,
+        "partecipanti": 2731,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": []
@@ -36,7 +36,7 @@
         "chiusura": "2026-12-27T14:59:59Z",
         "miglior_tempo": "1:30.751",
         "leader": "ZETA_Suzuki",
-        "partecipanti": 88334,
+        "partecipanti": 88781,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": []
@@ -52,7 +52,7 @@
         "chiusura": "2026-12-24T06:59:59Z",
         "miglior_tempo": "0:45.320",
         "leader": "AT__1826",
-        "partecipanti": 115475,
+        "partecipanti": 115905,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": [
@@ -87,7 +87,7 @@
             "squadra": "GTV",
             "tempo": "0:47.590",
             "tempo_ms": 47590,
-            "pos_assoluta": 32382,
+            "pos_assoluta": 35478,
             "pos_gtv": 3,
             "distacco_gtv_pct": 3.358,
             "distacco_assoluto_pct": 5.009
@@ -99,7 +99,7 @@
             "squadra": "JGTV",
             "tempo": "0:47.746",
             "tempo_ms": 47746,
-            "pos_assoluta": 36385,
+            "pos_assoluta": 39640,
             "pos_gtv": 4,
             "distacco_gtv_pct": 3.696,
             "distacco_assoluto_pct": 5.353
@@ -133,7 +133,7 @@
         "chiusura": "2026-12-17T06:59:59Z",
         "miglior_tempo": "1:03.370",
         "leader": "ran251087",
-        "partecipanti": 154515,
+        "partecipanti": 154891,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": [
@@ -204,7 +204,7 @@
             "squadra": "JGTV",
             "tempo": "1:05.914",
             "tempo_ms": 65914,
-            "pos_assoluta": 35895,
+            "pos_assoluta": 37835,
             "pos_gtv": 6,
             "distacco_gtv_pct": 2.641,
             "distacco_assoluto_pct": 4.015
@@ -13159,7 +13159,7 @@
       "dr": "B",
       "sr": "B",
       "miglior_rank": 1491,
-      "rank_medio": 17939,
+      "rank_medio": 17961,
       "eventi_pubblicati": 138,
       "ultimo_evento_data": "2026-12-24",
       "ultimo_evento": "Autumn Ring - Mini",
@@ -13168,7 +13168,7 @@
         {
           "data": "2026-12-24",
           "tipo": "time_trial",
-          "rank": 32382,
+          "rank": 35478,
           "tempo": "0:47.590",
           "evento": "Autumn Ring - Mini"
         },
@@ -17562,7 +17562,7 @@
       "dr": "B",
       "sr": "S",
       "miglior_rank": 1225,
-      "rank_medio": 24548,
+      "rank_medio": 24581,
       "eventi_pubblicati": 159,
       "ultimo_evento_data": "2026-12-24",
       "ultimo_evento": "Autumn Ring - Mini",
@@ -17571,14 +17571,14 @@
         {
           "data": "2026-12-24",
           "tipo": "time_trial",
-          "rank": 36385,
+          "rank": 39640,
           "tempo": "0:47.746",
           "evento": "Autumn Ring - Mini"
         },
         {
           "data": "2026-12-17",
           "tipo": "time_trial",
-          "rank": 35895,
+          "rank": 37835,
           "tempo": "1:05.914",
           "evento": "Tsukuba Circuit"
         },
