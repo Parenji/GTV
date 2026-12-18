@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-17T21:11:13+00:00",
+    "updated_at": "2026-12-18T11:11:06+00:00",
     "fonte": "gt-gridstats.com (dati Sport Mode Gran Turismo 7)",
     "piloti_gtv": 25,
     "piloti_con_dati": 24,
@@ -20,7 +20,7 @@
         "chiusura": "2026-12-31T06:59:59Z",
         "miglior_tempo": "1:57.952",
         "leader": "YT_Calster25",
-        "partecipanti": 30996,
+        "partecipanti": 42846,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": []
@@ -36,7 +36,7 @@
         "chiusura": "2026-12-30T20:59:59Z",
         "miglior_tempo": "6:49.339",
         "leader": "Vitality_ASK78",
-        "partecipanti": 24828,
+        "partecipanti": 28853,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": []
@@ -52,7 +52,7 @@
         "chiusura": "2026-12-27T14:59:59Z",
         "miglior_tempo": "1:30.751",
         "leader": "ZETA_Suzuki",
-        "partecipanti": 103181,
+        "partecipanti": 106498,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": [
@@ -63,7 +63,7 @@
             "squadra": "GTV",
             "tempo": "1:31.831",
             "tempo_ms": 91831,
-            "pos_assoluta": 763,
+            "pos_assoluta": 782,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
             "distacco_assoluto_pct": 1.19
@@ -75,7 +75,7 @@
             "squadra": "GTV",
             "tempo": "1:31.869",
             "tempo_ms": 91869,
-            "pos_assoluta": 839,
+            "pos_assoluta": 861,
             "pos_gtv": 2,
             "distacco_gtv_pct": 0.041,
             "distacco_assoluto_pct": 1.232
@@ -87,7 +87,7 @@
             "squadra": "GTV",
             "tempo": "1:32.026",
             "tempo_ms": 92026,
-            "pos_assoluta": 1247,
+            "pos_assoluta": 1281,
             "pos_gtv": 3,
             "distacco_gtv_pct": 0.212,
             "distacco_assoluto_pct": 1.405
@@ -99,7 +99,7 @@
             "squadra": "GTV",
             "tempo": "1:32.072",
             "tempo_ms": 92072,
-            "pos_assoluta": 1368,
+            "pos_assoluta": 1402,
             "pos_gtv": 4,
             "distacco_gtv_pct": 0.262,
             "distacco_assoluto_pct": 1.456
@@ -111,7 +111,7 @@
             "squadra": "GTV",
             "tempo": "1:32.081",
             "tempo_ms": 92081,
-            "pos_assoluta": 1396,
+            "pos_assoluta": 1429,
             "pos_gtv": 5,
             "distacco_gtv_pct": 0.272,
             "distacco_assoluto_pct": 1.466
@@ -123,7 +123,7 @@
             "squadra": "GTV",
             "tempo": "1:32.223",
             "tempo_ms": 92223,
-            "pos_assoluta": 1820,
+            "pos_assoluta": 1869,
             "pos_gtv": 6,
             "distacco_gtv_pct": 0.427,
             "distacco_assoluto_pct": 1.622
@@ -135,7 +135,7 @@
             "squadra": "JGTV",
             "tempo": "1:32.395",
             "tempo_ms": 92395,
-            "pos_assoluta": 2486,
+            "pos_assoluta": 2553,
             "pos_gtv": 7,
             "distacco_gtv_pct": 0.614,
             "distacco_assoluto_pct": 1.812
@@ -147,10 +147,22 @@
             "squadra": "GTV",
             "tempo": "1:32.405",
             "tempo_ms": 92405,
-            "pos_assoluta": 2534,
+            "pos_assoluta": 2600,
             "pos_gtv": 8,
             "distacco_gtv_pct": 0.625,
             "distacco_assoluto_pct": 1.823
+          },
+          {
+            "psn": "Fil_GTracing",
+            "gt7name": "F.Kaniewski",
+            "numero": "73",
+            "squadra": "GTV",
+            "tempo": "1:34.745",
+            "tempo_ms": 94745,
+            "pos_assoluta": 41672,
+            "pos_gtv": 9,
+            "distacco_gtv_pct": 3.173,
+            "distacco_assoluto_pct": 4.401
           }
         ]
       },
@@ -165,7 +177,7 @@
         "chiusura": "2026-12-24T06:59:59Z",
         "miglior_tempo": "0:45.320",
         "leader": "AT__1826",
-        "partecipanti": 130552,
+        "partecipanti": 134071,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": [
@@ -176,7 +188,7 @@
             "squadra": "GTV",
             "tempo": "0:46.044",
             "tempo_ms": 46044,
-            "pos_assoluta": 672,
+            "pos_assoluta": 688,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
             "distacco_assoluto_pct": 1.598
@@ -188,7 +200,7 @@
             "squadra": "GTV",
             "tempo": "0:46.421",
             "tempo_ms": 46421,
-            "pos_assoluta": 3363,
+            "pos_assoluta": 3470,
             "pos_gtv": 2,
             "distacco_gtv_pct": 0.819,
             "distacco_assoluto_pct": 2.429
@@ -200,7 +212,7 @@
             "squadra": "GTV",
             "tempo": "0:47.590",
             "tempo_ms": 47590,
-            "pos_assoluta": 38236,
+            "pos_assoluta": 41637,
             "pos_gtv": 3,
             "distacco_gtv_pct": 3.358,
             "distacco_assoluto_pct": 5.009
@@ -212,7 +224,7 @@
             "squadra": "JGTV",
             "tempo": "0:47.746",
             "tempo_ms": 47746,
-            "pos_assoluta": 42533,
+            "pos_assoluta": 46176,
             "pos_gtv": 4,
             "distacco_gtv_pct": 3.696,
             "distacco_assoluto_pct": 5.353
@@ -705,7 +717,7 @@
         {
           "data": "2026-12-27",
           "tipo": "time_trial",
-          "rank": 1820,
+          "rank": 1869,
           "tempo": "1:32.223",
           "evento": "Autódromo de Interlagos"
         },
@@ -4054,7 +4066,7 @@
       "dr": "A+",
       "sr": "S",
       "miglior_rank": 37,
-      "rank_medio": 7218,
+      "rank_medio": 7219,
       "eventi_pubblicati": 128,
       "ultimo_evento_data": "2026-12-27",
       "ultimo_evento": "Autódromo de Interlagos",
@@ -4063,14 +4075,14 @@
         {
           "data": "2026-12-27",
           "tipo": "time_trial",
-          "rank": 1247,
+          "rank": 1281,
           "tempo": "1:32.026",
           "evento": "Autódromo de Interlagos"
         },
         {
           "data": "2026-12-24",
           "tipo": "time_trial",
-          "rank": 672,
+          "rank": 688,
           "tempo": "0:46.044",
           "evento": "Autumn Ring - Mini"
         },
@@ -5441,7 +5453,7 @@
         {
           "data": "2026-12-27",
           "tipo": "time_trial",
-          "rank": 839,
+          "rank": 861,
           "tempo": "1:31.869",
           "evento": "Autódromo de Interlagos"
         },
@@ -5539,16 +5551,16 @@
         {
           "data": "2026-08-20",
           "tipo": "time_trial",
-          "rank": 907,
-          "tempo": "1:08.586",
-          "evento": "Deep Forest Raceway Reverse"
+          "rank": 733,
+          "tempo": "1:52.389",
+          "evento": "Daytona Road Course"
         },
         {
           "data": "2026-08-20",
           "tipo": "time_trial",
-          "rank": 733,
-          "tempo": "1:52.389",
-          "evento": "Daytona Road Course"
+          "rank": 907,
+          "tempo": "1:08.586",
+          "evento": "Deep Forest Raceway Reverse"
         },
         {
           "data": "2026-08-10",
@@ -6922,7 +6934,7 @@
       "dr": "A",
       "sr": "A",
       "miglior_rank": 85,
-      "rank_medio": 18828,
+      "rank_medio": 18829,
       "eventi_pubblicati": 101,
       "ultimo_evento_data": "2026-12-27",
       "ultimo_evento": "Autódromo de Interlagos",
@@ -6931,7 +6943,7 @@
         {
           "data": "2026-12-27",
           "tipo": "time_trial",
-          "rank": 763,
+          "rank": 782,
           "tempo": "1:31.831",
           "evento": "Autódromo de Interlagos"
         },
@@ -8475,7 +8487,7 @@
       "dr": "B",
       "sr": "S",
       "miglior_rank": 862,
-      "rank_medio": 17202,
+      "rank_medio": 17203,
       "eventi_pubblicati": 118,
       "ultimo_evento_data": "2026-12-27",
       "ultimo_evento": "Autódromo de Interlagos",
@@ -8484,14 +8496,14 @@
         {
           "data": "2026-12-27",
           "tipo": "time_trial",
-          "rank": 1368,
+          "rank": 1402,
           "tempo": "1:32.072",
           "evento": "Autódromo de Interlagos"
         },
         {
           "data": "2026-12-24",
           "tipo": "time_trial",
-          "rank": 3363,
+          "rank": 3470,
           "tempo": "0:46.421",
           "evento": "Autumn Ring - Mini"
         },
@@ -8680,16 +8692,16 @@
         {
           "data": "2026-08-20",
           "tipo": "time_trial",
-          "rank": 1043,
-          "tempo": "1:52.558",
-          "evento": "Daytona Road Course"
+          "rank": 4164,
+          "tempo": "1:09.047",
+          "evento": "Deep Forest Raceway Reverse"
         },
         {
           "data": "2026-08-20",
           "tipo": "time_trial",
-          "rank": 4164,
-          "tempo": "1:09.047",
-          "evento": "Deep Forest Raceway Reverse"
+          "rank": 1043,
+          "tempo": "1:52.558",
+          "evento": "Daytona Road Course"
         },
         {
           "data": "2026-08-10",
@@ -12176,12 +12188,19 @@
       "dr": "A",
       "sr": "S",
       "miglior_rank": 317,
-      "rank_medio": 30208,
-      "eventi_pubblicati": 126,
-      "ultimo_evento_data": "2026-11-16",
-      "ultimo_evento": "Nürburgring GP",
+      "rank_medio": 30298,
+      "eventi_pubblicati": 127,
+      "ultimo_evento_data": "2026-12-27",
+      "ultimo_evento": "Autódromo de Interlagos",
       "ultima_gara": "Michelin Raceway Road Atlanta",
       "eventi": [
+        {
+          "data": "2026-12-27",
+          "tipo": "time_trial",
+          "rank": 41672,
+          "tempo": "1:34.745",
+          "evento": "Autódromo de Interlagos"
+        },
         {
           "data": "2026-11-16",
           "tipo": "time_trial",
@@ -13217,8 +13236,8 @@
       "categoria": "ELITE",
       "dr": "B",
       "sr": "S",
-      "miglior_rank": 1038,
-      "rank_medio": 17853,
+      "miglior_rank": 1109,
+      "rank_medio": 17878,
       "eventi_pubblicati": 139,
       "ultimo_evento_data": "2026-12-27",
       "ultimo_evento": "Autódromo de Interlagos",
@@ -13227,14 +13246,14 @@
         {
           "data": "2026-12-27",
           "tipo": "time_trial",
-          "rank": 1396,
+          "rank": 1429,
           "tempo": "1:32.081",
           "evento": "Autódromo de Interlagos"
         },
         {
           "data": "2026-12-24",
           "tipo": "time_trial",
-          "rank": 38236,
+          "rank": 41637,
           "tempo": "0:47.590",
           "evento": "Autumn Ring - Mini"
         },
@@ -13255,7 +13274,7 @@
         {
           "data": "2026-12-14",
           "tipo": "gara",
-          "rank": 1038,
+          "rank": 1109,
           "tempo": "1:25.675",
           "evento": "Brands Hatch - Grand Prix Circuit"
         },
@@ -13962,16 +13981,16 @@
         {
           "data": "2025-11-13",
           "tipo": "time_trial",
-          "rank": 25909,
-          "tempo": "1:31.745",
-          "evento": "Colorado Springs - Lake Reverse"
+          "rank": 26239,
+          "tempo": "1:31.834",
+          "evento": "Watkins Glen Long Course"
         },
         {
           "data": "2025-11-13",
           "tipo": "time_trial",
-          "rank": 26239,
-          "tempo": "1:31.834",
-          "evento": "Watkins Glen Long Course"
+          "rank": 25909,
+          "tempo": "1:31.745",
+          "evento": "Colorado Springs - Lake Reverse"
         },
         {
           "data": "2025-11-10",
@@ -14039,16 +14058,16 @@
         {
           "data": "2025-10-09",
           "tipo": "time_trial",
-          "rank": 10435,
-          "tempo": "2:23.481",
-          "evento": "Nürburgring GP"
+          "rank": 34707,
+          "tempo": "1:10.295",
+          "evento": "Michelin Raceway Road Atlanta"
         },
         {
           "data": "2025-10-09",
           "tipo": "time_trial",
-          "rank": 34707,
-          "tempo": "1:10.295",
-          "evento": "Michelin Raceway Road Atlanta"
+          "rank": 10435,
+          "tempo": "2:23.481",
+          "evento": "Nürburgring GP"
         },
         {
           "data": "2025-10-06",
@@ -15320,7 +15339,7 @@
       "dr": "A",
       "sr": "S",
       "miglior_rank": 2057,
-      "rank_medio": 44309,
+      "rank_medio": 44310,
       "eventi_pubblicati": 166,
       "ultimo_evento_data": "2026-12-27",
       "ultimo_evento": "Autódromo de Interlagos",
@@ -15329,7 +15348,7 @@
         {
           "data": "2026-12-27",
           "tipo": "time_trial",
-          "rank": 2534,
+          "rank": 2600,
           "tempo": "1:32.405",
           "evento": "Autódromo de Interlagos"
         },
@@ -16886,16 +16905,16 @@
         {
           "data": "2025-06-12",
           "tipo": "time_trial",
-          "rank": 6007,
-          "tempo": "1:56.996",
-          "evento": "Tokyo Expressway - South Counterclockwise"
+          "rank": 2743,
+          "tempo": "0:52.866",
+          "evento": "Alsace - Test Course"
         },
         {
           "data": "2025-06-12",
           "tipo": "time_trial",
-          "rank": 2743,
-          "tempo": "0:52.866",
-          "evento": "Alsace - Test Course"
+          "rank": 6007,
+          "tempo": "1:56.996",
+          "evento": "Tokyo Expressway - South Counterclockwise"
         },
         {
           "data": "2025-06-05",
@@ -17642,7 +17661,7 @@
       "dr": "B",
       "sr": "S",
       "miglior_rank": 1225,
-      "rank_medio": 24372,
+      "rank_medio": 24398,
       "eventi_pubblicati": 161,
       "ultimo_evento_data": "2026-12-27",
       "ultimo_evento": "Autódromo de Interlagos",
@@ -17651,14 +17670,14 @@
         {
           "data": "2026-12-27",
           "tipo": "time_trial",
-          "rank": 2486,
+          "rank": 2553,
           "tempo": "1:32.395",
           "evento": "Autódromo de Interlagos"
         },
         {
           "data": "2026-12-24",
           "tipo": "time_trial",
-          "rank": 42533,
+          "rank": 46176,
           "tempo": "0:47.746",
           "evento": "Autumn Ring - Mini"
         },
@@ -17672,7 +17691,7 @@
         {
           "data": "2026-12-14",
           "tipo": "gara",
-          "rank": 8299,
+          "rank": 8762,
           "tempo": "1:27.322",
           "evento": "Brands Hatch - Grand Prix Circuit"
         },
@@ -18802,9 +18821,9 @@
       },
       {
         "etichetta": "oltre 20.000",
-        "conteggio": 1126
+        "conteggio": 1127
       }
     ],
-    "eventi_totali": 2526
+    "eventi_totali": 2527
   }
 }
