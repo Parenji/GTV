@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at": "2026-12-23T12:13:04+00:00",
+    "updated_at": "2026-12-23T14:52:23+00:00",
     "fonte": "gt-gridstats.com (dati Sport Mode Gran Turismo 7)",
     "piloti_gtv": 25,
-    "piloti_con_dati": 24,
+    "piloti_con_dati": 23,
     "nota": "Sito non ufficiale della community, non affiliato a Polyphony Digital/Sony.",
     "fonte_ufficiale": "ok"
   },
@@ -20,7 +20,7 @@
         "chiusura": "2027-01-06T06:59:59Z",
         "miglior_tempo": "3:27.078",
         "leader": "N2_Simon74",
-        "partecipanti": 4784,
+        "partecipanti": 8091,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": []
@@ -36,7 +36,7 @@
         "chiusura": "2026-12-31T06:59:59Z",
         "miglior_tempo": "1:57.878",
         "leader": "N2_ArieHaydar",
-        "partecipanti": 107727,
+        "partecipanti": 108698,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": []
@@ -52,7 +52,7 @@
         "chiusura": "2026-12-30T20:59:59Z",
         "miglior_tempo": "6:49.339",
         "leader": "Vitality_ASK78",
-        "partecipanti": 61247,
+        "partecipanti": 61805,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": []
@@ -68,7 +68,7 @@
         "chiusura": "2026-12-27T14:59:59Z",
         "miglior_tempo": "1:30.751",
         "leader": "ZETA_Suzuki",
-        "partecipanti": 136611,
+        "partecipanti": 137246,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": [
@@ -79,7 +79,7 @@
             "squadra": "GTV",
             "tempo": "1:31.831",
             "tempo_ms": 91831,
-            "pos_assoluta": 952,
+            "pos_assoluta": 958,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
             "distacco_assoluto_pct": 1.19
@@ -91,7 +91,7 @@
             "squadra": "GTV",
             "tempo": "1:31.869",
             "tempo_ms": 91869,
-            "pos_assoluta": 1048,
+            "pos_assoluta": 1059,
             "pos_gtv": 2,
             "distacco_gtv_pct": 0.041,
             "distacco_assoluto_pct": 1.232
@@ -103,7 +103,7 @@
             "squadra": "GTV",
             "tempo": "1:32.026",
             "tempo_ms": 92026,
-            "pos_assoluta": 1568,
+            "pos_assoluta": 1584,
             "pos_gtv": 3,
             "distacco_gtv_pct": 0.212,
             "distacco_assoluto_pct": 1.405
@@ -115,22 +115,10 @@
             "squadra": "GTV",
             "tempo": "1:32.072",
             "tempo_ms": 92072,
-            "pos_assoluta": 1714,
+            "pos_assoluta": 1729,
             "pos_gtv": 4,
             "distacco_gtv_pct": 0.262,
             "distacco_assoluto_pct": 1.456
-          },
-          {
-            "psn": "Giusdandri",
-            "gt7name": "Giusdandri",
-            "numero": "87",
-            "squadra": "GTV",
-            "tempo": "1:32.081",
-            "tempo_ms": 92081,
-            "pos_assoluta": 1741,
-            "pos_gtv": 5,
-            "distacco_gtv_pct": 0.272,
-            "distacco_assoluto_pct": 1.466
           },
           {
             "psn": "GTV_legendafluo",
@@ -139,8 +127,8 @@
             "squadra": "GTV",
             "tempo": "1:32.223",
             "tempo_ms": 92223,
-            "pos_assoluta": 2278,
-            "pos_gtv": 6,
+            "pos_assoluta": 2295,
+            "pos_gtv": 5,
             "distacco_gtv_pct": 0.427,
             "distacco_assoluto_pct": 1.622
           },
@@ -151,8 +139,8 @@
             "squadra": "JGTV",
             "tempo": "1:32.395",
             "tempo_ms": 92395,
-            "pos_assoluta": 3154,
-            "pos_gtv": 7,
+            "pos_assoluta": 3176,
+            "pos_gtv": 6,
             "distacco_gtv_pct": 0.614,
             "distacco_assoluto_pct": 1.812
           },
@@ -163,8 +151,8 @@
             "squadra": "GTV",
             "tempo": "1:32.405",
             "tempo_ms": 92405,
-            "pos_assoluta": 3218,
-            "pos_gtv": 8,
+            "pos_assoluta": 3240,
+            "pos_gtv": 7,
             "distacco_gtv_pct": 0.625,
             "distacco_assoluto_pct": 1.823
           },
@@ -176,7 +164,7 @@
             "tempo": "1:34.745",
             "tempo_ms": 94745,
             "pos_assoluta": 51699,
-            "pos_gtv": 9,
+            "pos_gtv": 8,
             "distacco_gtv_pct": 3.173,
             "distacco_assoluto_pct": 4.401
           }
@@ -193,7 +181,7 @@
         "chiusura": "2026-12-24T06:59:59Z",
         "miglior_tempo": "0:45.288",
         "leader": "gyalog_kakukk123",
-        "partecipanti": 170544,
+        "partecipanti": 171351,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": [
@@ -204,7 +192,7 @@
             "squadra": "GTV",
             "tempo": "0:46.044",
             "tempo_ms": 46044,
-            "pos_assoluta": 848,
+            "pos_assoluta": 853,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
             "distacco_assoluto_pct": 1.669
@@ -216,7 +204,7 @@
             "squadra": "GTV",
             "tempo": "0:46.421",
             "tempo_ms": 46421,
-            "pos_assoluta": 4583,
+            "pos_assoluta": 4613,
             "pos_gtv": 2,
             "distacco_gtv_pct": 0.819,
             "distacco_assoluto_pct": 2.502
@@ -234,18 +222,6 @@
             "distacco_assoluto_pct": 2.833
           },
           {
-            "psn": "Giusdandri",
-            "gt7name": "Giusdandri",
-            "numero": "87",
-            "squadra": "GTV",
-            "tempo": "0:47.590",
-            "tempo_ms": 47590,
-            "pos_assoluta": 50694,
-            "pos_gtv": 4,
-            "distacco_gtv_pct": 3.358,
-            "distacco_assoluto_pct": 5.083
-          },
-          {
             "psn": "Mirco94-",
             "gt7name": "Mirco",
             "numero": "94",
@@ -253,7 +229,7 @@
             "tempo": "0:47.746",
             "tempo_ms": 47746,
             "pos_assoluta": 52413,
-            "pos_gtv": 5,
+            "pos_gtv": 4,
             "distacco_gtv_pct": 3.696,
             "distacco_assoluto_pct": 5.427
           }
@@ -341,18 +317,6 @@
             "distacco_assoluto_pct": 2.953
           },
           {
-            "psn": "Giusdandri",
-            "gt7name": "Giusdandri",
-            "numero": "87",
-            "squadra": "GTV",
-            "tempo": "1:05.486",
-            "tempo_ms": 65486,
-            "pos_assoluta": 25808,
-            "pos_gtv": 5,
-            "distacco_gtv_pct": 1.975,
-            "distacco_assoluto_pct": 3.416
-          },
-          {
             "psn": "Kappaonegt",
             "gt7name": "Kevin",
             "numero": "26",
@@ -360,7 +324,7 @@
             "tempo": "1:05.620",
             "tempo_ms": 65620,
             "pos_assoluta": 29163,
-            "pos_gtv": 6,
+            "pos_gtv": 5,
             "distacco_gtv_pct": 2.183,
             "distacco_assoluto_pct": 3.627
           },
@@ -372,7 +336,7 @@
             "tempo": "1:05.914",
             "tempo_ms": 65914,
             "pos_assoluta": 39738,
-            "pos_gtv": 7,
+            "pos_gtv": 6,
             "distacco_gtv_pct": 2.641,
             "distacco_assoluto_pct": 4.092
           },
@@ -384,7 +348,7 @@
             "tempo": "1:06.752",
             "tempo_ms": 66752,
             "pos_assoluta": 46547,
-            "pos_gtv": 8,
+            "pos_gtv": 7,
             "distacco_gtv_pct": 3.946,
             "distacco_assoluto_pct": 5.415
           }
@@ -500,18 +464,6 @@
             "pos_gtv": 8,
             "distacco_gtv_pct": 1.576,
             "distacco_assoluto_pct": 2.81
-          },
-          {
-            "psn": "Giusdandri",
-            "gt7name": "Giusdandri",
-            "numero": "87",
-            "squadra": "GTV",
-            "tempo": "1:40.455",
-            "tempo_ms": 100455,
-            "pos_assoluta": 44915,
-            "pos_gtv": 9,
-            "distacco_gtv_pct": 2.696,
-            "distacco_assoluto_pct": 3.943
           }
         ]
       },
@@ -567,18 +519,6 @@
             "distacco_assoluto_pct": 3.704
           },
           {
-            "psn": "Giusdandri",
-            "gt7name": "Giusdandri",
-            "numero": "87",
-            "squadra": "GTV",
-            "tempo": "1:40.244",
-            "tempo_ms": 100244,
-            "pos_assoluta": 9994,
-            "pos_gtv": 4,
-            "distacco_gtv_pct": 1.538,
-            "distacco_assoluto_pct": 3.725
-          },
-          {
             "psn": "Yukimura9221",
             "gt7name": "Yukimura",
             "numero": "106",
@@ -586,7 +526,7 @@
             "tempo": "1:41.795",
             "tempo_ms": 101795,
             "pos_assoluta": 32064,
-            "pos_gtv": 5,
+            "pos_gtv": 4,
             "distacco_gtv_pct": 3.109,
             "distacco_assoluto_pct": 5.33
           }
@@ -642,18 +582,6 @@
             "pos_gtv": 3,
             "distacco_gtv_pct": 0.518,
             "distacco_assoluto_pct": 2.937
-          },
-          {
-            "psn": "Giusdandri",
-            "gt7name": "Giusdandri",
-            "numero": "87",
-            "squadra": "GTV",
-            "tempo": "1:26.223",
-            "tempo_ms": 86223,
-            "pos_assoluta": 18863,
-            "pos_gtv": 4,
-            "distacco_gtv_pct": 3.47,
-            "distacco_assoluto_pct": 5.96
           }
         ]
       },
@@ -736,7 +664,7 @@
       "dr": "B",
       "sr": "S",
       "miglior_rank": 497,
-      "rank_medio": 26091,
+      "rank_medio": 26093,
       "eventi_pubblicati": 124,
       "ultimo_evento_data": "2026-12-27",
       "ultimo_evento": "Autódromo de Interlagos",
@@ -745,14 +673,14 @@
         {
           "data": "2026-12-27",
           "tipo": "time_trial",
-          "rank": 2278,
+          "rank": 2295,
           "tempo": "1:32.223",
           "evento": "Autódromo de Interlagos"
         },
         {
           "data": "2026-12-21",
           "tipo": "gara",
-          "rank": 26657,
+          "rank": 26860,
           "tempo": "2:38.595",
           "evento": "Autumn Ring - West"
         },
@@ -4110,14 +4038,14 @@
         {
           "data": "2026-12-27",
           "tipo": "time_trial",
-          "rank": 1568,
+          "rank": 1584,
           "tempo": "1:32.026",
           "evento": "Autódromo de Interlagos"
         },
         {
           "data": "2026-12-24",
           "tipo": "time_trial",
-          "rank": 848,
+          "rank": 853,
           "tempo": "0:46.044",
           "evento": "Autumn Ring - Mini"
         },
@@ -5488,7 +5416,7 @@
         {
           "data": "2026-12-27",
           "tipo": "time_trial",
-          "rank": 1048,
+          "rank": 1059,
           "tempo": "1:31.869",
           "evento": "Autódromo de Interlagos"
         },
@@ -6978,7 +6906,7 @@
         {
           "data": "2026-12-27",
           "tipo": "time_trial",
-          "rank": 952,
+          "rank": 958,
           "tempo": "1:31.831",
           "evento": "Autódromo de Interlagos"
         },
@@ -8522,7 +8450,7 @@
       "dr": "B",
       "sr": "S",
       "miglior_rank": 862,
-      "rank_medio": 17215,
+      "rank_medio": 17216,
       "eventi_pubblicati": 118,
       "ultimo_evento_data": "2026-12-27",
       "ultimo_evento": "Autódromo de Interlagos",
@@ -8531,14 +8459,14 @@
         {
           "data": "2026-12-27",
           "tipo": "time_trial",
-          "rank": 1714,
+          "rank": 1729,
           "tempo": "1:32.072",
           "evento": "Autódromo de Interlagos"
         },
         {
           "data": "2026-12-24",
           "tipo": "time_trial",
-          "rank": 4583,
+          "rank": 4613,
           "tempo": "0:46.421",
           "evento": "Autumn Ring - Mini"
         },
@@ -15390,7 +15318,7 @@
         {
           "data": "2026-12-27",
           "tipo": "time_trial",
-          "rank": 3218,
+          "rank": 3240,
           "tempo": "1:32.405",
           "evento": "Autódromo de Interlagos"
         },
@@ -17719,7 +17647,7 @@
         {
           "data": "2026-12-27",
           "tipo": "time_trial",
-          "rank": 3154,
+          "rank": 3176,
           "tempo": "1:32.395",
           "evento": "Autódromo de Interlagos"
         },
