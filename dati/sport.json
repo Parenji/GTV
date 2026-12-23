@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-23T15:51:59+00:00",
+    "updated_at": "2026-12-23T21:55:25+00:00",
     "fonte": "gt-gridstats.com (dati Sport Mode Gran Turismo 7)",
     "piloti_gtv": 25,
     "piloti_con_dati": 24,
@@ -20,7 +20,7 @@
         "chiusura": "2027-01-06T06:59:59Z",
         "miglior_tempo": "3:27.078",
         "leader": "N2_Simon74",
-        "partecipanti": 9439,
+        "partecipanti": 17904,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": []
@@ -36,7 +36,7 @@
         "chiusura": "2026-12-31T06:59:59Z",
         "miglior_tempo": "1:57.878",
         "leader": "N2_ArieHaydar",
-        "partecipanti": 109096,
+        "partecipanti": 111476,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": []
@@ -52,7 +52,7 @@
         "chiusura": "2026-12-30T20:59:59Z",
         "miglior_tempo": "6:49.339",
         "leader": "Vitality_ASK78",
-        "partecipanti": 62025,
+        "partecipanti": 63300,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": []
@@ -68,7 +68,7 @@
         "chiusura": "2026-12-27T14:59:59Z",
         "miglior_tempo": "1:30.751",
         "leader": "ZETA_Suzuki",
-        "partecipanti": 137507,
+        "partecipanti": 139282,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": [
@@ -79,7 +79,7 @@
             "squadra": "GTV",
             "tempo": "1:31.831",
             "tempo_ms": 91831,
-            "pos_assoluta": 962,
+            "pos_assoluta": 972,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
             "distacco_assoluto_pct": 1.19
@@ -91,7 +91,7 @@
             "squadra": "GTV",
             "tempo": "1:31.869",
             "tempo_ms": 91869,
-            "pos_assoluta": 1064,
+            "pos_assoluta": 1075,
             "pos_gtv": 2,
             "distacco_gtv_pct": 0.041,
             "distacco_assoluto_pct": 1.232
@@ -103,7 +103,7 @@
             "squadra": "GTV",
             "tempo": "1:32.026",
             "tempo_ms": 92026,
-            "pos_assoluta": 1589,
+            "pos_assoluta": 1607,
             "pos_gtv": 3,
             "distacco_gtv_pct": 0.212,
             "distacco_assoluto_pct": 1.405
@@ -115,7 +115,7 @@
             "squadra": "GTV",
             "tempo": "1:32.072",
             "tempo_ms": 92072,
-            "pos_assoluta": 1733,
+            "pos_assoluta": 1750,
             "pos_gtv": 4,
             "distacco_gtv_pct": 0.262,
             "distacco_assoluto_pct": 1.456
@@ -127,7 +127,7 @@
             "squadra": "GTV",
             "tempo": "1:32.081",
             "tempo_ms": 92081,
-            "pos_assoluta": 1759,
+            "pos_assoluta": 1776,
             "pos_gtv": 5,
             "distacco_gtv_pct": 0.272,
             "distacco_assoluto_pct": 1.466
@@ -139,7 +139,7 @@
             "squadra": "GTV",
             "tempo": "1:32.223",
             "tempo_ms": 92223,
-            "pos_assoluta": 2300,
+            "pos_assoluta": 2322,
             "pos_gtv": 6,
             "distacco_gtv_pct": 0.427,
             "distacco_assoluto_pct": 1.622
@@ -151,7 +151,7 @@
             "squadra": "JGTV",
             "tempo": "1:32.395",
             "tempo_ms": 92395,
-            "pos_assoluta": 3181,
+            "pos_assoluta": 3210,
             "pos_gtv": 7,
             "distacco_gtv_pct": 0.614,
             "distacco_assoluto_pct": 1.812
@@ -163,7 +163,7 @@
             "squadra": "GTV",
             "tempo": "1:32.405",
             "tempo_ms": 92405,
-            "pos_assoluta": 3244,
+            "pos_assoluta": 3273,
             "pos_gtv": 8,
             "distacco_gtv_pct": 0.625,
             "distacco_assoluto_pct": 1.823
@@ -193,7 +193,7 @@
         "chiusura": "2026-12-24T06:59:59Z",
         "miglior_tempo": "0:45.288",
         "leader": "gyalog_kakukk123",
-        "partecipanti": 171689,
+        "partecipanti": 173913,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": [
@@ -204,7 +204,7 @@
             "squadra": "GTV",
             "tempo": "0:46.044",
             "tempo_ms": 46044,
-            "pos_assoluta": 854,
+            "pos_assoluta": 858,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
             "distacco_assoluto_pct": 1.669
@@ -216,7 +216,7 @@
             "squadra": "GTV",
             "tempo": "0:46.421",
             "tempo_ms": 46421,
-            "pos_assoluta": 4623,
+            "pos_assoluta": 4705,
             "pos_gtv": 2,
             "distacco_gtv_pct": 0.819,
             "distacco_assoluto_pct": 2.502
@@ -736,7 +736,7 @@
       "dr": "B",
       "sr": "S",
       "miglior_rank": 497,
-      "rank_medio": 26093,
+      "rank_medio": 26097,
       "eventi_pubblicati": 124,
       "ultimo_evento_data": "2026-12-27",
       "ultimo_evento": "Autódromo de Interlagos",
@@ -745,14 +745,14 @@
         {
           "data": "2026-12-27",
           "tipo": "time_trial",
-          "rank": 2300,
+          "rank": 2322,
           "tempo": "1:32.223",
           "evento": "Autódromo de Interlagos"
         },
         {
           "data": "2026-12-21",
           "tipo": "gara",
-          "rank": 26930,
+          "rank": 27353,
           "tempo": "2:38.595",
           "evento": "Autumn Ring - West"
         },
@@ -4110,14 +4110,14 @@
         {
           "data": "2026-12-27",
           "tipo": "time_trial",
-          "rank": 1589,
+          "rank": 1607,
           "tempo": "1:32.026",
           "evento": "Autódromo de Interlagos"
         },
         {
           "data": "2026-12-24",
           "tipo": "time_trial",
-          "rank": 854,
+          "rank": 858,
           "tempo": "0:46.044",
           "evento": "Autumn Ring - Mini"
         },
@@ -5488,7 +5488,7 @@
         {
           "data": "2026-12-27",
           "tipo": "time_trial",
-          "rank": 1064,
+          "rank": 1075,
           "tempo": "1:31.869",
           "evento": "Autódromo de Interlagos"
         },
@@ -6978,7 +6978,7 @@
         {
           "data": "2026-12-27",
           "tipo": "time_trial",
-          "rank": 962,
+          "rank": 972,
           "tempo": "1:31.831",
           "evento": "Autódromo de Interlagos"
         },
@@ -8522,7 +8522,7 @@
       "dr": "B",
       "sr": "S",
       "miglior_rank": 862,
-      "rank_medio": 17216,
+      "rank_medio": 17217,
       "eventi_pubblicati": 118,
       "ultimo_evento_data": "2026-12-27",
       "ultimo_evento": "Autódromo de Interlagos",
@@ -8531,14 +8531,14 @@
         {
           "data": "2026-12-27",
           "tipo": "time_trial",
-          "rank": 1733,
+          "rank": 1750,
           "tempo": "1:32.072",
           "evento": "Autódromo de Interlagos"
         },
         {
           "data": "2026-12-24",
           "tipo": "time_trial",
-          "rank": 4623,
+          "rank": 4705,
           "tempo": "0:46.421",
           "evento": "Autumn Ring - Mini"
         },
@@ -13271,8 +13271,8 @@
       "categoria": "ELITE",
       "dr": "B",
       "sr": "S",
-      "miglior_rank": 1473,
-      "rank_medio": 17832,
+      "miglior_rank": 1184,
+      "rank_medio": 17828,
       "eventi_pubblicati": 140,
       "ultimo_evento_data": "2026-12-27",
       "ultimo_evento": "Autódromo de Interlagos",
@@ -13281,7 +13281,7 @@
         {
           "data": "2026-12-27",
           "tipo": "time_trial",
-          "rank": 1759,
+          "rank": 1776,
           "tempo": "1:32.081",
           "evento": "Autódromo de Interlagos"
         },
@@ -13302,8 +13302,8 @@
         {
           "data": "2026-12-21",
           "tipo": "gara",
-          "rank": 1757,
-          "tempo": "2:23.429",
+          "rank": 1184,
+          "tempo": "2:22.889",
           "evento": "Autumn Ring - West"
         },
         {
@@ -15390,7 +15390,7 @@
         {
           "data": "2026-12-27",
           "tipo": "time_trial",
-          "rank": 3244,
+          "rank": 3273,
           "tempo": "1:32.405",
           "evento": "Autódromo de Interlagos"
         },
@@ -17719,7 +17719,7 @@
         {
           "data": "2026-12-27",
           "tipo": "time_trial",
-          "rank": 3181,
+          "rank": 3210,
           "tempo": "1:32.395",
           "evento": "Autódromo de Interlagos"
         },
