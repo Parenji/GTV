@@ -150,6 +150,7 @@
 
 .ui-subhead::before {
   content: "";
+  flex: none;
   width: 8px;
   height: 8px;
   border-radius: 2px;
@@ -216,6 +217,24 @@ p.ui-text {
 
 .ui-text a:hover {
   text-decoration-color: var(--ui-accent);
+}
+
+/* Testo a punti (regolamento del team) */
+ul.ui-regole {
+  max-width: 68ch;
+  margin: 0;
+  padding-left: 1.2em;
+  list-style: disc;
+  text-wrap: pretty;
+  overflow-wrap: anywhere;
+}
+
+.ui-regole li + li {
+  margin-top: var(--ui-s2);
+}
+
+.ui-regole li::marker {
+  color: var(--ui-text-3);
 }
 
 .ui-updated {
