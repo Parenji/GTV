@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-30T16:14:58+00:00",
+    "updated_at": "2026-12-30T22:45:33+00:00",
     "fonte": "gt-gridstats.com (dati Sport Mode Gran Turismo 7)",
     "piloti_gtv": 25,
     "piloti_con_dati": 24,
@@ -36,7 +36,7 @@
         "chiusura": "2027-01-06T06:59:59Z",
         "miglior_tempo": "3:26.645",
         "leader": "Ma_Xo_07",
-        "partecipanti": 127481,
+        "partecipanti": 130390,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": [
@@ -47,7 +47,7 @@
             "squadra": "GTV",
             "tempo": "3:28.417",
             "tempo_ms": 208417,
-            "pos_assoluta": 52,
+            "pos_assoluta": 54,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
             "distacco_assoluto_pct": 0.858
@@ -59,7 +59,7 @@
             "squadra": "GTV",
             "tempo": "3:33.747",
             "tempo_ms": 213747,
-            "pos_assoluta": 5805,
+            "pos_assoluta": 5985,
             "pos_gtv": 2,
             "distacco_gtv_pct": 2.557,
             "distacco_assoluto_pct": 3.437
@@ -89,7 +89,7 @@
         "chiusura": "2026-12-31T06:59:59Z",
         "miglior_tempo": "1:57.689",
         "leader": "VQS_Benno",
-        "partecipanti": 164152,
+        "partecipanti": 166674,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": [
@@ -100,7 +100,7 @@
             "squadra": "GTV",
             "tempo": "1:59.421",
             "tempo_ms": 119421,
-            "pos_assoluta": 831,
+            "pos_assoluta": 842,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
             "distacco_assoluto_pct": 1.472
@@ -112,10 +112,22 @@
             "squadra": "GTV",
             "tempo": "1:59.940",
             "tempo_ms": 119940,
-            "pos_assoluta": 2389,
+            "pos_assoluta": 2423,
             "pos_gtv": 2,
             "distacco_gtv_pct": 0.435,
             "distacco_assoluto_pct": 1.913
+          },
+          {
+            "psn": "Yukimura9221",
+            "gt7name": "Yukimura",
+            "numero": "106",
+            "squadra": "GTV",
+            "tempo": "2:00.176",
+            "tempo_ms": 120176,
+            "pos_assoluta": 3528,
+            "pos_gtv": 3,
+            "distacco_gtv_pct": 0.632,
+            "distacco_assoluto_pct": 2.113
           },
           {
             "psn": "Giusdandri",
@@ -124,39 +136,29 @@
             "squadra": "GTV",
             "tempo": "2:00.519",
             "tempo_ms": 120519,
-            "pos_assoluta": 5910,
-            "pos_gtv": 3,
+            "pos_assoluta": 6018,
+            "pos_gtv": 4,
             "distacco_gtv_pct": 0.919,
             "distacco_assoluto_pct": 2.405
-          },
-          {
-            "psn": "Yukimura9221",
-            "gt7name": "Yukimura",
-            "numero": "106",
-            "squadra": "GTV",
-            "tempo": "2:00.616",
-            "tempo_ms": 120616,
-            "pos_assoluta": 6931,
-            "pos_gtv": 4,
-            "distacco_gtv_pct": 1.001,
-            "distacco_assoluto_pct": 2.487
           }
         ]
-      },
+      }
+    ],
+    "passati": [
       {
         "nome": "Nürburgring Nordschleife",
         "pista": "Nürburgring Nordschleife",
         "logo": "images/tracks/nurburgring.png",
-        "auto": "Porsche 911 GT3 RS (992) '22",
+        "auto": "Porsche 911 GT3 RS (992)",
         "inizio": "15 Dic 2026",
         "fine": "30 Dic 2026",
         "scadenza": "30 Dic 2026",
-        "chiusura": "2026-12-30T20:59:59Z",
+        "chiusura": "2026-12-30T06:59:59Z",
         "miglior_tempo": "6:49.181",
         "leader": "Jackbalding25",
-        "partecipanti": 98975,
+        "partecipanti": 100427,
         "fonte_leader": "ufficiale",
-        "conclusa": false,
+        "conclusa": true,
         "classifica": [
           {
             "psn": "Vale34_",
@@ -165,15 +167,13 @@
             "squadra": "GTV",
             "tempo": "7:04.719",
             "tempo_ms": 424719,
-            "pos_assoluta": 4044,
+            "pos_assoluta": 4119,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
             "distacco_assoluto_pct": 3.797
           }
         ]
-      }
-    ],
-    "passati": [
+      },
       {
         "nome": "Autódromo de Interlagos",
         "pista": "Autódromo de Interlagos",
@@ -613,83 +613,6 @@
             "distacco_assoluto_pct": 3.943
           }
         ]
-      },
-      {
-        "nome": "Yas Marina Circuit",
-        "pista": "Yas Marina Circuit",
-        "logo": "images/tracks/yasmarina.png",
-        "auto": "Peugeot L750R HYbrid Vision Gran Turismo, 2017",
-        "inizio": "26 Nov 2026",
-        "fine": "10 Dic 2026",
-        "scadenza": "10 Dic 2026",
-        "chiusura": "2026-12-10T06:59:59Z",
-        "miglior_tempo": "1:36.644",
-        "leader": "gyalog_kakukk123",
-        "partecipanti": 115453,
-        "fonte_leader": "ufficiale",
-        "conclusa": true,
-        "classifica": [
-          {
-            "psn": "titirolamadonn",
-            "gt7name": "Bowie knife99",
-            "numero": "666",
-            "squadra": "GTV",
-            "tempo": "1:38.726",
-            "tempo_ms": 98726,
-            "pos_assoluta": 655,
-            "pos_gtv": 1,
-            "distacco_gtv_pct": 0.0,
-            "distacco_assoluto_pct": 2.154
-          },
-          {
-            "psn": "Vale34_",
-            "gt7name": "Vale34",
-            "numero": "34",
-            "squadra": "GTV",
-            "tempo": "1:39.695",
-            "tempo_ms": 99695,
-            "pos_assoluta": 7142,
-            "pos_gtv": 2,
-            "distacco_gtv_pct": 0.982,
-            "distacco_assoluto_pct": 3.157
-          },
-          {
-            "psn": "marse9191",
-            "gt7name": "Brook24",
-            "numero": "24",
-            "squadra": "GTV",
-            "tempo": "1:40.224",
-            "tempo_ms": 100224,
-            "pos_assoluta": 9994,
-            "pos_gtv": 3,
-            "distacco_gtv_pct": 1.517,
-            "distacco_assoluto_pct": 3.704
-          },
-          {
-            "psn": "Giusdandri",
-            "gt7name": "Giusdandri",
-            "numero": "87",
-            "squadra": "GTV",
-            "tempo": "1:40.244",
-            "tempo_ms": 100244,
-            "pos_assoluta": 9994,
-            "pos_gtv": 4,
-            "distacco_gtv_pct": 1.538,
-            "distacco_assoluto_pct": 3.725
-          },
-          {
-            "psn": "Yukimura9221",
-            "gt7name": "Yukimura",
-            "numero": "106",
-            "squadra": "GTV",
-            "tempo": "1:41.795",
-            "tempo_ms": 101795,
-            "pos_assoluta": 32064,
-            "pos_gtv": 5,
-            "distacco_gtv_pct": 3.109,
-            "distacco_assoluto_pct": 5.33
-          }
-        ]
       }
     ]
   },
@@ -705,7 +628,7 @@
       "dr": "B",
       "sr": "S",
       "miglior_rank": 497,
-      "rank_medio": 26074,
+      "rank_medio": 26075,
       "eventi_pubblicati": 125,
       "ultimo_evento_data": "2026-12-31",
       "ultimo_evento": "Autodrome Lago Maggiore - Full Course",
@@ -714,7 +637,7 @@
         {
           "data": "2026-12-31",
           "tipo": "time_trial",
-          "rank": 2389,
+          "rank": 2423,
           "tempo": "1:59.940",
           "evento": "Autodrome Lago Maggiore - Full Course"
         },
@@ -8497,8 +8420,8 @@
       "categoria": "PRO GOLD",
       "dr": "B",
       "sr": "S",
-      "miglior_rank": 831,
-      "rank_medio": 16847,
+      "miglior_rank": 842,
+      "rank_medio": 16849,
       "eventi_pubblicati": 121,
       "ultimo_evento_data": "2026-12-31",
       "ultimo_evento": "Autodrome Lago Maggiore - Full Course",
@@ -8507,21 +8430,21 @@
         {
           "data": "2026-12-31",
           "tipo": "time_trial",
-          "rank": 831,
+          "rank": 842,
           "tempo": "1:59.421",
           "evento": "Autodrome Lago Maggiore - Full Course"
         },
         {
           "data": "2026-12-30",
           "tipo": "time_trial",
-          "rank": 4044,
+          "rank": 4119,
           "tempo": "7:04.719",
           "evento": "Nürburgring Nordschleife"
         },
         {
           "data": "2026-12-28",
           "tipo": "gara",
-          "rank": 1700,
+          "rank": 1842,
           "tempo": "1:22.360",
           "evento": "WeatherTech Raceway Laguna Seca"
         },
@@ -9371,7 +9294,7 @@
         {
           "data": "2027-01-06",
           "tipo": "time_trial",
-          "rank": 52,
+          "rank": 54,
           "tempo": "3:28.417",
           "evento": "24 Heures du Mans Racing Circuit"
         },
@@ -13276,7 +13199,7 @@
       "dr": "A",
       "sr": "S",
       "miglior_rank": 1484,
-      "rank_medio": 17553,
+      "rank_medio": 17558,
       "eventi_pubblicati": 143,
       "ultimo_evento_data": "2026-12-31",
       "ultimo_evento": "Autodrome Lago Maggiore - Full Course",
@@ -13285,21 +13208,21 @@
         {
           "data": "2026-12-31",
           "tipo": "time_trial",
-          "rank": 5910,
+          "rank": 6018,
           "tempo": "2:00.519",
           "evento": "Autodrome Lago Maggiore - Full Course"
         },
         {
           "data": "2026-12-28",
           "tipo": "gara",
-          "rank": 5768,
+          "rank": 6266,
           "tempo": "1:23.378",
           "evento": "WeatherTech Raceway Laguna Seca"
         },
         {
           "data": "2026-12-28",
           "tipo": "gara",
-          "rank": 1512,
+          "rank": 1629,
           "tempo": "2:16.630",
           "evento": "Mount Panorama Motor Racing Circuit"
         },
@@ -14294,7 +14217,7 @@
       "dr": "B",
       "sr": "S",
       "miglior_rank": 1348,
-      "rank_medio": 17864,
+      "rank_medio": 17865,
       "eventi_pubblicati": 116,
       "ultimo_evento_data": "2027-01-06",
       "ultimo_evento": "24 Heures du Mans Racing Circuit",
@@ -14303,7 +14226,7 @@
         {
           "data": "2027-01-06",
           "tipo": "time_trial",
-          "rank": 5805,
+          "rank": 5985,
           "tempo": "3:33.747",
           "evento": "24 Heures du Mans Racing Circuit"
         },
@@ -15413,7 +15336,7 @@
       "dr": "A",
       "sr": "S",
       "miglior_rank": 2057,
-      "rank_medio": 43787,
+      "rank_medio": 43771,
       "eventi_pubblicati": 169,
       "ultimo_evento_data": "2027-01-06",
       "ultimo_evento": "24 Heures du Mans Racing Circuit",
@@ -15429,14 +15352,14 @@
         {
           "data": "2026-12-31",
           "tipo": "time_trial",
-          "rank": 6931,
-          "tempo": "2:00.616",
+          "rank": 3528,
+          "tempo": "2:00.176",
           "evento": "Autodrome Lago Maggiore - Full Course"
         },
         {
           "data": "2026-12-28",
           "tipo": "gara",
-          "rank": 8147,
+          "rank": 8856,
           "tempo": "1:23.795",
           "evento": "WeatherTech Raceway Laguna Seca"
         },
@@ -17779,7 +17702,7 @@
         {
           "data": "2026-12-28",
           "tipo": "gara",
-          "rank": 1408,
+          "rank": 1513,
           "tempo": "1:22.236",
           "evento": "WeatherTech Raceway Laguna Seca"
         },
@@ -18943,11 +18866,11 @@
       },
       {
         "etichetta": "1.001 – 5.000",
-        "conteggio": 368
+        "conteggio": 369
       },
       {
         "etichetta": "5.001 – 20.000",
-        "conteggio": 836
+        "conteggio": 835
       },
       {
         "etichetta": "oltre 20.000",
