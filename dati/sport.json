@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-31T22:38:54+00:00",
+    "updated_at": "2027-01-01T13:37:33+00:00",
     "fonte": "gt-gridstats.com (dati Sport Mode Gran Turismo 7)",
     "piloti_gtv": 25,
     "piloti_con_dati": 24,
@@ -20,7 +20,7 @@
         "chiusura": "2027-01-14T06:59:59Z",
         "miglior_tempo": "2:00.069",
         "leader": "YT_Calster25",
-        "partecipanti": 38051,
+        "partecipanti": 51500,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": []
@@ -36,7 +36,7 @@
         "chiusura": "2027-01-07T06:59:59Z",
         "miglior_tempo": "1:38.548",
         "leader": "ALN_Patrik",
-        "partecipanti": 102661,
+        "partecipanti": 105714,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": [
@@ -47,10 +47,22 @@
             "squadra": "GTV",
             "tempo": "1:40.943",
             "tempo_ms": 100943,
-            "pos_assoluta": 713,
+            "pos_assoluta": 743,
             "pos_gtv": 1,
             "distacco_gtv_pct": 0.0,
             "distacco_assoluto_pct": 2.43
+          },
+          {
+            "psn": "Yukimura9221",
+            "gt7name": "Yukimura",
+            "numero": "106",
+            "squadra": "GTV",
+            "tempo": "1:43.915",
+            "tempo_ms": 103915,
+            "pos_assoluta": 27808,
+            "pos_gtv": 2,
+            "distacco_gtv_pct": 2.944,
+            "distacco_assoluto_pct": 5.446
           }
         ]
       },
@@ -58,7 +70,7 @@
         "nome": "Autumn Ring Reverse",
         "pista": "Autumn Ring Reverse",
         "logo": null,
-        "auto": "Honda S800 '66",
+        "auto": "Suzuki Cappuccino (EA11R) '91",
         "inizio": "24 Dic 2026",
         "fine": "07 Gen 2027",
         "scadenza": "07 Gen 2027",
@@ -81,7 +93,7 @@
         "chiusura": "2027-01-06T06:59:59Z",
         "miglior_tempo": "3:26.645",
         "leader": "Ma_Xo_07",
-        "partecipanti": 139979,
+        "partecipanti": 143542,
         "fonte_leader": "ufficiale",
         "conclusa": false,
         "classifica": [
@@ -104,7 +116,7 @@
             "squadra": "GTV",
             "tempo": "3:33.747",
             "tempo_ms": 213747,
-            "pos_assoluta": 6455,
+            "pos_assoluta": 6625,
             "pos_gtv": 2,
             "distacco_gtv_pct": 2.557,
             "distacco_assoluto_pct": 3.437
@@ -116,7 +128,7 @@
             "squadra": "GTV",
             "tempo": "3:38.724",
             "tempo_ms": 218724,
-            "pos_assoluta": 33895,
+            "pos_assoluta": 36564,
             "pos_gtv": 3,
             "distacco_gtv_pct": 4.945,
             "distacco_assoluto_pct": 5.845
@@ -560,7 +572,7 @@
       "dr": "B",
       "sr": "S",
       "miglior_rank": 497,
-      "rank_medio": 25884,
+      "rank_medio": 25885,
       "eventi_pubblicati": 126,
       "ultimo_evento_data": "2026-12-31",
       "ultimo_evento": "Autodrome Lago Maggiore - Full Course",
@@ -576,7 +588,7 @@
         {
           "data": "2026-12-28",
           "tipo": "gara",
-          "rank": 2004,
+          "rank": 2103,
           "tempo": "1:22.314",
           "evento": "WeatherTech Raceway Laguna Seca"
         },
@@ -8359,8 +8371,8 @@
       "categoria": "PRO GOLD",
       "dr": "A",
       "sr": "S",
-      "miglior_rank": 713,
-      "rank_medio": 16709,
+      "miglior_rank": 743,
+      "rank_medio": 16710,
       "eventi_pubblicati": 122,
       "ultimo_evento_data": "2027-01-07",
       "ultimo_evento": "Circuit Gilles-Villeneuve",
@@ -8369,7 +8381,7 @@
         {
           "data": "2027-01-07",
           "tipo": "time_trial",
-          "rank": 713,
+          "rank": 743,
           "tempo": "1:40.943",
           "evento": "Circuit Gilles-Villeneuve"
         },
@@ -8390,7 +8402,7 @@
         {
           "data": "2026-12-28",
           "tipo": "gara",
-          "rank": 913,
+          "rank": 964,
           "tempo": "1:21.845",
           "evento": "WeatherTech Raceway Laguna Seca"
         },
@@ -13145,7 +13157,7 @@
       "dr": "A",
       "sr": "S",
       "miglior_rank": 1484,
-      "rank_medio": 17568,
+      "rank_medio": 17534,
       "eventi_pubblicati": 143,
       "ultimo_evento_data": "2026-12-31",
       "ultimo_evento": "Autodrome Lago Maggiore - Full Course",
@@ -13161,14 +13173,14 @@
         {
           "data": "2026-12-28",
           "tipo": "gara",
-          "rank": 7382,
-          "tempo": "1:23.378",
+          "rank": 2440,
+          "tempo": "1:22.410",
           "evento": "WeatherTech Raceway Laguna Seca"
         },
         {
           "data": "2026-12-28",
           "tipo": "gara",
-          "rank": 1926,
+          "rank": 2015,
           "tempo": "2:16.630",
           "evento": "Mount Panorama Motor Racing Circuit"
         },
@@ -14163,7 +14175,7 @@
       "dr": "B",
       "sr": "S",
       "miglior_rank": 1348,
-      "rank_medio": 17869,
+      "rank_medio": 17871,
       "eventi_pubblicati": 116,
       "ultimo_evento_data": "2027-01-06",
       "ultimo_evento": "24 Heures du Mans Racing Circuit",
@@ -14172,7 +14184,7 @@
         {
           "data": "2027-01-06",
           "tipo": "time_trial",
-          "rank": 6455,
+          "rank": 6625,
           "tempo": "3:33.747",
           "evento": "24 Heures du Mans Racing Circuit"
         },
@@ -15282,16 +15294,23 @@
       "dr": "A",
       "sr": "S",
       "miglior_rank": 2057,
-      "rank_medio": 43808,
-      "eventi_pubblicati": 169,
-      "ultimo_evento_data": "2027-01-06",
-      "ultimo_evento": "24 Heures du Mans Racing Circuit",
+      "rank_medio": 43733,
+      "eventi_pubblicati": 170,
+      "ultimo_evento_data": "2027-01-07",
+      "ultimo_evento": "Circuit Gilles-Villeneuve",
       "ultima_gara": "WeatherTech Raceway Laguna Seca",
       "eventi": [
         {
+          "data": "2027-01-07",
+          "tipo": "time_trial",
+          "rank": 27808,
+          "tempo": "1:43.915",
+          "evento": "Circuit Gilles-Villeneuve"
+        },
+        {
           "data": "2027-01-06",
           "tipo": "time_trial",
-          "rank": 33895,
+          "rank": 36564,
           "tempo": "3:38.724",
           "evento": "24 Heures du Mans Racing Circuit"
         },
@@ -15305,7 +15324,7 @@
         {
           "data": "2026-12-28",
           "tipo": "gara",
-          "rank": 10315,
+          "rank": 10800,
           "tempo": "1:23.795",
           "evento": "WeatherTech Raceway Laguna Seca"
         },
@@ -17639,7 +17658,7 @@
       "dr": "B",
       "sr": "A",
       "miglior_rank": 1225,
-      "rank_medio": 24131,
+      "rank_medio": 24132,
       "eventi_pubblicati": 165,
       "ultimo_evento_data": "2026-12-31",
       "ultimo_evento": "Autodrome Lago Maggiore - Full Course",
@@ -17655,7 +17674,7 @@
         {
           "data": "2026-12-28",
           "tipo": "gara",
-          "rank": 1780,
+          "rank": 1874,
           "tempo": "1:22.236",
           "evento": "WeatherTech Raceway Laguna Seca"
         },
@@ -18819,17 +18838,17 @@
       },
       {
         "etichetta": "1.001 – 5.000",
-        "conteggio": 369
+        "conteggio": 370
       },
       {
         "etichetta": "5.001 – 20.000",
-        "conteggio": 835
+        "conteggio": 834
       },
       {
         "etichetta": "oltre 20.000",
-        "conteggio": 1130
+        "conteggio": 1131
       }
     ],
-    "eventi_totali": 2549
+    "eventi_totali": 2550
   }
 }
